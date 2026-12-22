@@ -1,0 +1,97 @@
+# Sources and further reading
+
+Start with the arguments for different forms of ownership. The studies below test particular mechanisms, while the organisations' own accounts show how they allocate rights.
+
+## Core reading
+
+[**The Ownership of Enterprise**](https://www.hup.harvard.edu/books/9780674001718) **(1996), Henry Hansmann**
+
+Asks why some enterprises are owned by investors and others by workers, customers or suppliers. Hansmann compares the costs of contracting in the market with the costs of ownership, including the cost of making decisions collectively. The comparison helps explain when investor ownership works well and how to [choose a suitable configuration](../choosing-an-organisational-design/choosing-a-suitable-configuration.md).
+
+[**Governing the Firm: Workers' Control in Theory and Practice**](https://www.cambridge.org/core/books/governing-the-firm/3985279271D07787C978EC0C6207B519) **(2003), Gregory K. Dow**
+
+Examines why workers rarely control large firms, when capital can be transferred and labour cannot. It sets out the problems that follow for financing, collective decisions and transferring membership, and reviews cooperatives, employee share ownership and codetermination. Essential reading for [worker-governed organisations](../choosing-an-organisational-design/worker-governed-organisations.md) and for [financing agreements and investor protections](../implementation-and-organisational-lifecycle/financing-agreements-and-investor-protections.md).
+
+[**Slicing Pie: Funding Your Company Without Funds**](https://slicingpie.com/) **(2012), Mike Moyer**
+
+A practical model for dynamic equity splits in early-stage companies, where each person's share depends on what they have contributed so far. The [foreword](../foreword-and-disclaimers.md) explains its influence. Once the initial split is settled, a separate question remains about [how long those rights should last](../ownership-and-control/contributions-deserve-rewards-but-not-perpetual-rights.md).
+
+## Ownership and organisational design
+
+[**Owning Our Future: The Emerging Ownership Revolution**](https://www.oreilly.com/library/view/owning-our-future/9781605093109/) **(2012), Marjorie Kelly**
+
+An accessible tour of organisations with alternative forms of ownership, including an employee-owned retailer, a fishing cooperative and a foundation-owned company. Kelly contrasts ownership designed to extract financial returns with ownership designed to serve a purpose. It offers examples and ideas rather than a systematic test of which model performs better.
+
+## Cooperatives and employee ownership
+
+[**Statement on the Cooperative Identity**](https://ica.coop/en/cooperatives/cooperative-identity) **(1995), International Co-operative Alliance**
+
+The international definition of a cooperative, with its values and seven principles, including democratic member control and members' economic participation. A reference point for [cooperative and contribution-proportional approaches](../choosing-an-organisational-design/cooperative-and-contribution-proportional-approaches.md).
+
+[**Guidance on employee ownership**](https://employeeownership.co.uk)**, Employee Ownership Association**
+
+A perspective from an association promoting employee ownership. Compare the [UK guide to mutual ownership](https://www.gov.uk/guidance/mutual-ownership-a-guide-for-businesses) and the [cost of a workforce buyout](../implementation-and-organisational-lifecycle/can-the-team-afford-the-business.md) before deciding how to convert a business.
+
+## Shared governance
+
+[**Governing the Commons: The Evolution of Institutions for Collective Action**](https://www.cambridge.org/core/books/governing-the-commons/7AB7AE11BADA84409C34815CC288CD79) **(1990), Elinor Ostrom**
+
+Shows how communities have governed shared resources such as forests, pastures and irrigation systems without relying only on private ownership or central control, and identifies features of lasting arrangements. Relevant to [public ownership and common assets](../choosing-an-organisational-design/public-ownership-and-common-assets.md) and to [contributor protections and dispute resolution](../governance-and-accountability/contributor-protections-and-dispute-resolution.md). The cases are natural resources rather than companies, so the lessons need to be adapted.
+
+## Returns to ownership, land and money
+
+[**Capital in the Twenty-First Century**](https://www.hup.harvard.edu/books/9780674430006) **(2014), Thomas Piketty**
+
+Long-run evidence on income and wealth. [Piketty's clarification](https://doi.org/10.1257/jep.29.1.67) explains how returns above economic growth can amplify wealth inequality. Whether an owner's share rises depends in part on [how much they reinvest](../organisations-and-the-wider-economy/relationship-to-land-money-and-wider-economic-reform.md#when-can-a-financial-claim-keep-renewing-itself). Matthew Rognlie's [Deciphering the Fall and Rise in the Net Capital Share](https://www.brookings.edu/articles/deciphering-the-fall-and-rise-in-the-net-capital-share/) (2015) measures a different outcome. In seven economies, housing accounted for the long-run increase in capital's share of income after depreciation.
+
+[**Progress and Poverty**](https://www.econlib.org/library/YPDBooks/George/grgPP.html) **(1879), Henry George**
+
+The foundational argument that rising land values absorb the gains of economic progress, and that land value should be taxed for the public. The page on [land, money and wider economic reform](../organisations-and-the-wider-economy/relationship-to-land-money-and-wider-economic-reform.md) explains how it relates to this documentation, and the [Land documentation](https://land.economy2.org) develops it further.
+
+[**The Natural Economic Order**](https://www.silvio-gesell.de/the-natural-economic-order.html) **(1916), Silvio Gesell**
+
+Proposes a holding charge on money, so that holding it does not provide a lasting advantage. A related question arises when [an owner can renew a financial claim indefinitely](../organisations-and-the-wider-economy/relationship-to-land-money-and-wider-economic-reform.md). The [Money documentation](https://money.economy2.org) develops the case for demurrage.
+
+## Pay and measurement
+
+[**The Effects of Mandatory Profit-Sharing on Workers and Firms**](https://www.davidsraer.com/files/profit_sharing_QJE_2026.pdf) **(2026), Elio Nimier-David, David Sraer and David Thesmar**
+
+The French reform helps distinguish redistribution from a change in productivity. The study traces costs to both investors and public revenues and examines firms near the size threshold. The [earlier working paper](https://www.nber.org/papers/w31804) reports the same research.
+
+[**Team Incentives and Performance**](https://pubs.aeaweb.org/doi/10.1257/aer.20160788) **(2017), Guido Friebel, Matthias Heinz, Miriam Krueger and Nikolay Zubanov**
+
+A randomised retail experiment tests whether a team bonus can change sales and customer numbers.
+
+[**Testing the Theory of Multitasking**](https://www.nber.org/papers/w19660) **(2013), Fuhai Hong, Tanjim Hossain, John A. List and Migiwa Tanaka**
+
+A factory experiment examines the loss of quality when extra pay depends on quantity. Compare the settings on [who gains from sharing profits](../evidence-from-organisations/who-gains-from-sharing-profits.md).
+
+[**Risk and Lack of Diversification under Employee Ownership and Shared Capitalism**](https://www.nber.org/papers/w14229) **(2008), Joseph R. Blasi, Douglas L. Kruse and Harry M. Markowitz**
+
+Examines exposure to a single employer and how workers' financial security relates to preferences about sharing risk.
+
+## Representation, survival and ownership in practice
+
+[**Labor in the Boardroom**](https://www.nber.org/papers/w26519) **(2019), Simon Jäger, Benjamin Schoefer and Jörg Heining**
+
+A change in German board representation allows a comparison of wages and investment. [Voice at Work](https://www.nber.org/papers/w28522) examines a different form of representation in Finland.
+
+[**Are Worker-Managed Firms Really More Likely to Fail?**](https://repec.iza.org/dp7412.pdf) **(2013), Gabriel Burdín**
+
+Compares dissolution in Uruguay. [Italian evidence on wages, employment and capital](https://www.iza.org/publications/dp/2188/wages-employment-and-capital-in-capitalist-and-worker-owned-firms) and [a study of Fagor's governance](https://journals.sagepub.com/doi/10.1177/0143831X19899474) help explain why survival alone tells us too little.
+
+[**Organisations' own accounts of their rules**](https://www.johnlewispartnership.co.uk/our-company/partnership-model)
+
+Compare the John Lewis Partnership's council with [Fonterra's supplier voting](https://www.fonterra.com/nz/en/investors/investor-information.html), [the Novo Nordisk Foundation's voting majority](https://novonordiskfonden.dk/en/who-we-are/ownership), its [board appointments](https://novonordiskfonden.dk/en/who-we-are/articles-of-association) and [Glas Cymru's membership](https://corporate.dwrcymru.com/en/about-us/governance/our-members). Read the [Welsh Water investigation](https://www.ofwat.gov.uk/welsh-water-to-pay-40-million-following-ofwat-investigation/) alongside the [ownership account](https://corporate.dwrcymru.com/en/about-us/company-structure/glas-cymru).
+
+## Financing
+
+[**Financial Contracting Theory Meets the Real World**](https://www.nber.org/papers/w7660) **(2000), Steven N. Kaplan and Per Strömberg**
+
+Examines how venture contracts divide cash, votes and control. The [Angel Resource Institute study](https://angelresourceinstitute.org/reports/angel-returns-full-version-2016.pdf) shows how a few exits can account for much of the return.
+
+## Superintelligence
+
+[**Experimental evidence on the productivity effects of generative artificial intelligence**](https://pubmed.ncbi.nlm.nih.gov/37440646/) **(2023), Shakked Noy and Whitney Zhang**
+
+An experiment on writing assignments. Compare [Humlum and Vestergaard's study of recorded earnings and hours in Denmark](https://www.nber.org/papers/w33777) before inferring effects on [whole jobs](../superintelligence-and-organisations/organisations-with-fewer-workers.md).

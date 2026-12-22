@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1248 348" width="1248" height="348" role="img" aria-labelledby="title desc">
+  <title id="title">The design studio in year three</title>
+  <desc id="desc">The £8,000 payment is shared equally. Alice has left. Bob is the only active worker and has the only ordinary vote.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="0.3">
+      <stop stop-color="#0e2438"/>
+      <stop offset="1" stop-color="#163d4c"/>
+    </linearGradient>
+    <style>
+      text {font-family: 'Helvetica Neue', Arial, sans-serif; fill: #f8fcff;}
+      .sum {font-size: 52px; font-weight: bold; letter-spacing: -1px;}
+      .label {font-size: 25px; fill: #c9e1ed;}
+      .name {font-size: 31px; font-weight: bold;}
+      .meta {font-size: 22px; fill: #9bdacf; letter-spacing: 3px; font-weight: bold;}
+      .vote {font-size: 27px; font-weight: bold;}
+    </style>
+  </defs>
+  <rect width="1248" height="348" rx="26" fill="url(#sky)"/>
+  <path d="M302 174H358Q381 174 381 151V119Q381 96 404 96H464M358 174Q381 174 381 197V229Q381 252 404 252H464" fill="none" stroke="#8adace" stroke-width="4"/>
+  <circle cx="304" cy="174" r="7" fill="#8adace"/>
+  <text x="52" y="96" class="meta">YEAR THREE</text>
+  <text x="50" y="194" class="sum">£8,000</text>
+  <text x="52" y="238" class="label">to share</text>
+  <rect x="450" y="32" width="762" height="128" rx="18" fill="#203f52" stroke="#4f7284"/>
+  <rect x="450" y="188" width="762" height="128" rx="18" fill="#1a4851" stroke="#559085"/>
+  <path d="M471 70v52M471 226v52" stroke="#9bdacf" stroke-linecap="round" stroke-width="6"/>
+  <text x="499" y="91" class="name">Alice</text>
+  <text x="499" y="128" class="label">Has left</text>
+  <text x="499" y="247" class="name">Bob</text>
+  <text x="499" y="284" class="label">Still working</text>
+  <text x="723" y="112" class="sum">£4,000</text>
+  <text x="723" y="268" class="sum">£4,000</text>
+  <path d="M946 69v54M946 225v54" stroke="#b4d0d6" opacity=".45" stroke-width="2"/>
+  <text x="982" y="106" class="vote" style="fill:#d7e6ed">No vote</text>
+  <circle cx="1010" cy="252" r="23" fill="#fcd47c"/>
+  <path d="m999 251 8 8 14-15" fill="none" stroke="#123648" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1050" y="261" class="vote" style="fill:#ffe4a8">One vote</text>
+</svg>
