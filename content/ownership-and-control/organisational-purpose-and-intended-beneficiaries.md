@@ -35,6 +35,14 @@ The categories help with thinking and are not legal definitions. A single organi
 
 **Recipients.** Workers and donors may know little about people the service never reaches. A food bank that surveys visitors at its depot will miss households who cannot travel there. Ask outreach workers and people who went elsewhere, and test alternatives such as deliveries. Give recipients a way to challenge the choice even if they cannot attend meetings or pay a fee.
 
+## What a stated purpose can and cannot do
+
+A clear purpose guides choices that nobody foresaw. If the bus company exists to connect the village with work and care, the evening service comes before a new office. Rank the aims when they are likely to compete, since a list of ten equal priorities settles nothing.
+
+A purpose does not cancel a promise. A company cannot refuse to pay a driver because the money would serve the village better. Nor can a new board discover that the mission requires giving up a pension it dislikes. Use the purpose to decide what to promise next, and honour what has been promised already.
+
+Anyone can write a fine sentence about serving the community. Check who can enforce it, what happens when it costs money and [who can change the wording](../evidence-from-organisations/when-ownership-changed-hands.md#a-return-cap-that-was-removed).
+
 ## Look for the conflict first
 
 Workers may want higher pay and customers lower prices. Donors may like short projects with visible results, while recipients need steady support that nobody photographs. A public authority may insist on serving places that lose money. Name the conflict likely to recur, then [choose a form of ownership](../choosing-an-organisational-design/choosing-a-suitable-configuration.md) that handles it.

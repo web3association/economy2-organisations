@@ -14,7 +14,9 @@ Those benefits come from someone being able to decide and someone being able to 
 
 ## How control drifts away from the work
 
-Suppose five founders hold most of the votes. Over 20 years, 300 people join, the products change and the founders retire. The votes stay where they were. The founders still appoint the board, and the board still appoints the managers.
+Suppose five founders hold most of the votes. Over 20 years, 300 people join, the products change and the founders retire. The votes stay where they were.
+
+Authority then flows in one direction. **Shareholders choose the board, the board chooses the executives and the executives choose almost everyone else.** The 300 stand at the end of that chain with no vote at its start. Even if most of them think a manager is failing, the manager is safe while the founders are satisfied with the returns.
 
 Nobody has to do anything wrong for this to happen. An old allocation simply continues while everything around it changes. The holders know less each year about the work they govern. A buyer or an heir can take over their votes without joining the organisation or being chosen by anyone in it. In an ordinary sale, the money goes to the previous holder and the company receives nothing.
 
@@ -35,6 +37,14 @@ A worker who dislikes the leadership can find another job, and a customer can sh
 Leaving also gives up everything that was good about the organisation. A person who supports most of what it does may want to change one policy or one manager. A route to do that costs less than starting again.
 
 Higher pay does not close the gap either. A well-paid team can still face unsafe equipment, unworkable shifts or a manager who punishes complaints.
+
+## Is informal influence enough?
+
+Managers often listen without being obliged to. A respected engineer, an old friend of the director or a confident speaker can change a decision over lunch. Many good workplaces run this way, and much of it does no harm.
+
+It has three weaknesses. It favours people who are senior, sociable or close to those in charge. It disappears when a manager changes. And it is least available when it matters most, because a person with a serious complaint is often the person nobody wants to hear.
+
+A formal right does not depend on being liked. It tells a new cleaner and a long-serving engineer the same thing about when they will be consulted, what they can vote on and who must answer them. Keep the lunches as well. Good conversation makes formal rights easier to use and cannot replace them.
 
 ## How authority can pass to new people
 

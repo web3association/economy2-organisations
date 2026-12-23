@@ -16,13 +16,17 @@ Ask what the founder and an investor could still collect or control after their 
 
 Often it is close to one. A [worker cooperative](../choosing-an-organisational-design/worker-governed-organisations.md) with open admission, capital accounts and a protected reserve can meet all five requirements already. Temporary rights add a way to keep paying people after they leave, and they can be used in a company or trust as well. If members come and go rarely and share equally, an ordinary cooperative is probably the better choice.
 
-## How does this differ from Contributionism?
+## How does this relate to Contributionism?
 
-Contributionism is a published framework with its own commitments. This proposal grew out of it and turns the central idea into [five requirements](../temporary-financial-and-governance-rights/essential-requirements-and-optional-choices.md#how-this-relates-to-contributionism) that an organisation of any name can be checked against. It is then compared with every other form of ownership.
+Contributionism is the framework this proposal grew from. The whole argument is made here, including the [five requirements](../temporary-financial-and-governance-rights/essential-requirements-and-optional-choices.md#five-essential-requirements) that an organisation of any name can be checked against and the [comparison with other forms of ownership](../choosing-an-organisational-design/comparison-with-existing-organisational-models.md).
 
 ## What if my rights end before my work pays off?
 
 Then you could lose out, and the agreement should say so before you start. Work that pays off slowly needs [a longer period](../temporary-financial-and-governance-rights/how-long-should-rights-last.md), a fee or a share of what that particular work earns. The [investment example](../temporary-financial-and-governance-rights/investing-beyond-your-own-rights.md) shows how to match a claim to a project that outlasts your ordinary rights.
+
+## What if my old work becomes valuable after my rights end?
+
+Nothing more is owed unless the agreement says so. For work that may pay off late, agree a share of what it earns for a fixed period after the first sale. [Reviewing past contributions](../valuing-and-rewarding-contributions/reviewing-historical-contributions.md) compares the choices and explains when a law may help.
 
 ## Can an organisation like this compete with ordinary firms?
 
@@ -31,6 +35,10 @@ Worker-owned firms tend to perform at least as well as similar companies once th
 ## Does contribution always deserve a payment or a vote?
 
 Someone doing agreed work for a fee can be paid in full. A volunteer may want recognition or a say over how work is used. Someone harmed by a decision can deserve protection even if they contributed nothing. Separate [the reason for payment](../temporary-financial-and-governance-rights/contribution-types-and-eligibility-for-rights.md) from [the reason for influence](../temporary-financial-and-governance-rights/governance-rights-and-justified-differences.md).
+
+## Should everyone be paid the same?
+
+Equal pay works well for joint work among people who value security, and it becomes fragile when some could earn much more elsewhere. [A mixture](../choosing-an-organisational-design/cooperative-and-contribution-proportional-approaches.md) of equal shares and rewards for results can keep both groups.
 
 ## Can workers gain influence without buying shares?
 
@@ -42,7 +50,11 @@ Agree a simple method before the work starts. [Compare equal shares with more de
 
 ## Can a founder keep control?
 
-A founder can lead for as long as those entitled to choose believe they remain the best person. A [renewable term](../governance-and-accountability/leadership-roles-and-contracts.md#how-long-should-a-founder-lead) gives the founder time to deliver and somebody else the power to act when the arrangement fails.
+A founder can lead for as long as those entitled to choose believe they remain the best person. A [renewable term](../governance-and-accountability/founder-continuity-and-succession.md#a-mandate-that-can-survive-bad-news) gives the founder time to deliver and somebody else the power to act when the arrangement fails.
+
+## Would new owners just be short-sighted in a different way?
+
+They could be. A member with one year left can neglect the future as easily as a manager waiting for a bonus. [The remedy](../ownership-and-control/incentives-and-short-term-decisions.md) is to make whoever decides bear the later cost, and to let the people affected see it and object.
 
 ## Why should an investor accept a limit?
 
@@ -51,6 +63,10 @@ A reliable and sufficiently large return can be attractive. Where failure is com
 ## Must a large return last forever?
 
 No. A backer can receive half of [a successful discovery](../implementation-and-organisational-lifecycle/when-does-a-return-cap-prevent-investment.md#how-long-must-the-right-last) without any right to the next invention. Continuing equity has a stronger case when the ventures and their losses cannot be separated at reasonable cost. Retaining a permanent private claim puts the business outside full adoption. The power to appoint managers needs its own justification.
+
+## Should I accept lower pay now for a share later?
+
+Only if you could afford to lose it. Work out [the chance that your claim will be paid](../valuing-and-rewarding-contributions/risk-deferred-payment-and-return-expectations.md), which is lower than the chance that the company will survive, and ask for full pay as a real alternative.
 
 ## Does cheaper money make a worker buyout affordable?
 

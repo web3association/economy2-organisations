@@ -18,9 +18,11 @@
 * [Who owns what remains?](content/ownership-and-control/who-owns-what-remains.md)
 * [What conventional ownership gets right](content/ownership-and-control/what-conventional-ownership-gets-right.md)
 * [How widely is ownership shared?](content/ownership-and-control/how-widely-is-ownership-shared.md)
+* [Incentives and short-term decisions](content/ownership-and-control/incentives-and-short-term-decisions.md)
 * [Who should gain from an increase in value?](content/ownership-and-control/compensation-historical-claims-and-current-contributions.md)
 * [When should control change hands?](content/ownership-and-control/governance-historical-control-and-current-participation.md)
 * [When should a contribution stop earning rights?](content/ownership-and-control/contributions-deserve-rewards-but-not-perpetual-rights.md)
+* [How to judge an organisational design](content/ownership-and-control/the-design-objectives-for-an-alternative.md)
 
 ## Choosing an organisational design
 
@@ -32,6 +34,7 @@
 * [Should suppliers own the business?](content/choosing-an-organisational-design/supplier-ownership.md)
 * [Public ownership and common assets](content/choosing-an-organisational-design/public-ownership-and-common-assets.md)
 * [Mixed ownership and shared governance](content/choosing-an-organisational-design/mixed-ownership-and-shared-governance.md)
+* [Equal shares or rewards by contribution?](content/choosing-an-organisational-design/cooperative-and-contribution-proportional-approaches.md)
 * [Choosing a suitable configuration](content/choosing-an-organisational-design/choosing-a-suitable-configuration.md)
 
 ## Temporary financial and governance rights
@@ -47,18 +50,23 @@
 ## Valuing and rewarding contributions
 
 * [How much is each contribution worth?](content/valuing-and-rewarding-contributions/approaches-to-value-each-contribution.md)
+* [Risk and deferred pay](content/valuing-and-rewarding-contributions/risk-deferred-payment-and-return-expectations.md)
+* [Reviewing past contributions](content/valuing-and-rewarding-contributions/reviewing-historical-contributions.md)
 * [Allocating surplus and funding reinvestment](content/valuing-and-rewarding-contributions/allocating-surplus-and-funding-reinvestment.md)
 
 ## Governance and accountability
 
-* [Voting and delegated decisions](content/governance-and-accountability/voting-eligibility-and-voting-power.md)
-* [Leadership, founders and succession](content/governance-and-accountability/leadership-roles-and-contracts.md)
+* [Voting eligibility and voting power](content/governance-and-accountability/voting-eligibility-and-voting-power.md)
+* [Direct, delegated and representative decision-making](content/governance-and-accountability/direct-delegated-and-representative-decision-making.md)
+* [Leadership roles and contracts](content/governance-and-accountability/leadership-roles-and-contracts.md)
+* [Founder control and succession](content/governance-and-accountability/founder-continuity-and-succession.md)
 * [Contributor protections and dispute resolution](content/governance-and-accountability/contributor-protections-and-dispute-resolution.md)
 * [Decisions affecting communities and other stakeholders](content/governance-and-accountability/decisions-affecting-communities-and-other-stakeholders.md)
 
 ## Implementation and organisational lifecycle
 
 * [Starting an organisation with temporary rights](content/implementation-and-organisational-lifecycle/starting-an-organisation-with-temporary-rights.md)
+* [Operating and reviewing the agreement](content/implementation-and-organisational-lifecycle/tools-templates-and-operating-processes.md)
 * [Converting an existing organisation](content/implementation-and-organisational-lifecycle/converting-an-existing-organisation.md)
 * [Can the team afford to buy the business?](content/implementation-and-organisational-lifecycle/can-the-team-afford-the-business.md)
 * [Contribution records and verification](content/implementation-and-organisational-lifecycle/contribution-records-and-verification.md)
@@ -84,7 +92,7 @@
 * [Four years in a design studio](content/worked-examples-and-evaluation/a-minimal-end-to-end-example.md)
 * [Does the studio need expiring units?](content/worked-examples-and-evaluation/does-the-studio-need-expiring-units.md)
 * [Sell now or after the next expiry?](content/worked-examples-and-evaluation/selling-before-or-after-expiry.md)
-* [What happens if one rule changes?](content/worked-examples-and-evaluation/sensitivity-to-different-parameters.md)
+* [Sensitivity to duration, reserves and voting rules](content/worked-examples-and-evaluation/sensitivity-to-different-parameters.md)
 * [A care cooperative with 120 workers](content/worked-examples-and-evaluation/a-care-cooperative-with-120-workers.md)
 * [Fast growth, slow projects and thin margins](content/worked-examples-and-evaluation/growth-business-examples.md)
 * [Failure, delayed returns and other stress tests](content/worked-examples-and-evaluation/failure-delayed-returns-and-other-stress-tests.md)

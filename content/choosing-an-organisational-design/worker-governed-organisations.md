@@ -10,7 +10,7 @@ Worker control and worker ownership are separate. Workers can elect the managers
 
 ## What should workers decide?
 
-A useful starting point is one vote for each eligible worker on choosing leaders, changing the rules and selling the business. Teams handle daily methods, and managers handle what the members delegate. [Voting and delegated decisions](../governance-and-accountability/voting-eligibility-and-voting-power.md) covers the detail.
+A useful starting point is one vote for each eligible worker on choosing leaders, changing the rules and selling the business. Teams handle daily methods, and managers handle what the members delegate. [How each kind of decision can be made](../governance-and-accountability/direct-delegated-and-representative-decision-making.md) covers the detail.
 
 Decide who counts as a worker before the first vote.
 
@@ -22,20 +22,7 @@ Long waits and repeated temporary contracts protect the people already inside.
 
 ## Share equally or by contribution?
 
-Both can work. The choice is about what members want from each other.
-
-| | Equal or shared benefits | Rewards by assessed contribution |
-| --- | --- | --- |
-| Attracts people who value | Security, time and solidarity | Recognition of unusual effort or skill |
-| Works best when | Work is joint and output is hard to separate | Individual results are visible |
-| Main danger | Resentment of people who do less | Disputes, gaming the measure and neglect of colleagues |
-| Extra cost | Low | Time spent measuring and appealing |
-
-Most organisations mix them. A common basic share, pay bands by role and a small team bonus can sit together. Equal votes can sit beside unequal pay, since earning more says nothing about whose judgement should count for more on safety.
-
-A shared approach still needs standards. Someone has to notice when work is not done and say so. A cooperative can also compete hard against other firms, so sharing inside is no sign of comfort outside.
-
-Members can only agree to either approach if they understood it before joining and had some alternative. Compare [four ways to divide the same reward](../superintelligence-and-organisations/comparing-contributions.md) before adding detail.
+Members with equal votes still have to decide whether pay should be equal. Equal shares insure people against illness or a bad year and suit work that cannot be separated. Rewards for individual results help to keep people with better offers elsewhere, and cost time to measure. Most organisations mix the two. [Equal shares or rewards by contribution?](cooperative-and-contribution-proportional-approaches.md) works through a firm where equal pay begins to unravel and ways to prevent it.
 
 ## When members can gain by keeping newcomers out
 

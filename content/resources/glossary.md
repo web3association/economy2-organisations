@@ -20,6 +20,7 @@ The same person can be a worker, an investor and a customer. These terms disting
 | Contribution-linked right | A claim on rewards or a say in specified decisions earned through an accepted contribution. |
 | Contributor | A person or organisation making a recognised contribution. Being a contributor does not automatically mean they will receive every possible financial or governance right. |
 | Cooperative | An enterprise jointly owned and democratically controlled by its members to meet shared needs. Members can be workers, users, suppliers or several groups. |
+| Deferred pay | Pay agreed now and due later. If it is owed whatever happens it is a debt. If it depends on success it is a risk the worker has taken on. See [risk and deferred pay](../valuing-and-rewarding-contributions/risk-deferred-payment-and-return-expectations.md). |
 | Dilution | A fall in an existing holder's share of income, assets or votes when others receive new rights. The cash value of a smaller share can still rise. |
 | Employee ownership trust | A trust that holds shares in a company for the benefit of whoever works there at the time. |
 | Equity | An ownership interest exposed to gains and losses in the value remaining after prior claims. |
@@ -29,6 +30,7 @@ The same person can be a worker, an investor and a customer. These terms disting
 | Horizon problem | The reason someone has to reject a worthwhile investment that will pay off after [their own rights end](../temporary-financial-and-governance-rights/investing-beyond-your-own-rights.md). |
 | In transition | The organisation can demonstrate progress under a binding agreement to replace permanent private claims and powers, with no new perpetual rights. |
 | Incomplete contract | An agreement that leaves some situations unsettled, because nobody could foresee or describe them all. |
+| Late-success clause | A term giving someone a share of what their work earns for a fixed period after its first income, even if [their ordinary rights have ended](../valuing-and-rewarding-contributions/reviewing-historical-contributions.md). |
 | Optional mechanism | One way to carry out a commitment, such as a rolling claim on surplus. |
 | Organisation | A group of people working together in a structured way towards a shared purpose. An organisation may or may not have a separate legal identity. |
 | Ownership | A collection of legally recognised interests and powers, not a single indivisible right. Ownership may involve rights to income, assets, transfer, exclusion or control. A shareholder generally owns shares in a company, not the company's individual assets directly. |

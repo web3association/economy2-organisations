@@ -28,21 +28,6 @@ A discretionary bonus that managers can withdraw after the work is done gives wo
 
 Follow the agreement through a handover. Consider a trainer who leaves in June, with a payment due in December and authority to appoint a supervisor only while running the course. Ending the appointment power in June respects the limit on control. Cancelling the December payment would break an earlier promise. Continuing to pay it while giving the founder a permanent right to select every supervisor would leave control untouched.
 
-## How this relates to Contributionism
-
-[Contributionism](https://docs.contributionism.io) is the framework this proposal grew from, and it publishes [six core commitments](https://docs.contributionism.io/the-contributionist-framework/core-commitments-and-optional-choices) for organisations that use its name. The comparison here is wider. It covers every ownership model and treats temporary rights as one option among them. The five requirements let an organisation of any name show that its rights are temporary.
-
-| Contributionism's commitment | Covered by requirement | What the five requirements add |
-| --- | --- | --- |
-| Contribution-linked compensation | 3 | Newcomers must qualify on the same terms |
-| Appropriate governance participation | 2 and 3 | Those choosing a leader must be able to replace them |
-| Limits on historical rights | 1 and 2 | Sale proceeds and votes held through shares are included |
-| Protection of issued rights | 1 and 4 | Deals with connected companies cannot divert what is owed |
-| Accountable differences | 3 and 5 | A challenge goes to someone independent and can change the result |
-| Transparent arrangements | 5 | People can check how the rules were applied |
-
-Contributionism's page lists renewal, the treatment of remaining assets and verification as open questions. Requirement 4 and the [adoption checks](../implementation-and-organisational-lifecycle/verifying-adoption.md) offer answers to them. An organisation that wants to describe itself as Contributionist should follow that framework's own commitments as well.
-
 ## What counts as temporary?
 
 In the [design studio](../introduction/a-simple-worked-example.md), Alice's ordinary vote ends when she leaves in year two. Her earlier work earns her £4,000 in year three and £3,000 in year four. Her last entitlement to future distributions then ends. If the studio is late paying the £3,000, it still owes her the money.

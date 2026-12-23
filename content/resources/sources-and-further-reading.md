@@ -120,6 +120,24 @@ A short history of Sweden's plan to transfer shares to union-run funds, and its 
 
 The figures behind [how widely ownership is shared](../ownership-and-control/how-widely-is-ownership-shared.md). The first records where shareholders are based and the second how holdings are divided by wealth.
 
+## Incentives, pay and past contributions
+
+[**Value Destruction and Financial Reporting Decisions**](https://business.columbia.edu/sites/default/files-efs/pubfiles/12924/Rajgopal_value.pdf) **(2006), John R. Graham, Campbell R. Harvey and Shiva Rajgopal**
+
+A survey of 401 US financial executives on what they would give up to meet an earnings target. Read it with [**Are US Companies Too Short-Term Oriented?**](https://ideas.repec.org/h/nbr/nberch/13933.html) (2018) by Steven N. Kaplan, which finds little long-term evidence for the wider claim. Both inform the page on [short-term decisions](../ownership-and-control/incentives-and-short-term-decisions.md).
+
+[**Owner Incentives and Performance in Healthcare: Private Equity Investment in Nursing Homes**](https://ideas.repec.org/a/oup/rfinst/v37y2024i4p1029-1077..html) **(2024), Atul Gupta, Sabrina T. Howell, Constantine Yannelis and Abhinav Gupta**
+
+Estimates what happened to patients when one kind of owner took over homes whose quality is hard to judge from outside.
+
+[**The Limits of Equality: Insights from the Israeli Kibbutz**](https://ideas.repec.org/a/oup/qjecon/v123y2008i3p1111-1159..html) **(2008), Ran Abramitzky**
+
+Shows who leaves when income is shared equally and what persuades people to stay. Compare [Edward Lazear's study of piece rates](https://www.gsb.stanford.edu/faculty-research/publications/performance-pay-productivity) (2000) when [choosing between equal shares and individual rewards](../choosing-an-organisational-design/cooperative-and-contribution-proportional-approaches.md).
+
+[**Shanks v Unilever plc**](https://supremecourt.uk/uploads/uksc_2017_0032_judgment_7dd184b1cb.pdf) **(2019), Supreme Court of the United Kingdom**
+
+Works out an employed inventor's fair share of a benefit that arrived years after he left. It is a rare account of a [late review of a past contribution](../valuing-and-rewarding-contributions/reviewing-historical-contributions.md) decided on published reasons.
+
 ## Financing
 
 [**Financial Contracting Theory Meets the Real World**](https://www.nber.org/papers/w7660) **(2000), Steven N. Kaplan and Per Strömberg**

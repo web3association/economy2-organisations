@@ -43,6 +43,8 @@ Yes, and the damage runs in both directions. Someone about to leave can reject a
 
 Matching each cost with a claim on the same investment can restore the incentive without a permanent right. Agree a retention rule for routine spending. Use a project share or a capital account when an investment cuts payments people already expect. Longer rights help too, at the price of [a larger share for people who have left](../temporary-financial-and-governance-rights/how-long-should-rights-last.md).
 
+Conventional owners and managers [have short-term temptations as well](../ownership-and-control/incentives-and-short-term-decisions.md). That makes the comparison fairer and leaves the objection standing, because a saleable share gives its holder a reason to resist them.
+
 The objection keeps its force where gains are large, distant and impossible to trace. A permanent, saleable share can reward that kind of judgement. The design has no full equivalent.
 
 ## Can organisations obtain enough finance?

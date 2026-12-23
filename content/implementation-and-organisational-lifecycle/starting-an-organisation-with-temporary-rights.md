@@ -104,14 +104,6 @@ Try the awkward cases on paper. Each should give one answer that everyone accept
 
 Ask a possible new member, someone who has left and someone who was refused membership to explain what the agreement gives them. If they disagree, rewrite the clause.
 
-## Keep each version
+## After the first year
 
-If the period for units changes from three years to five, decide whether that covers only new units or existing ones too. Keep the rules under which each unit was issued. The answer should never depend on which version of a spreadsheet is open. For each number in the agreement, note its purpose, who set it and [when it will be reviewed](../temporary-financial-and-governance-rights/how-long-should-rights-last.md).
-
-## When a spreadsheet is no longer enough
-
-Larger organisations may need software that controls access, records approvals, sends statements and expires rights on time. It should carry out the agreed rules and add none of its own.
-
-Superintelligence could summarise evidence or notice an inconsistent award. Let people see and challenge any automated judgement that affects their pay or vote. A blockchain can show that an entry has not been altered. It cannot show that the entry was true or fair, and it makes mistakes harder to correct.
-
-Compare the time spent with the disputes avoided. If records nobody reads take a day a week, keep fewer records. After the first year, [check that the payments and votes match the agreement](verifying-adoption.md).
+Signing the agreement is the easy part. Someone has to keep each version, send the statements, expire units on the right day and notice when a number has stopped making sense. [Operating and reviewing the agreement](tools-templates-and-operating-processes.md) sets out a yearly routine and a register of the numbers. After the first year, [check that the payments and votes match the agreement](verifying-adoption.md).

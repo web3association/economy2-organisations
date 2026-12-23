@@ -2,7 +2,7 @@
 description: "Change one number at a time and see who gains, who loses and which result was luck."
 ---
 
-# What happens if one rule changes?
+# Sensitivity to duration, reserves and voting rules
 
 An agreement can look fair because of one lucky number. Change that number and look again. These calculations use the [studio's four years of accounts](a-minimal-end-to-end-example.md).
 

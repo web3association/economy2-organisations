@@ -4,7 +4,7 @@ description: "Judge every ownership model by the same tests, including the ones 
 
 # How ownership models compare
 
-A company pays its workers more this year by spending the money it needs to replace worn machinery. Next year's workers bear the cost. Another board holds back money for investment and pays itself fees out of it. Neither problem comes from one kind of owner, so judge each model by the results it is likely to produce.
+Ten kinds of organisation could run the same bus route, care home or software firm. Each would divide the money, the decisions and the risk differently.
 
 Start with the best arrangement available under current ownership. If a binding profit share or a negotiated say over hours would solve the problem, buying the business is an unnecessary expense. If conditions change so often that nobody can agree in advance what protection will be needed, the power to choose the next decision-maker becomes valuable.
 
@@ -12,17 +12,19 @@ Start with the best arrangement available under current ownership. If a binding 
 
 [Henry Hansmann's analysis of ownership](https://www.hup.harvard.edu/books/9780674001718) suggests a method. What does a group lose when someone else controls the enterprise? What would it spend on finance, monitoring and collective decisions if it took control itself? Ask both questions about investors, workers, users and suppliers. The cheapest arrangement for one group can be costly for people who cannot leave.
 
-## Seven tests
+## Nine tests
 
-First rule out any option that cannot meet its legal obligations or would expose people to serious harm. Then apply these tests over the same period.
+Rule out any option that cannot meet its legal obligations, cannot pay what it promises or would expose people to serious harm. Then ask nine questions over the same period. [How to judge an organisational design](../ownership-and-control/the-design-objectives-for-an-alternative.md) explains each one and what to do when they conflict.
 
 1. **Gains.** Do the people whose work or money creates value receive a fair and dependable part of it, including after they leave?
 2. **Finance.** Will people who can afford a loss put money into useful work?
 3. **Voice.** Can the people affected by important decisions influence them and replace those in charge?
 4. **Newcomers.** Can later contributors earn a comparable share and say?
 5. **Continuity.** Do the purpose and earlier promises survive a change of people?
-6. **Automation.** Does anyone outside the ownership group benefit, and does someone stay responsible, when little work is left?
-7. **Running cost.** How much time and money does the arrangement itself use up?
+6. **Decisions.** Can it make informed decisions in time?
+7. **Adaptation.** Can it try a rule, learn and change it without breaking a promise?
+8. **Automation.** Does anyone outside the ownership group benefit, and does someone stay responsible, when little work is left?
+9. **Running cost.** How much time and money does the arrangement itself use up?
 
 ## How each model scores
 
@@ -30,22 +32,22 @@ The ratings describe a well-run example of each model with its usual features. T
 
 | Model | Strong on | Weak on | Running cost |
 | --- | --- | --- | --- |
-| [Shareholder company](../ownership-and-control/what-conventional-ownership-gets-right.md) | Finance | Gains, voice, newcomers, automation | Low |
+| [Shareholder company](../ownership-and-control/what-conventional-ownership-gets-right.md) | Finance, decisions | Gains, voice, newcomers, automation | Low |
 | The same company with [bargaining and a binding profit share](worker-voice-without-shares.md) | Finance, newcomers | Automation | Medium |
-| [Worker cooperative](worker-governed-organisations.md) | Gains, voice | Finance, automation | Medium |
-| Employee ownership trust | Newcomers, continuity | None | Low |
+| [Worker cooperative](worker-governed-organisations.md) | Gains, voice, adaptation | Finance, automation | Medium |
+| Employee ownership trust | Newcomers, continuity, decisions | None | Low |
 | [User cooperative](consumer-and-donor-governed-organisations.md) | Voice, newcomers, automation | None | Medium |
 | [Supplier cooperative](supplier-ownership.md) | Gains, voice | None | Medium |
 | [Public ownership](public-ownership-and-common-assets.md) | Finance, newcomers, automation | None | Medium |
-| Purpose trust or steward ownership | Continuity | Voice | Low |
-| [Several groups sharing control](mixed-ownership-and-shared-governance.md) | Voice | None | High |
-| [Temporary financial and governance rights](../temporary-financial-and-governance-rights/essential-requirements-and-optional-choices.md) | Gains, voice, newcomers | Finance | Medium to high |
+| Purpose trust or steward ownership | Continuity | Voice, adaptation | Low |
+| [Several groups sharing control](mixed-ownership-and-shared-governance.md) | Voice | Decisions | High |
+| [Temporary financial and governance rights](../temporary-financial-and-governance-rights/essential-requirements-and-optional-choices.md) | Gains, voice, newcomers, adaptation | Finance | Medium to high |
 
 No model does well on every test. Decide which failure would do the most harm in your case and start with the models that avoid it.
 
 ## Shareholder companies
 
-Shares can raise large sums without promising repayment. Holders can sell, and the law is familiar. Work alone earns no share or vote, while a holder can keep both without any continuing involvement.
+Shares can raise large sums without promising repayment. A board can act quickly, holders can sell and the law is familiar. Work alone earns no share or vote, while a holder can keep both without any continuing involvement.
 
 Keep investor ownership where many people can supply capital, no group of users or workers could absorb the losses and customers can switch to a rival. Bargaining and a binding profit share can then do much of the work of a new ownership model at a lower price. The weak point is durability. A profit share that management can withdraw is a favour. One written into contracts gives workers a claim they can enforce without holding shares.
 
@@ -53,11 +55,13 @@ Keep investor ownership where many people can supply capital, no group of users 
 
 Membership and votes follow work, and the surplus goes to those who create it. The difficulty is money. Members have limited savings and carry the risk of losing job and savings together, which helps to explain [why these firms are rare](why-are-worker-owned-firms-rare.md). Established members can also gain by keeping newcomers out.
 
+A cooperative that shares each year's surplus carries few old promises, so members can change a rule that is not working. Raising money for a long project is harder for the same reason.
+
 Cooperatives differ. Check how new workers qualify, when a vote ends and what a departing member can claim. Many already meet the [five requirements for temporary rights](../temporary-financial-and-governance-rights/essential-requirements-and-optional-choices.md).
 
 ## Employee ownership trusts
 
-A trust holds shares for whoever works there at the time. The [UK guide to mutual ownership](https://www.gov.uk/guidance/mutual-ownership-a-guide-for-businesses) describes trusts that hold a controlling interest. Nobody has to buy in or sell out, so newcomers share on equal terms and the business can outlast its founder.
+A trust holds shares for whoever works there at the time. The [UK guide to mutual ownership](https://www.gov.uk/guidance/mutual-ownership-a-guide-for-businesses) describes trusts that hold a controlling interest. Nobody has to buy in or sell out, so newcomers share on equal terms and the business can outlast its founder. Managers run the firm day to day much as they would in any company.
 
 Leavers usually receive nothing from later profits, and staff may have little say over the trustees. Ask who appoints the trustees, how benefits are shared and whether a founder can choose every future appointment. If one can, permanent control has survived inside the trust.
 
@@ -69,15 +73,15 @@ These models score better on automation because users and residents remain when 
 
 ## Purpose trusts and steward ownership
 
-The structure protects a purpose by separating control from private gain, often with limits on sales and returns. It can preserve an organisation for generations. It can also leave workers and users with little say, and stewards who choose their own successors answer to nobody. [Novo Nordisk's foundation](../evidence-from-organisations/ownership-in-practice.md#where-can-control-concentrate-after-a-founder-leaves) shows both sides.
+The structure protects a purpose by separating control from private gain, often with limits on sales and returns. It can preserve an organisation for generations. It can also leave workers and users with little say, and stewards who choose their own successors answer to nobody. A purpose written to be hard to change is also hard to correct when the world moves on. [Novo Nordisk's foundation](../evidence-from-organisations/ownership-in-practice.md#where-can-control-concentrate-after-a-founder-leaves) shows both sides.
 
 ## Several groups sharing control
 
-Workers, users and producers can each hold votes or reserve particular decisions. The cost is complexity, with rules needed for eligibility, conflict and deadlock. Accept it when no single group can be trusted with every choice.
+Workers, users and producers can each hold votes or reserve particular decisions. The cost is slower decisions and more complexity, with rules needed for eligibility, conflict and deadlock. Accept it when no single group can be trusted with every choice.
 
 ## Temporary financial and governance rights
 
-Each contribution earns a claim that ends, and votes follow participation. New contributors qualify on the same terms and leavers keep a share for a period. This does better than the alternatives where **benefits arrive after people leave and membership keeps changing**.
+Each contribution earns a claim that ends, and votes follow participation. New contributors qualify on the same terms and leavers keep a share for a period. Rules can improve for new work while older terms run out, so a mistake in the first agreement does not last for ever. This does better than the alternatives where **benefits arrive after people leave and membership keeps changing**.
 
 It has three weaknesses. [Investors may refuse a claim that ends](../implementation-and-organisational-lifecycle/when-does-a-return-cap-prevent-investment.md), or charge more for it. [Members may neglect investments](../temporary-financial-and-governance-rights/investing-beyond-your-own-rights.md) that pay off after their rights expire unless separate claims cover them. And someone has to keep records and settle disputes. The complete combination is also untested.
 
@@ -99,12 +103,6 @@ It has three weaknesses. [Investors may refuse a claim that ends](../implementat
 | Many small suppliers face one buyer | Supplier cooperative | Rarely |
 
 A cooperative with open admission, active membership and capital accounts is the closest rival, and in many places the better first choice, because banks and lawyers already know it. Ask what a rolling share would add before replacing it.
-
-## When the tests conflict
-
-Suppose a treatment centre can recruit more nurses by offering them a share of fees. If the same people decide whom to treat, they may favour profitable cases. Separate clinical decisions from the financial allocation and check waiting times for the patients who need the most support. If the conflict persists, secure pay under a collective agreement may be better.
-
-Give most weight to the loss that is hardest to reverse. Where missed care causes lasting harm, access comes before higher rewards. Where a financing gap would close the only centre, continued funding becomes a condition of every other aim. [Choose the first change](../choosing-a-reform/which-rights-should-change-first.md) in the light of those constraints.
 
 ## Which combinations deserve a trial?
 

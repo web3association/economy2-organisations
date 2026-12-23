@@ -20,6 +20,14 @@ The relative may already provide unpaid care every day. Paying for a test recogn
 
 The same distinction applies to power. It can be reasonable for maintainers to decide how to release a technical update. That gives them no special entitlement to decide a public election or whose needs count in a community. [Political membership and democratic authority](../resources/connections-to-related-topics.md) require their own justification.
 
+## Gains that nobody in the organisation created
+
+The cooperative's software also depends on public roads, a legal system, schools and centuries of mathematics. No member produced these, and none can be charged with the whole debt. If every member received exactly what they added, part of the income would still come from people who will never send an invoice.
+
+Income is a poor guide to social value for the same reason. A firm can earn a great deal by serving people who are able to pay, by owning a good location or by leaving others to clear up its waste. A hospice can earn little and matter a great deal. **A fair division inside a profitable firm does not show that the firm deserves everything it earns.**
+
+Some claims rest on no contribution at all. A child, a person who is seriously ill and someone too old to work are entitled to care because they need it. A citizen can vote and a resident can use the library because they belong there. Asking what they contributed gets the question wrong. These claims are met through families, public services and law, and paying for them is a question for [public revenue](relationship-to-land-money-and-wider-economic-reform.md), beyond any single organisation.
+
 ## Let the record end
 
 A verified account of work can help a developer claim payment or demonstrate experience elsewhere. A permanent rating that combines work, care, purchases and political participation would expose private relationships and give whoever sets the categories power over unrelated decisions. Let people verify the particular claim, contest errors and withhold irrelevant details.

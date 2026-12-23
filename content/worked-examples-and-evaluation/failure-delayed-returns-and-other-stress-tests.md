@@ -16,7 +16,7 @@ Even postponing the entire loan payment leaves £3,000 of bills uncovered. Show 
 
 An organisation issues three-year rights and makes no surplus until year four. The rights expire worthless. That can be a fair result if everyone knew it was possible and had been paid for their work. It is unfair if the rights were presented as pay.
 
-Extending them after the event takes money from later workers, and the people voting may be the ones who gain. Decide at the start whether a late success leads to [a review](../valuing-and-rewarding-contributions/approaches-to-value-each-contribution.md#should-old-contributions-be-looked-at-again), a longer right for certain work or nothing.
+Extending them after the event takes money from later workers, and the people voting may be the ones who gain. Decide at the start whether a late success leads to [a review](../valuing-and-rewarding-contributions/reviewing-historical-contributions.md), a longer right for certain work or nothing.
 
 ## The manager waits for rights to expire
 

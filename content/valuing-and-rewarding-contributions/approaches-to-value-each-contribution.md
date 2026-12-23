@@ -18,7 +18,7 @@ These can differ widely. A cheap idea can save a business. An expensive project 
 
 ## Money, equipment and ideas
 
-**Money** is easy to count and hard to price. A £100,000 investment is £100,000 on the day it arrives. The fair return depends on [when it is repaid, how likely a loss is](../implementation-and-organisational-lifecycle/financing-agreements-and-investor-protections.md) and what else the investor could have done.
+**Money** is easy to count and hard to price. A £100,000 investment is £100,000 on the day it arrives. The fair return depends on [when it is repaid, how likely a loss is](risk-deferred-payment-and-return-expectations.md) and what else the investor could have done.
 
 **Equipment** can be valued by its resale price, replacement cost or rent. First settle whether it has been given, sold or lent. A machine lent for a year should not be credited at its full price.
 
@@ -54,13 +54,7 @@ Let people see the evidence, correct mistakes and challenge a result before some
 
 ## Should old contributions be looked at again?
 
-Sometimes a contribution proves its worth long after payment. Decide in advance which can be reviewed, when and on what grounds, such as large projects with a long development time. Routine work needs no second look.
-
-* If the original agreement covers later success, follow it.
-* If it does not, the organisation can make a new award with its own reasons and independent approval.
-* If the award was wrong because of an error or a hidden fact, correct it.
-
-Set a closing date. A payment decision that can be reopened for ever settles nothing, and people with old claims should not be the judges of their own importance. Routine extensions for earlier work would fail the [protection against circumvention](../temporary-financial-and-governance-rights/essential-requirements-and-optional-choices.md#five-essential-requirements). Thanks, credit and learning cost little and need no deadline.
+Sometimes a contribution proves its worth long after payment. Decide in advance which work can be reviewed, when and on what grounds, and set a closing date. If the agreement covers later success, follow it. If it does not, the organisation can make a new award with its own reasons and independent approval. [Reviewing past contributions](reviewing-historical-contributions.md) compares the options, including a claim that took an inventor 37 years to settle.
 
 ## A valuation is not a debt
 

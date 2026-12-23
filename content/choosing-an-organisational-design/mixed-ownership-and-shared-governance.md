@@ -30,7 +30,19 @@ For less serious changes, a right to make the board think again may be enough. F
 
 Several groups can share decisions while one of them owns the organisation. Workers might run a shop day to day, customers might elect a service committee and a lender might have to approve new debt. The reverse is common too. Several groups can own shares and leave one team in charge.
 
-Ask how secure each say is. A customer committee that managers can abolish is a favour. If customers rely on it, put it in a contract or the constitution, where the owner cannot remove it alone.
+## How secure is each say?
+
+Two groups can both be told that they have a voice and hold very different things. Ask who could take it away.
+
+| How the say is held | Example | Who can remove it |
+| --- | --- | --- |
+| Informal | Managers usually ask the nurses first | Anyone who stops asking |
+| Delegated | A committee sets rotas under the board's authority | The board, at any meeting |
+| In a contract | The funder must approve new loans | Both parties together, or when the contract ends |
+| In the constitution | Patients must consent to a permanent cut in visits | A special majority, and the patients if the clause says so |
+| Required by law | A safety regulator can stop unsafe work | The legislature |
+
+None of these is wrong in itself. An informal habit suits small matters, and a delegated power can be corrected quickly. Problems begin when people rely on a say that is weaker than they think. If customers depend on a committee that managers can abolish, move it down the table.
 
 ## Whose side is a representative on?
 

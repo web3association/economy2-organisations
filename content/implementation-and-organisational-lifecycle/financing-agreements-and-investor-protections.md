@@ -21,25 +21,13 @@ Someone who puts in £50,000 wants to know three things. What could I lose? What
 
 ## What reward does the risk justify?
 
-Suppose a contributor could lose £70,000 and has a 90% chance of receiving the full agreed payment. If failure returns nothing, the payment that breaks even on average is £70,000 ÷ 0.9, about £77,778. Adding 10% would give 0.9 × £77,000 = £69,300 on average, which is less than they put in.
-
-Now put both outcomes a year away. The contributor wants 5% for waiting, and could recover £15,000 on failure. The target is £73,500. Recovery contributes 0.1 × £15,000 = £1,500 on average. Success must therefore pay (£73,500 − £1,500) ÷ 0.9 = £80,000.
-
-If the chance of success falls to 80%, the same terms yield 0.8 × £80,000 + 0.2 × £15,000 = £67,000 on average. Reconsider the financing if its appeal rests on an estimate that neither party can check. Even at 90%, someone who depends on this one project must be able to bear the £55,000 loss on failure.
-
-Three warnings apply to any such sum.
-
-* **Count each risk once.** A bonus, a multiplier and a high interest rate can all be paying for the same danger.
-* **Difficult work is not the same as risky work.** Skill earns pay. Risk earns a reward for possible loss.
-* **Set the terms before the result is known.** Afterwards, insiders can declare any success to have been extremely risky.
+Work out the payment that would leave the person providing the money no worse off on average, then add something for waiting. Someone who could lose £70,000, recovers £15,000 on failure, wants 5% for a year's delay and has a 90% chance of success needs £80,000 when things go well. If the chance is really 80%, the same terms pay £67,000 on average, which is less than they put in. [Risk and deferred pay](../valuing-and-rewarding-contributions/risk-deferred-payment-and-return-expectations.md) shows the working, why losses that arrive together matter and how to avoid counting one risk twice.
 
 A fair price can still be unaffordable. If the business could never earn £80,000, reduce the project, find another source or stop.
 
 ## When workers carry the risk
 
-A worker who agrees to be paid later has lent money to their employer. Record the unpaid wage as a debt. Counting it again as a fresh cash investment would reward the same sum twice. A worker who has been paid in full may still worry about their job, but has no unpaid wage at risk.
-
-An investor can spread money across many companies. A worker has one job, so the same loss hurts more. Check minimum pay rules first. The [UK guidance](https://www.gov.uk/national-minimum-wage/who-gets-the-minimum-wage) explains that eligible workers keep their entitlement even if they agree to less.
+A worker who agrees to be paid later has lent money to their employer. Record the unpaid wage as a debt. An investor can spread money across many companies, while a worker has one job, so the same loss hurts more. Look for outside finance first, and use [the checks for deferred pay](../valuing-and-rewarding-contributions/risk-deferred-payment-and-return-expectations.md#before-a-worker-accepts) before asking anyone to wait.
 
 ## When a revenue share drains the business
 

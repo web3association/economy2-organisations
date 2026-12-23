@@ -24,6 +24,14 @@ Suppose two workers can each exchange £2,000 of a cash award now for a one-in-f
 
 Compare a common entitlement to £1,000 now and a one-in-four chance of £4,000 later. Everyone shares the upside and gets something immediately, but the first worker is still £1,000 short today. If cash now matters more, keep the full award available and seek risk finance elsewhere.
 
+## What workers can already claim
+
+Workers in ordinary companies have rights too. A wage is owed whether or not the product sells. A written bonus can be enforced, and many countries give employees a right to be consulted about redundancies or a transfer of the business. Pretending that they have nothing would weaken the argument.
+
+The gap lies in what these rights leave out. Suppose an engineer's idea halves the cost of a product and saves £500,000 a year for ten years. Her wage covers her hours. Unless her contract or the law says otherwise, she has no claim on the saving. [UK patent law](../valuing-and-rewarding-contributions/reviewing-historical-contributions.md#a-real-case-that-took-37-years) makes a rare exception for some inventions. Her employer may offer a promotion, a bonus or a handshake.
+
+That makes a fair result depend on goodwill. A good employer may reward her well, and a later one may forget who she was. The owners' share of the same saving needs nobody's goodwill, because it arrives automatically with the shares.
+
 ## What a permanent claim does over time
 
 An organisation pays market wages, shares gains with all current staff and leaves an early backer 10% of every future distribution. The backer has already received the agreed principal. For the next ten years £100,000 a year is available before the split. The claim pays another £100,000 over those years.
