@@ -15,9 +15,19 @@ Pay people for their work first. Then decide whether they should also share in w
 | Team bonus | Joint work that cannot be separated | Disputes over who counts as the team |
 | Payment for staying | Keeping skills during a critical period | Earned pay being disguised as a reward for staying |
 | Share of surplus | Joint gains that arrive later | Managers deciding whether there is a surplus |
-| Shared benefits | Time off, training, healthcare or a pension | Benefits only some people can use |
+| Shared benefits | Time off, flexible hours, training, healthcare, a pension or an emergency fund | Benefits only some people can use |
 
 Use as few as possible. Each addition needs rules, records and explanations, and two schemes can pay for the same result. Bonuses should not replace a decent basic wage. Purpose, craft and good colleagues matter as well, and are never a reason to pay less than was agreed.
+
+## Is it earned, or a reward for staying?
+
+A nurse is told she has a £3,000 bonus, payable next December. She leaves in October and receives nothing. Whether that is fair depends on what she was told the money was for.
+
+* **Earned pay that arrives later** belongs to her when she leaves.
+* **A reward for staying** depends on being there in December, and should say so when it is offered.
+* **A payment that depends on a result**, such as a new ward opening on time, turns on the result. Say whether someone who leaves first still qualifies.
+
+Write the type beside the amount. Nobody should discover after leaving that money they thought was earned had been a reason to stay.
 
 ## Who qualifies?
 
@@ -47,4 +57,4 @@ A public body or charity may be barred from paying out its surplus. Its workers 
 
 Separate repayment of the sum advanced from the reward for supplying it. In the [studio loan](../worked-examples-and-evaluation/a-minimal-end-to-end-example.md), £24,000 of payments returns £20,000 of principal and provides £4,000 above it over three years. The studio must budget for both. [Financing agreements](../implementation-and-organisational-lifecycle/financing-agreements-and-investor-protections.md) covers how to price the risk and which protections a lender needs.
 
-A worker who agrees to be paid later is lending too. Record the unpaid wage as a debt and any reward for waiting separately. Minimum wage law still applies, as the [UK guidance](https://www.gov.uk/national-minimum-wage/who-gets-the-minimum-wage) explains.
+A worker who agrees to be paid later is lending too. Record the unpaid wage as a debt and any reward for waiting separately, and check [what the worker could lose](../valuing-and-rewarding-contributions/risk-deferred-payment-and-return-expectations.md) before asking. Minimum wage law still applies, as the [UK guidance](https://www.gov.uk/national-minimum-wage/who-gets-the-minimum-wage) explains.

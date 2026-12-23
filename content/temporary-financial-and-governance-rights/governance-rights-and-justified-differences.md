@@ -36,6 +36,12 @@ Answer three questions for each decision.
 | Changing an existing right | The people who hold it |
 | Purpose and protected assets | An independent guardian as well as the members |
 
+## Same pay rules, different decisions
+
+Comparable workers should qualify for the same rewards. They can still make different decisions. A supervisor might approve a particular piece of work, while the whole team elects the person who reviews the supervisor.
+
+Pay follows from what someone contributed, so similar work points to similar terms. Authority depends on what is being decided, who knows most about it and who would be harmed by a mistake. Give a reason for each difference and a way to challenge its misuse.
+
 ## Voting rights and money can end at different times
 
 In the [studio](../introduction/a-simple-worked-example.md), Alice can challenge a charge that reduces her payment after leaving. Give her access to the calculation and independent review of transactions with Bob's other business. A veto on every new client would protect much more than the claim at stake. After her final award, retain the right to correct mistakes affecting amounts due.

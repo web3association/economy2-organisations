@@ -18,7 +18,7 @@ A company has two workers in year one, eight in year two and 20 in year three. T
 
 The founders hold 300 each, or 20% between them, before any unit has expired. Hiring alone has cut their share. That is fair if the later work creates most of the value. It is unfair if they worked unpaid or built the product before anyone else arrived.
 
-Deal with that directly. Repay deferred pay as a debt, agree a founding award with a limit or give certain work a longer period. Keep [the founders' authority to lead](../governance-and-accountability/leadership-roles-and-contracts.md) out of it. A shrinking share of the surplus is no reason for permanent control.
+Deal with that directly. Repay deferred pay as a debt, agree a founding award with a limit or give certain work a longer period. Keep [the founders' authority to lead](../governance-and-accountability/founder-continuity-and-succession.md) out of it. A shrinking share of the surplus is no reason for permanent control.
 
 ## When success takes seven years
 
