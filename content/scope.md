@@ -2,20 +2,19 @@
 
 ## What is covered
 
-* **Introduction** explains the argument through a design studio whose founder leaves before a client pays.
-* **Ownership and control** examines who holds the assets, who takes the remaining value and when enduring rights help or hinder the organisation.
-* **Choosing an organisational design** compares investor, worker, user, supplier, public, trust and mixed arrangements with agreements that can change decisions under existing ownership.
-* **Which contributions justify which rights?** examines why comparable contributors can receive different terms and which differences are defensible.
-* **Temporary financial and governance rights** explains the five requirements for full adoption and which decisions each organisation can make for itself.
-* **Valuing and rewarding contributions** covers current pay, deferred claims, shared benefits, risk, individual assessment and reinvestment.
-* **Governance and accountability** covers voting, representation, delegation, leadership, appeals and people affected outside the organisation.
-* **Implementation and organisational lifecycle** covers formation, conversion, finance, departure, sale and closure, including how to test a purchase through successive weak years and verify claims of adoption.
-* **Superintelligence** considers cooperation, attribution, ownership and who can change a service's purpose or correct mistakes once machines do the work. [P = NP and the studio](superintelligence-and-organisations/if-p-equals-np-who-keeps-the-gains-from-automation.md) compares faster design with the cost of establishing authority.
-* **Worked examples and evaluation** follows the money in contrasting businesses and tests how growth, loss, expiry and a sale change the outcome.
-* **Evidence from organisations** separates findings about income, productivity, control and survival from claims that still need testing.
-* **Choosing a reform** covers objections, priorities, trials and the role of public policy.
-* **Organisations and the wider economy** identifies where an organisational agreement leaves broader social questions unresolved.
-* **Resources** provides connections to related topics, a glossary and sources for further investigation.
+* **Introduction:** the argument in brief, a design studio whose founder leaves before a client pays and answers to common questions.
+* **Ownership and control:** why firms need an owner, what conventional shares do well, how widely ownership is shared and when a past contribution should stop earning rights.
+* **Choosing an organisational design:** the same tests for investor, worker, user, supplier, public, trust and mixed ownership, and for agreements that change decisions without a new owner.
+* **Temporary financial and governance rights:** the five requirements for full adoption, how long rights should last and how to protect investment that outlasts them.
+* **Valuing and rewarding contributions:** how to judge work, money, equipment and ideas, and how to divide or keep what is left.
+* **Governance and accountability:** voting, delegation, leadership, appeals and people affected outside the organisation.
+* **Implementation and organisational lifecycle:** a completed founding agreement, conversion, finance, records, departure, sale, closure and checks on a claim of adoption.
+* **Superintelligence:** who gains when machines do the work, who answers for a company with no staff and how to hand over control.
+* **Worked examples and evaluation:** a two-person studio, a care cooperative with 120 workers and businesses under growth, loss, expiry and sale.
+* **Evidence from organisations:** findings on income, investment, control and survival, and cases where protections were removed.
+* **Choosing a reform:** objections, priorities, trials and public policy.
+* **Organisations and the wider economy:** the questions about land, money and inheritance that an organisation cannot settle alone.
+* **Resources:** connections to related topics, a glossary and sources.
 
 ## What is not covered
 

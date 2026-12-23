@@ -12,9 +12,25 @@ No. Start with [what needs to change](../choosing-a-reform/which-rights-should-c
 
 Ask what the founder and an investor could still collect or control after their agreed terms end. Then ask how a newcomer qualifies. Full adoption requires [evidence for all five requirements](../implementation-and-organisational-lifecycle/verifying-adoption.md) across the organisation. An enforceable staff profit share with permanent shareholder control is partial adoption. A bonus that management can withdraw at will gives staff no such right. An organisation in transition must show progress under a [binding agreement covering both money and power](../implementation-and-organisational-lifecycle/converting-an-existing-organisation.md#when-is-an-organisation-in-transition).
 
+## Isn't this just a cooperative?
+
+Often it is close to one. A [worker cooperative](../choosing-an-organisational-design/worker-governed-organisations.md) with open admission, capital accounts and a protected reserve can meet all five requirements already. Temporary rights add a way to keep paying people after they leave, and they can be used in a company or trust as well. If members come and go rarely and share equally, an ordinary cooperative is probably the better choice.
+
+## How does this differ from Contributionism?
+
+Contributionism is a published framework with its own commitments. This proposal grew out of it and turns the central idea into [five requirements](../temporary-financial-and-governance-rights/essential-requirements-and-optional-choices.md#how-this-relates-to-contributionism) that an organisation of any name can be checked against. It is then compared with every other form of ownership.
+
+## What if my rights end before my work pays off?
+
+Then you could lose out, and the agreement should say so before you start. Work that pays off slowly needs [a longer period](../temporary-financial-and-governance-rights/how-long-should-rights-last.md), a fee or a share of what that particular work earns. The [investment example](../temporary-financial-and-governance-rights/investing-beyond-your-own-rights.md) shows how to match a claim to a project that outlasts your ordinary rights.
+
+## Can an organisation like this compete with ordinary firms?
+
+Worker-owned firms tend to perform at least as well as similar companies once they exist. [Few are created](../choosing-an-organisational-design/why-are-worker-owned-firms-rare.md), mostly because workers have little to invest and founders get a better price from investors. Temporary rights leave those two problems largely unsolved. They suit businesses that need modest capital, or whose owner wants to pass them on.
+
 ## Does contribution always deserve a payment or a vote?
 
-Someone doing agreed work for a fee can be paid in full. A volunteer may want recognition or a say over how work is used. Someone harmed by a decision can deserve protection even if they contributed nothing. Separate [the reason for payment](../temporary-financial-and-governance-rights/contribution-types-and-eligibility-for-rights.md) from [the reason for influence](../which-contributions-justify-which-rights/when-different-governance-rights-are-justified.md).
+Someone doing agreed work for a fee can be paid in full. A volunteer may want recognition or a say over how work is used. Someone harmed by a decision can deserve protection even if they contributed nothing. Separate [the reason for payment](../temporary-financial-and-governance-rights/contribution-types-and-eligibility-for-rights.md) from [the reason for influence](../temporary-financial-and-governance-rights/governance-rights-and-justified-differences.md).
 
 ## Can workers gain influence without buying shares?
 
@@ -26,7 +42,7 @@ Agree a simple method before the work starts. [Compare equal shares with more de
 
 ## Can a founder keep control?
 
-A founder can lead for as long as those entitled to choose believe they remain the best person. A [renewable term](../governance-and-accountability/founder-continuity-and-succession.md) gives the founder time to deliver and somebody else the power to act when the arrangement fails.
+A founder can lead for as long as those entitled to choose believe they remain the best person. A [renewable term](../governance-and-accountability/leadership-roles-and-contracts.md#how-long-should-a-founder-lead) gives the founder time to deliver and somebody else the power to act when the arrangement fails.
 
 ## Why should an investor accept a limit?
 

@@ -49,7 +49,7 @@ Workers can secure board representation, a contractual profit share or a right t
 
 **New activities under a different structure**
 
-A new subsidiary, project or organisation may adopt contribution-linked arrangements. Transfers of assets, opportunities or staff must respect the duties and rights associated with the existing organisation. Creating a new entity doesn't mean that the value can be stripped away from existing claimants.
+A new subsidiary, project or organisation may adopt contribution-linked arrangements. Transfers of assets, opportunities or staff must respect the duties and rights associated with the existing organisation. A new entity cannot be used to strip value from people with existing claims.
 
 ## Valuing the transition
 

@@ -4,11 +4,11 @@ description: "How members can hand over responsibility for an organisation run m
 
 # Who governs after the last worker leaves?
 
-Agree succession while members can still vote. A firm that needs no employees can still owe money, provide an essential service and need someone able to stop it. Test a handover when [the proposed replacement depends on the outgoing supplier](if-p-equals-np-who-keeps-the-gains-from-automation.md).
+Agree succession while members can still vote. A firm that needs no employees can still owe money, provide an essential service and need someone able to stop it. Without a deliberate choice, [the gains go to whoever holds the shares](when-a-company-needs-no-workers.md).
 
 ## Change one year in Alice and Bob's firm
 
-In [year three](../worked-examples-and-evaluation/a-minimal-end-to-end-example.md), £17,000 opening cash plus £24,000 from operations, less £8,000 for finance and £8,000 distributed, leaves £25,000. The £37,000 balance belongs to the end of year four.
+In [year three](../worked-examples-and-evaluation/a-minimal-end-to-end-example.md), £17,000 opening cash plus £24,000 from operations, less £8,000 for finance and £8,000 distributed, leaves £25,000.
 
 Alice has left. If Bob remains eligible and earns the year's units, each holds 200 active units and receives £4,000. If he leaves before earning them, Alice's 200 and Bob's 100 divide the same distribution into £5,333.33 and £2,666.67. Check eligibility, expiry and whether anyone can approve the distribution before making it.
 
@@ -47,6 +47,14 @@ Test a captured trust, an absent steward and a job invented solely to preserve a
 Suppose a trust succeeds the last worker and the accounts show £25,000. Only the former manager can instruct the payment provider. The trust can appoint a new manager, but wages already earned and equipment bills still go unpaid. Give a second authorised person a tested way to establish the successor's authority, cancel obsolete permissions and recover access before the last departure.
 
 Next suppose the provider works, but £20,000 of the £25,000 is committed until winter. Only £5,000 is available now. A £10,000 reserve rule would fail. [Check the funds actually accessible](../valuing-and-rewarding-contributions/allocating-surplus-and-funding-reinvestment.md#what-can-the-reserve-do-tomorrow) and restore working cash before promising a distribution. Replacing the office holder and making the assets available are separate jobs.
+
+## Can the members still replace the supplier?
+
+Suppose one service quotes, sells, pays subcontractors and orders its own replacement equipment. Members have a vote and no practical way to use it.
+
+Rehearse a change before anyone depends on it. Have the successor refuse a renewal, stop the system ordering and honour an earlier debt while the supplier disputes the handover. If the supplier alone can confirm the vote or release the funds, the transfer of authority is incomplete. Limit what the system can commit to until the organisation can complete that test without the supplier's help.
+
+Where customers can easily switch and nobody depends on continued service, a competing supplier may be protection enough.
 
 ## Who receives the surplus when every unit has expired?
 

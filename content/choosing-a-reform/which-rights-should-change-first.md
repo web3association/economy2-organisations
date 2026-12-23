@@ -29,7 +29,7 @@ A narrower change can be a false economy. If the same person can change the memb
 
 Give everyone the promised amount on time. Suppose the founder still controls admission, can vote a permanent payment to a related company and can sell all the assets. If that is the recurring problem, higher pay alone leaves it intact. Change the rights to approve those transactions, replace the decision maker and share future gains together.
 
-Now let every historical claim expire. If current members alone can keep newcomers outside the scheme, the same few people can collect everything. Give comparable contributors a route to qualify, require [a fresh reason to renew a right](../which-contributions-justify-which-rights/why-limiting-historical-rights-is-not-enough.md#could-an-expiring-right-renew-itself-forever) and protect earned amounts when eligibility ends. Reserve time and money for a remedy that can take effect before a disputed sale.
+Now let every historical claim expire. If current members alone can keep newcomers outside the scheme, the same few people can collect everything. Give comparable contributors a route to qualify, require [a fresh reason to renew a right](../ownership-and-control/contributions-deserve-rewards-but-not-perpetual-rights.md#could-an-expiring-right-renew-itself-forever) and protect earned amounts when eligibility ends. Reserve time and money for a remedy that can take effect before a disputed sale.
 
 ## Three starting positions
 

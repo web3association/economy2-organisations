@@ -17,7 +17,7 @@ Many contributions are jointly produced, difficult to observe or only partly con
 * Encourage competition over attribution.
 * Create disputes about subjective judgements.
 
-Simpler methods can reduce these problems, but they also weaken claims that rewards precisely reflect contribution. The framework must therefore accept a trade-off between measurement ambition and reliability. It should not promise exact meritocratic outcomes where the underlying value cannot be separated or measured.
+Simpler methods can reduce these problems, but they also weaken claims that rewards precisely reflect contribution. Nobody should promise that people will receive exactly what they deserve when the value cannot be separated or measured.
 
 ## Who controls the valuation process?
 
@@ -28,6 +28,8 @@ If voting power or compensation depends on contribution scores, the people who d
 * Understate others' contributions.
 * Select sympathetic reviewers.
 * Change the rules before important decisions.
+
+Giving people a stake also gives them reasons to exaggerate their work, defend a formula that suits them, keep newcomers out and press for payment before their rights expire. Test a new arrangement against the same behaviour it was designed to prevent.
 
 Independent review, appeals and conflict-of-interest controls can help. They also create cost and may themselves be captured. The model needs credible institutional protections, not only an expectation that contributors will act fairly.
 

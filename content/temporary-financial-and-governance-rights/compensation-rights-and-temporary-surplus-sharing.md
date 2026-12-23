@@ -1,99 +1,37 @@
 ---
-description: >-
-  How compensation rights and temporary surplus-sharing work, who is eligible
-  and when distributions are made.
+description: "Combine secure pay with a share of the gains, and write down who can enforce each part."
 ---
 
 # Compensation rights and temporary surplus-sharing
 
-Compensation rights are entitlements to payment or other agreed benefits.
+Pay people for their work first. Then decide whether they should also share in what the organisation gains. A temporary share of surplus is a right to part of future distributions for an agreed period. It can pay nothing in a bad year. The organisation still has to apply the agreed rules.
 
-Temporary surplus-sharing rights are one form of compensation right. They provide a protected entitlement to a share of future distributable surplus under agreed conditions for a defined period.
+## Choose from a few forms of pay
 
-## A protected right with a conditional outcome
+| Form | Useful for | Watch for |
+| --- | --- | --- |
+| Wage or fee | Secure income for agreed work | It can stay the same however much the organisation gains |
+| Individual bonus | Results one person clearly controls | Favouritism, chasing the measure and neglecting colleagues |
+| Team bonus | Joint work that cannot be separated | Disputes over who counts as the team |
+| Payment for staying | Keeping skills during a critical period | Earned pay being disguised as a reward for staying |
+| Share of surplus | Joint gains that arrive later | Managers deciding whether there is a surplus |
+| Shared benefits | Time off, training, healthcare or a pension | Benefits only some people can use |
 
-An agreement can protect the right to a fair calculation even when that calculation yields zero.
+Use as few as possible. Each addition needs rules, records and explanations, and two schemes can pay for the same result. Bonuses should not replace a decent basic wage. Purpose, craft and good colleagues matter as well, and are never a reason to pay less than was agreed.
 
-An organisation may never generate distributable surplus. A surplus-sharing right therefore does not guarantee additional income. However, the organisation must honour the agreed eligibility, allocation and distribution rules. It should not be able to exclude a contributor merely because paying them has become inconvenient.
+## Who qualifies?
 
-## Consistent eligibility
+People doing comparable work should qualify under the same rules, whether they are called founders, employees or contractors. Differences in hours or responsibility can change the size of a share. They seldom justify excluding someone altogether.
 
-Where an organisation adopts surplus-sharing for a category of labour contributions, comparable contributors should normally qualify through the same rules. Relevant differences may affect allocation, but participation should not depend on an unexplained distinction between "owners" and "everyone else". The organisation should specify whether eligibility depends on:
+Shares can be equal, or follow working time, role or [an assessment of contribution](../valuing-and-rewarding-contributions/approaches-to-value-each-contribution.md). No formula measures exact worth, so choose one that people understand and can challenge.
 
-* Accepted work.
-* Completion of an agreed period.
-* Membership.
-* Another defined condition.
+## What makes the right real?
 
-Thresholds should be proportionate and should not be manipulated to exclude people who perform substantially equivalent work.
+"Payment if funds become available" is a hope. The agreement needs to say what counts as surplus, which costs and reserves come first, whether a payment follows a formula or a decision and who can check it.
 
-## Allocation
+Dates matter as much as definitions. Suppose a customer accepts work on 29 December and pays on 3 January. A rule based on acceptance can reward someone whose rights end on 31 December. A rule based on cash received could leave them with nothing. The first needs a way to absorb a customer default. The second gives whoever handles collections an incentive to shift the payment date. [Separate the date a right is earned from the date cash is due](../worked-examples-and-evaluation/selling-before-or-after-expiry.md#test-an-ordinary-payment-too) and give leavers a way to contest delays.
 
-Rights may be allocated using:
-
-* Equal amounts.
-* Working time.
-* Role-based weights.
-* Assessed contribution value.
-* Team allocations.
-* A hybrid method.
-
-Consistency does not require claiming that the formula measures each person's exact economic value. The method should be understandable, reviewable and appropriate to the organisation.
-
-## Relationship with current compensation
-
-The agreement should distinguish:
-
-* Current wages or fees.
-* Payments already owed.
-* Bonuses.
-* Surplus-sharing.
-* Financing claims.
-
-A surplus-sharing right should not be used to obscure a legal obligation to pay wages. Likewise, receiving a salary does not, by itself, settle whether someone should qualify for the organisation's additional reward system. That question should be answered explicitly and consistently.
-
-## Distribution conditions
-
-The rules should define:
-
-* What counts as distributable surplus.
-* Whether distributions follow a formula or require a decision.
-* Which reserves and obligations take priority.
-* How eligibility is determined.
-* How payments are calculated.
-* How avoidance or unfair delay can be challenged.
-
-"Payment if funds become available" is insufficient if no one knows who determines availability or under what criteria. Suppose a customer accepts work on 29 December and pays on 3 January. A rule based on acceptance can reward someone whose rights end on 31 December. A rule based on cash received could leave them with nothing. The first needs a way to absorb a customer default. The second gives whoever handles collections an incentive to shift the payment date. [Separate the date a right is earned from the date cash is due](../worked-examples-and-evaluation/selling-before-or-after-expiry.md#test-an-ordinary-payment-too) and give leavers a way to contest delays.
-
-## Shared and non-financial benefits
-
-Compensation need not be entirely individual or monetary. Contributors may prefer:
-
-* More paid leave.
-* Reduced working hours.
-* Healthcare or retirement provision.
-* Training.
-* Access to shared facilities.
-* Greater flexibility.
-* Collective reserves supporting future stability.
-
-A cooperative approach can respect contribution without attempting to price every individual action. However, collective benefits should not be used to obscure legal payment obligations.
-
-Some organisations may prefer shared benefits rather than individual surplus payments. That can still provide consistent recognition where the arrangement is clear and appropriate. Public and charitable organisations may also face restrictions on private distributions. The framework should accommodate those settings without implying that every organisation must distribute surplus to individuals.
-
-## Risk and compensation
-
-Risk can justify different compensation terms. Relevant factors include:
-
-* The amount exposed to loss.
-* The probability and severity of loss.
-* The delay before payment.
-* The contributor's ability to recover assets.
-* The uncertainty of the organisation's future.
-
-A simple probability multiplier can illustrate a break-even calculation, but it does not establish a universally fair return.
-
-For example, a 10% chance of receiving ten times an investment produces nominal break-even expected proceeds under a simplified model with no recovery on failure. It does not account for the time value of money, costs or other risks. Risk should also not be counted repeatedly through overlapping bonuses, multipliers and interest without clear justification.
+When the right ends, no new payments are earned. Anything already owed stays owed.
 
 ## When can fixed pay be enough?
 
@@ -103,8 +41,10 @@ Suppose the team votes to keep secure salaries and spend this year's surplus on 
 
 Now suppose a founder sets the same salary for everyone, keeps the whole surplus and can ignore a staff vote. Equal salaries alone cannot establish consistent access to the gains. Check who can change the decision when workers disagree and whether newcomers can exercise the same rights.
 
-Where the organisation must use funds for a public or charitable purpose, identify which decisions about pay, benefits and working conditions contributors can influence within those limits. The purpose of the assets continues to govern their use.
+A public body or charity may be barred from paying out its surplus. Its workers can still influence pay, benefits and working conditions within that limit.
 
-## Expiry and accrued payments
+## People who provide money
 
-Expiry ends eligibility for additional compensation under the right. It should not cancel a payment that has already become owed. The agreement must distinguish future eligibility from existing payment obligations.
+Separate repayment of the sum advanced from the reward for supplying it. In the [studio loan](../worked-examples-and-evaluation/a-minimal-end-to-end-example.md), £24,000 of payments returns £20,000 of principal and provides £4,000 above it over three years. The studio must budget for both. [Financing agreements](../implementation-and-organisational-lifecycle/financing-agreements-and-investor-protections.md) covers how to price the risk and which protections a lender needs.
+
+A worker who agrees to be paid later is lending too. Record the unpaid wage as a debt and any reward for waiting separately. Minimum wage law still applies, as the [UK guidance](https://www.gov.uk/national-minimum-wage/who-gets-the-minimum-wage) explains.

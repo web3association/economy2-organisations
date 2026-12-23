@@ -44,7 +44,7 @@ At the end of year ten the original pair account for $2.5 million of the $4.48 m
 
 ## Restaurant
 
-Sales rise but the model produces no contribution dividend. Compare hours, regular pay, earnings during quiet periods and the cost of turnover. A larger promised share in a zero pool cannot compete with reliable shifts or a modest wage rise. See the [low-margin example](stable-low-margin-and-cooperative-examples.md) for a year when there is something to share.
+Sales rise but the model produces no contribution dividend. Compare hours, regular pay, earnings during quiet periods and the cost of turnover. A larger promised share in a zero pool cannot compete with reliable shifts or a modest wage rise. See the [low-margin example](growth-business-examples.md#when-there-is-little-to-share) for a year when there is something to share.
 
 ## How to check a model
 

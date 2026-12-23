@@ -26,11 +26,29 @@ An accessible tour of organisations with alternative forms of ownership, includi
 
 [**Statement on the Cooperative Identity**](https://ica.coop/en/cooperatives/cooperative-identity) **(1995), International Co-operative Alliance**
 
-The international definition of a cooperative, with its values and seven principles, including democratic member control and members' economic participation. A reference point for [cooperative and contribution-proportional approaches](../choosing-an-organisational-design/cooperative-and-contribution-proportional-approaches.md).
+The international definition of a cooperative, with its values and seven principles, including democratic member control and members' economic participation. A reference point for [worker-governed](../choosing-an-organisational-design/worker-governed-organisations.md) and [user-governed](../choosing-an-organisational-design/consumer-and-donor-governed-organisations.md) organisations.
 
 [**Guidance on employee ownership**](https://employeeownership.co.uk)**, Employee Ownership Association**
 
 A perspective from an association promoting employee ownership. Compare the [UK guide to mutual ownership](https://www.gov.uk/guidance/mutual-ownership-a-guide-for-businesses) and the [cost of a workforce buyout](../implementation-and-organisational-lifecycle/can-the-team-afford-the-business.md) before deciding how to convert a business.
+
+## Why firms have owners, and why few are worker-owned
+
+[**The Prize in Economic Sciences 1991**](https://www.nobelprize.org/prizes/economic-sciences/1991/press-release/) **and** [**2016**](https://www.nobelprize.org/prizes/economic-sciences/2016/press-release/)**, Royal Swedish Academy of Sciences**
+
+Short accounts of Ronald Coase's explanation of firms and Oliver Hart's work on incomplete contracts. They support the page on [why firms need an owner](../ownership-and-control/why-do-firms-need-an-owner.md).
+
+[**The labor-managed firm, Herbert Gintis, and me**](https://www.frontiersin.org/journals/behavioral-economics/articles/10.3389/frbhe.2025.1625353/full) **(2025), Gregory K. Dow**
+
+Sets out why worker-managed firms are rarely created and compares their productivity and survival with those of conventional firms. Free to read and more recent than the 2003 book.
+
+[**On some alleged 'problems' and alleged 'solutions' in the labor-managed firm literature**](https://www.ellerman.org/wp-content/uploads/2018/08/IAFEP-paper-Ljubljana2018.pdf) **(2018), David Ellerman**
+
+Explains the horizon problem, defends internal capital accounts as the answer and criticises Dow's market in memberships. Read it with the [worked example on investing beyond your own rights](../temporary-financial-and-governance-rights/investing-beyond-your-own-rights.md).
+
+[**The Co-operative and Mutual Economy**](https://communityenergyengland.org/wp-content/uploads/2025/11/Co-operative-and-Mutual-Economy-2025.pdf) **(2025), Co-operatives UK**
+
+Counts cooperatives, mutuals and employee-owned businesses in the UK. It is published by a body that promotes them.
 
 ## Shared governance
 
@@ -42,7 +60,7 @@ Shows how communities have governed shared resources such as forests, pastures a
 
 [**Capital in the Twenty-First Century**](https://www.hup.harvard.edu/books/9780674430006) **(2014), Thomas Piketty**
 
-Long-run evidence on income and wealth. [Piketty's clarification](https://doi.org/10.1257/jep.29.1.67) explains how returns above economic growth can amplify wealth inequality. Whether an owner's share rises depends in part on [how much they reinvest](../organisations-and-the-wider-economy/relationship-to-land-money-and-wider-economic-reform.md#when-can-a-financial-claim-keep-renewing-itself). Matthew Rognlie's [Deciphering the Fall and Rise in the Net Capital Share](https://www.brookings.edu/articles/deciphering-the-fall-and-rise-in-the-net-capital-share/) (2015) measures a different outcome. In seven economies, housing accounted for the long-run increase in capital's share of income after depreciation.
+Long-run evidence on income and wealth. [Piketty's clarification](https://doi.org/10.1257/jep.29.1.67) explains how returns above economic growth can amplify wealth inequality. Whether an owner's share rises depends in part on [how much they reinvest](../ownership-and-control/how-widely-is-ownership-shared.md#does-an-owners-share-of-wealth-keep-rising). Matthew Rognlie's [Deciphering the Fall and Rise in the Net Capital Share](https://www.brookings.edu/articles/deciphering-the-fall-and-rise-in-the-net-capital-share/) (2015) measures a different outcome. In seven economies, housing accounted for the long-run increase in capital's share of income after depreciation.
 
 [**Progress and Poverty**](https://www.econlib.org/library/YPDBooks/George/grgPP.html) **(1879), Henry George**
 
@@ -72,9 +90,9 @@ Examines exposure to a single employer and how workers' financial security relat
 
 ## Representation, survival and ownership in practice
 
-[**Labor in the Boardroom**](https://www.nber.org/papers/w26519) **(2019), Simon Jäger, Benjamin Schoefer and Jörg Heining**
+[**Labor in the Boardroom**](https://doi.org/10.1093/qje/qjaa038) **(2021), Simon Jäger, Benjamin Schoefer and Jörg Heining**
 
-A change in German board representation allows a comparison of wages and investment. [Voice at Work](https://www.nber.org/papers/w28522) examines a different form of representation in Finland.
+A change in German board representation allows a comparison of wages and investment. The [earlier working paper](https://www.nber.org/papers/w26519) is free to read. [Voice at Work](https://www.nber.org/papers/w28522) examines a different form of representation in Finland.
 
 [**Are Worker-Managed Firms Really More Likely to Fail?**](https://repec.iza.org/dp7412.pdf) **(2013), Gabriel Burdín**
 
@@ -84,11 +102,33 @@ Compares dissolution in Uruguay. [Italian evidence on wages, employment and capi
 
 Compare the John Lewis Partnership's council with [Fonterra's supplier voting](https://www.fonterra.com/nz/en/investors/investor-information.html), [the Novo Nordisk Foundation's voting majority](https://novonordiskfonden.dk/en/who-we-are/ownership), its [board appointments](https://novonordiskfonden.dk/en/who-we-are/articles-of-association) and [Glas Cymru's membership](https://corporate.dwrcymru.com/en/about-us/governance/our-members). Read the [Welsh Water investigation](https://www.ofwat.gov.uk/welsh-water-to-pay-40-million-following-ofwat-investigation/) alongside the [ownership account](https://corporate.dwrcymru.com/en/about-us/company-structure/glas-cymru).
 
+## Changes of ownership and control
+
+[**Organizational Form, Business Strategies and the Demise of Demutualized Building Societies in the UK**](https://kar.kent.ac.uk/id/document/1481422)**, Radha K. Shiwakoti, Abdullah Iqbal and Warwick Funnell**
+
+Follows British building societies after they became companies. Used in [what happened when ownership changed hands](../evidence-from-organisations/when-ownership-changed-hands.md).
+
+[**The Life-Cycle of Dual Class Firm Valuation**](https://www.ecgi.global/sites/default/files/2026-10/fin-550-2018_the_life-cycle_of_dual_class_firm_valuation.pdf) **(revised 2022), Martijn Cremers, Beni Lauterbach and Anete Pajuste**
+
+Tracks how investors value founders' extra votes as companies age, and supports giving those votes an end date.
+
+[**Wage-earner funds**](https://nordics.info/show/artikel/wage-earner-funds)**, nordics.info**
+
+A short history of Sweden's plan to transfer shares to union-run funds, and its repeal.
+
+[**Ownership of UK quoted shares**](https://www.ons.gov.uk/economy/investmentspensionsandtrusts/bulletins/ownershipofukquotedshares/2024) **(2024), Office for National Statistics, and** [**Distributional Financial Accounts**](https://www.federalreserve.gov/releases/z1/dataviz/dfa/index.html)**, Federal Reserve**
+
+The figures behind [how widely ownership is shared](../ownership-and-control/how-widely-is-ownership-shared.md). The first records where shareholders are based and the second how holdings are divided by wealth.
+
 ## Financing
 
 [**Financial Contracting Theory Meets the Real World**](https://www.nber.org/papers/w7660) **(2000), Steven N. Kaplan and Per Strömberg**
 
-Examines how venture contracts divide cash, votes and control. The [Angel Resource Institute study](https://angelresourceinstitute.org/reports/angel-returns-full-version-2016.pdf) shows how a few exits can account for much of the return.
+Examines how venture contracts divide cash, votes and control. It helps to separate [the return an investor needs from the powers they ask for](../implementation-and-organisational-lifecycle/when-does-a-return-cap-prevent-investment.md).
+
+[**Entrepreneurship as Experimentation**](https://dash.harvard.edu/bitstream/handle/1/27336545/kerr,nanda,rhodes-kropf_entrepreneurship-as-experimentation.pdf) **(2014), William R. Kerr, Ramana Nanda and Matthew Rhodes-Kropf**
+
+Shows how a small number of successes supplied much of the return on US venture capital, which is the strongest evidence against low caps on risky investments.
 
 ## Superintelligence
 

@@ -8,7 +8,7 @@ Workers learn that their factory could close. They want access to the investment
 
 ## A comparison across a change in the rules
 
-Germany removed a requirement for one third of supervisory board seats to go to workers for a group of stock corporations formed after August 1994. Slightly older corporations remained subject to the requirement. [Jäger, Schoefer and Heining](https://www.nber.org/papers/w26519) compared firms formed on either side of the change and checked the comparison against company forms unaffected by it.
+Germany removed a requirement for one third of supervisory board seats to go to workers for a group of stock corporations formed after August 1994. Slightly older corporations remained subject to the requirement. [Jäger, Schoefer and Heining](https://doi.org/10.1093/qje/qjaa038) compared firms formed on either side of the change and checked the comparison against company forms unaffected by it.
 
 The researchers found no clear effect on wages, the wage structure or labour's share of income. The results also give little support to the concern that investors would withdraw capital in response. If anything, the firms with worker representation accumulated more capital.
 

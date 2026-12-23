@@ -1,118 +1,57 @@
 ---
-description: >-
-  Examples showing how rapid growth and long development cycles put pressure on
-  contribution-linked rights.
+description: "The same rules can dilute founders, miss a late success or have nothing to share."
 ---
 
-# Growth-business examples
+# Fast growth, slow projects and thin margins
 
-Growth businesses can place particular pressure on contribution-linked systems. Early work may be highly uncertain, while later expansion can rapidly change who contributes and who governs. The examples below illustrate issues to test rather than validated business outcomes.
+Rules that suit a steady team can behave oddly in other businesses. These examples show where to expect trouble.
 
-## Example A: Rapid workforce growth
+## When a business hires quickly
 
-Suppose a product organisation has:
+A company has two workers in year one, eight in year two and 20 in year three. The two founders stay throughout. Everyone earns 100 units a year, and units count for three years. By the end of year three there are 3,000 units.
 
-* Two workers in year one.
-* Eight workers in year two.
-* Twenty workers in year three.
+| Work done in | Units |
+| --- | ---: |
+| Year one, 2 people | 200 |
+| Year two, 8 people | 800 |
+| Year three, 20 people | 2,000 |
 
-The two founders continue working throughout.
+The founders hold 300 each, or 20% between them, before any unit has expired. Hiring alone has cut their share. That is fair if the later work creates most of the value. It is unfair if they worked unpaid or built the product before anyone else arrived.
 
-Assume every eligible worker receives 100 units each year, active for three years.
+Deal with that directly. Repay deferred pay as a debt, agree a founding award with a limit or give certain work a longer period. Keep [the founders' authority to lead](../governance-and-accountability/leadership-roles-and-contracts.md) out of it. A shrinking share of the surplus is no reason for permanent control.
 
-At the end of year three:
+## When success takes seven years
 
-* Year-one contributions account for 200 units.
-* Year-two contributions account for 800 units.
-* Year-three contributions account for 2,000 units.
-* Total active participation is 3,000 units.
+A company spends six years developing a product and makes its first sale in year seven. Its first designer left at the end of year one. The first sale leaves £30,000 to share.
 
-Each founder holds 300 units, so together they hold 600 units, or 20% of the active financial participation weight.
+| Agreement with the designer | If the product sells | If it is abandoned in year six |
+| --- | ---: | ---: |
+| Units that count for three years from the work | £0 | £0 |
+| 10% of the first launch distribution | £3,000 | £0 |
+| A fixed fee of £3,000 due in year seven | £3,000 | £3,000 still owed |
 
-## What this reveals
+The three-year rule is not broken. It is wrong for this business. A right that starts at launch works better, but it can lie dormant for years, so say what happens if the project is sold, restructured or dropped. Check who can afford each risk. Nothing about the date of the sale suggests the designer should be running the company in year seven.
 
-Even without expiry having materially reduced the founders' accumulated participation, rapid hiring can reduce their relative share.
+## When unpaid promises pile up
 
-That may be appropriate if later work creates much of the organisation's value.
+A small software company grows slowly and keeps choosing to expand instead of paying wages it has deferred. Early workers come to depend on a success that never quite arrives. New ones join without knowing how large the backlog is.
 
-However, if founders accepted substantial unpaid exposure or created essential assets before hiring, equal annual units may not capture the intended recognition.
+Show the total owed to everyone who joins. Compare slower expansion with earlier repayment, outside finance and a cheaper way of working. A multiplier that makes the promise larger does nothing to make it payable.
 
-Possible responses include:
+## When there is little to share
 
-* Separate repayment of lawful deferred compensation.
-* A defined founding contribution allocation.
-* Longer durations for compensation rights for particular contributions.
-* A capped founding return.
-* A different valuation method.
+A restaurant with five workers has no surplus for two years. Rights to a share of surplus exist and pay nothing. Regular shifts, decent pay and a say over the rota matter more to these workers than a future dividend, and the promise of one should never excuse low wages.
 
-The organisation should avoid responding by creating unexplained permanent founder control.
+Suppose £12,000 is available in year three. Shared equally, each person receives £2,400. The team could choose paid leave or a better kitchen instead. They cannot redirect money that one of them is already owed.
 
-## Separate financial recognition from leadership
+## When equipment needs most of the money
 
-Rapid growth may also reduce founders' voting influence.
+A profitable swimming pool or bus company may need nearly all its income to replace equipment. Work out that cost before promising a share. A right that looks generous and never pays damages trust.
 
-A founder leadership mandate can preserve responsibility for an agreed development phase without tying that authority permanently to financial ownership.
+## When members give their time
 
-The arrangement should specify milestones, limits and review.
+A community sports club runs on fees, one part-time administrator and volunteers. Votes for each member, fair pay for the administrator and thanks for the volunteers are enough. Nobody needs a financial claim for running the bar.
 
-Founder financial rewards and founder operational authority should be evaluated separately.
+## What to look at in any model
 
-## Example B: A long-development-cycle product
-
-Suppose an organisation develops a specialised product over six years and expects meaningful sales only in year seven.
-
-A three-year participation period could expire before the earliest contributors receive any distribution.
-
-This is not necessarily an administrative error. It may reveal that the chosen rights do not fit the business.
-
-The organisation should consider:
-
-* A longer period for compensation, with any continued decision-making power justified separately.
-* Milestone-linked periods.
-* Contingent claims beginning at commercial launch.
-* Defined payout claims.
-* Staged financing.
-* Explicit acceptance that some rights may expire without payment.
-
-Each approach allocates risk differently.
-
-Suppose the first designer leaves at the end of year one and the first sale in year seven generates £30,000 to share. A three-year term starting with the work pays nothing. An agreed 10% of the first launch distribution pays £3,000. A deferred £3,000 fee due in year seven produces the same result on success. If the product is abandoned in year six, the agreed fee remains a liability and both contingent claims yield nothing. Check who can afford to carry each risk. Nothing in the timing of the sale establishes that the designer should still direct the business in year seven.
-
-A right beginning only at commercial launch can remain dormant for a long time. It therefore needs rules for abandonment, restructuring and cancellation.
-
-## Example C: Moderate growth with extended underpayment
-
-A small software organisation may increase revenue slowly while repeatedly choosing expansion over repayment of lawful deferred compensation. This creates several risks:
-
-* Historical claims accumulate.
-* Early contributors become dependent on uncertain later success.
-* New contributors join without understanding the backlog.
-* Large risk multipliers create obligations the organisation cannot support.
-
-The model should compare:
-
-* Slower expansion and earlier repayment.
-* External finance.
-* Reduced commitments.
-* Lower-cost operations.
-* Continued deferral.
-
-The choice should be an informed financial decision rather than an assumption that future growth will solve every unpaid claim.
-
-## What growth models should report
-
-A useful growth model should show:
-
-* Workforce by cohort.
-* Contributions by cohort.
-* Current compensation.
-* Deferred obligations.
-* Active compensation and governance rights.
-* Voting concentration.
-* Distributions.
-* Financing costs.
-* Cash reserves.
-* Expiry.
-* Outcomes for people who leave.
-
-Average organisation-wide returns can conceal substantial differences between early and late contributors.
+Averages hide the people a rule treats badly. Follow someone who joined first, someone who joined last and someone who left, and show what each was paid, owed and able to decide. A [larger organisation with steady turnover](a-care-cooperative-with-120-workers.md) shows a case where the simpler rule wins.

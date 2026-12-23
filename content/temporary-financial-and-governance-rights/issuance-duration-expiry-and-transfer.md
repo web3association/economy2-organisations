@@ -1,58 +1,20 @@
 ---
-description: >-
-  How contribution rights are issued, how long they last, how they expire and
-  whether they can be transferred.
+description: "The rules that decide when a right starts, when it ends and whether it can be passed on."
 ---
 
 # Issuance, duration, expiry and transfer
 
-A contribution right requires both a fair issuance process and a clear lifecycle. Limiting its duration does not resolve unfairness in who receives it. Issuing it consistently does not resolve problems caused by indefinite continuation. The organisation should therefore document:
+A right can be fair on the day it is issued and unfair ten years later. It can also end on time and never have been offered to the right people. Settle both when the right is created.
 
-* Which accepted contributions create the right.
-* How comparable contributions are treated.
-* Whether the right concerns compensation, governance or both.
-* Its allocation method and scope.
-* Its endpoint and any limit on the amount payable.
-* The reasons for any governance restrictions.
-* Transfer and inheritance conditions.
-* Amendment and enforcement protections.
-* What remains owed when the right expires.
+## Creating a right
 
-These rules should prevent both indefinite historical control and arbitrary exclusion of new contributors.
-
-## Issuance
-
-Before issuing a right, the organisation should identify:
-
-* The accepted contribution.
-* The contributor.
-* The relevant agreement.
-* The type of right.
-* Its quantity or allocation method.
-* Its start date.
-* Its endpoint or conditions.
-* Any compensation already received.
-* Any relationship with other rights.
-
-Rights should not be created through an opaque process that allows dominant participants to award themselves unexplained advantages.
+Write down who receives it, for what, under which agreement and from what date. Say whether it is a claim on money, a vote or both, how its size is worked out and what the person has already been paid. Someone who does not benefit should approve it. Otherwise people in control can award themselves advantages that nobody else hears about until later.
 
 ## Time-limited rights
 
-A time-limited right ends on a specified date. For example, a contribution made in year one might participate in distributions through year five.
+A time limit is the simplest. Work done in year one might count in distributions up to year five. Everyone can see when it ends, and it costs almost nothing to run.
 
-Advantages include:
-
-* Predictable expiry.
-* Straightforward administration.
-* A clear limit on historical influence.
-
-Potential problems include:
-
-* Value becoming apparent shortly after expiry.
-* Organisations delaying distributions.
-* Contributors approaching expiry favouring short-term payments.
-
-The rules should address these incentives rather than assume expiry is sufficient by itself.
+It also creates a date worth manipulating. Managers might delay a payment until a leaver's right has expired, and people near the end may press for cash now. Fix the payment calendar, or [taper the right](how-long-should-rights-last.md#step-5-choose-a-sudden-end-or-a-taper) so that less is lost on any single day. The [method for choosing a period](how-long-should-rights-last.md) starts from how long the work goes on helping.
 
 ## Payout-limited rights
 
@@ -68,47 +30,23 @@ To meet the [temporary financial rights requirement](essential-requirements-and-
 
 If the £5,000 was already earned, the outstanding balance is a debt. Settling it after the deadline honours the original agreement.
 
+Agree what happens to money that a cap leaves over. Suppose two people would share £10,000 equally but the first has only £2,000 of a cap left. Paying £2,000 and £5,000 leaves the organisation £3,000. Redistributing the unused amount instead gives the second person £8,000, assuming no other limit. If that person controls the decision, they have £3,000 at stake. Settle this rule before either person knows whose payment will reach its limit first.
+
 ## Combined limits
 
 An arrangement can combine duration and payout conditions.
 
 However, the wording matters. A right ending at the **earlier** of a deadline or payout threshold differs fundamentally from one ending at the **later** of those events. The first can expire before the expected payout is received. The second can remain outstanding long after the initial deadline. If the cap might never be reached, the later of the two leaves the right to future gains open indefinitely.
 
-## Gradual reduction
-
-Rights can decline gradually rather than ending abruptly.
-
-For example, a contribution's distribution weight might reduce over several years.
-
-This can smooth the transition between historical and recent contributors, but it adds calculation complexity.
-
-A declining weight can stay above zero indefinitely. Specify when it reaches zero and whether any limit on the total payment applies.
-
 ## Expiry does not cancel payments already owed
 
-A compensation right ending is different from a payment obligation ending.
+If a right ends on 31 December, no further payments are earned after that date. A payment earned on 30 December is still owed in January, however late it is. In the same way, ending an investor's vote does not cancel the loan.
 
-Suppose a contributor's compensation right expires on 31 December. After that date, the right no longer entitles them to additional compensation. However, any payment already owed under the agreement remains payable, even if it has not yet been paid.
-
-Similarly, ending an investor's governance rights does not cancel an outstanding loan. The organisation must still meet its repayment obligations under the loan agreement.
-
-Each agreement should clearly explain:
-
-* **When compensation rights end:** The date or condition after which no additional compensation becomes due.
-* **What remains payable:** How amounts already owed will be handled after expiry.
-* **What happens if payment is missed:** The consequences of late payment or default.
-* **How payment can be claimed:** The process available to the contributor if the organisation does not pay.
-* **When the obligation is settled:** Whether through full payment, an agreed settlement or another lawful process.
+Say when earning stops, what remains payable, what happens if the payment is late and how the person can claim it. Then expiry can never be used to escape a debt.
 
 ## Transfer
 
-An organisation should state whether rights can be sold, gifted or inherited. Possible arrangements include:
-
-* Financial rights are transferable, but voting rights are not.
-* Transfer requires approval.
-* Transfers are permitted only to eligible participants.
-* A claim can be inherited without extending its original term.
-* No transfer is permitted except in specified circumstances.
+Money and votes need different rules. A person might sell a claim on future payments or leave it to their children. A vote given for current work should not travel with it.
 
 A transfer must preserve the original endpoint and the amount already counted towards any cap. If a seller has collected £70,000 of a £75,000 allowance, a buyer can receive at most the remaining £5,000. Test eligibility for any associated vote separately.
 
@@ -118,9 +56,9 @@ New work, a further advance or a newly agreed period of risk can justify a fresh
 
 An active member may continue voting while they meet the agreed conditions. A leader may stand again if the people choosing them can reject the appointment. Check who controls admission, nominations and the evidence used to decide eligibility. [A founder who selects the only assessor](../governance-and-accountability/voting-eligibility-and-voting-power.md) can preserve control through a series of short terms.
 
-## Amendment
+## Changing the rules
 
-The organisation should distinguish changes applying to future contributions from changes affecting existing entitlements. Future rules may be revised through normal governance. Changes to existing rights may require additional consent, legal safeguards or independent review.
+Members can change the rules for future contributions through an ordinary vote. Changing a right that someone already holds needs that person's consent or an independent decision under terms agreed at the start. Otherwise a majority could cancel old promises whenever that became profitable.
 
 ## After a role ends
 

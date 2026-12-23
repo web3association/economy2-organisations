@@ -43,47 +43,45 @@ The ratings describe a well-run example of each model with its usual features. T
 
 No model does well on every test. Decide which failure would do the most harm in your case and start with the models that avoid it.
 
-## What lies behind the ratings
-
-### Shareholder companies
+## Shareholder companies
 
 Shares can raise large sums without promising repayment. Holders can sell, and the law is familiar. Work alone earns no share or vote, while a holder can keep both without any continuing involvement.
 
 Keep investor ownership where many people can supply capital, no group of users or workers could absorb the losses and customers can switch to a rival. Bargaining and a binding profit share can then do much of the work of a new ownership model at a lower price. The weak point is durability. A profit share that management can withdraw is a favour. One written into contracts gives workers a claim they can enforce without holding shares.
 
-### Worker cooperatives
+## Worker cooperatives
 
 Membership and votes follow work, and the surplus goes to those who create it. The difficulty is money. Members have limited savings and carry the risk of losing job and savings together, which helps to explain [why these firms are rare](why-are-worker-owned-firms-rare.md). Established members can also gain by keeping newcomers out.
 
 Cooperatives differ. Check how new workers qualify, when a vote ends and what a departing member can claim. Many already meet the [five requirements for temporary rights](../temporary-financial-and-governance-rights/essential-requirements-and-optional-choices.md).
 
-### Employee ownership trusts
+## Employee ownership trusts
 
 A trust holds shares for whoever works there at the time. The [UK guide to mutual ownership](https://www.gov.uk/guidance/mutual-ownership-a-guide-for-businesses) describes trusts that hold a controlling interest. Nobody has to buy in or sell out, so newcomers share on equal terms and the business can outlast its founder.
 
 Leavers usually receive nothing from later profits, and staff may have little say over the trustees. Ask who appoints the trustees, how benefits are shared and whether a founder can choose every future appointment. If one can, permanent control has survived inside the trust.
 
-### User, supplier and public ownership
+## User, supplier and public ownership
 
 When customers depend on one provider, membership can protect them on price and service. When suppliers depend on one buyer, a producer cooperative can protect what they invest to supply it. Public ownership can fund provision beyond profitable routes. It needs a way to challenge poor service, because voters judge a government on many things at once.
 
 These models score better on automation because users and residents remain when the workers have gone.
 
-### Purpose trusts and steward ownership
+## Purpose trusts and steward ownership
 
 The structure protects a purpose by separating control from private gain, often with limits on sales and returns. It can preserve an organisation for generations. It can also leave workers and users with little say, and stewards who choose their own successors answer to nobody. [Novo Nordisk's foundation](../evidence-from-organisations/ownership-in-practice.md#where-can-control-concentrate-after-a-founder-leaves) shows both sides.
 
-### Several groups sharing control
+## Several groups sharing control
 
 Workers, users and producers can each hold votes or reserve particular decisions. The cost is complexity, with rules needed for eligibility, conflict and deadlock. Accept it when no single group can be trusted with every choice.
 
-### Temporary financial and governance rights
+## Temporary financial and governance rights
 
 Each contribution earns a claim that ends, and votes follow participation. New contributors qualify on the same terms and leavers keep a share for a period. This does better than the alternatives where **benefits arrive after people leave and membership keeps changing**.
 
 It has three weaknesses. [Investors may refuse a claim that ends](../implementation-and-organisational-lifecycle/when-does-a-return-cap-prevent-investment.md), or charge more for it. [Members may neglect investments](../temporary-financial-and-governance-rights/investing-beyond-your-own-rights.md) that pay off after their rights expire unless separate claims cover them. And someone has to keep records and settle disputes. The complete combination is also untested.
 
-### Instruments that can be added to any model
+## Instruments that can be added to any model
 
 * **Limited-return finance** covers redeemable shares, capped returns and payments tied to revenue. Check the terms, since a capped claim can remain outstanding for ever and default interest can raise the cap.
 * **Dynamic equity** adjusts founders' shares as people contribute. It settles the first split fairly. Once the shares are fixed, the early contributors hold a permanent claim like any other.

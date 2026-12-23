@@ -34,7 +34,7 @@ A useful financial policy distinguishes:
 4. Discretionary distributions.
 5. Optional expansion or additional investment.
 
-The exact ordering depends on law and the terms of the agreements. There isn't one universal rule that capital always ranks ahead of labour, or historical claims always rank ahead of every current need.
+The exact ordering depends on law and the terms of the agreements. Capital does not always rank ahead of labour, and old claims do not always rank ahead of current needs.
 
 ## Balancing historical and current contributions
 

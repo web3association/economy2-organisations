@@ -1,114 +1,72 @@
 ---
-description: >-
-  How governance rights can be separated by eligibility, scope and voting
-  weight, and when restrictions are justified.
+description: "Start with the decision being made, then ask who needs a say in it and why."
 ---
 
 # Governance rights and justified differences
 
-Governance rights allow contributors to influence specified decisions. They should be designed around responsibility, relevant interests and accountability rather than issued as an undifferentiated reward.
+A technical team can choose its own tools without a vote of every donor. A lender may need to approve new borrowing and has no reason to approve the staff rota. Governance is a set of separate decisions, and each can have its own electorate.
 
-## Governance is not one indivisible power
+> _**What decision is being made, and who has a relevant responsibility, interest or need for protection?**_
 
-An organisation makes many kinds of decisions, including:
+## Four levels of participation
 
-* Setting its purpose and long-term priorities.
-* Selecting leaders.
-* Approving budgets.
-* Managing daily operations.
-* Determining workplace policies.
-* Changing compensation arrangements.
-* Admitting new members.
-* Selling major assets.
-* Altering existing rights.
+Organisations use the word "participation" for very different things.
 
-These decisions do not need to use the same electorate or voting method. For example, a technical team may select its working tools, while the wider workforce selects directors and investors receive protection against specified changes to financing terms.
+1. Being invited to give an opinion.
+2. Having a right to an answer.
+3. Having a vote.
+4. Having the power to refuse.
 
-## Separate eligibility, scope and voting weight
+Say which one applies. A suggestion box offers the first and leaves management free to ignore every proposal. For [full adoption](essential-requirements-and-optional-choices.md) of temporary rights, contributors must be able to change some decisions about their interests, directly or through representatives they can replace.
 
-An organisation should answer three questions:
+## Who, what and how much
 
-1. Who can participate?
-2. Which decisions can they influence?
-3. How much weight does their participation carry?
+Answer three questions for each decision.
 
-A person can have strong rights over decisions affecting their financial claim without controlling daily operations. Similarly, a worker can participate in workplace governance without having unrestricted authority over public or charitable assets. Possible voting approaches include:
+* **Who** can take part, and how do newcomers qualify?
+* **What** can they decide?
+* **How much** does each voice count?
 
-* One eligible person, one vote.
-* Voting weighted by recognised contribution.
-* A combination of equal and contribution-weighted participation.
-* Separate representation for different groups.
-* Decision-specific consent rights.
+| Decision | Reasonable starting point |
+| --- | --- |
+| Daily methods and tools | The team doing the work |
+| Hours, safety and workplace rules | Everyone affected, directly or through representatives |
+| Choosing and removing leaders | All eligible members, [with equal votes](../governance-and-accountability/voting-eligibility-and-voting-power.md) |
+| New borrowing and major sales | Members, with the consent of those whose claims are put at risk |
+| Changing an existing right | The people who hold it |
+| Purpose and protected assets | An independent guardian as well as the members |
 
-No approach is automatically the fairest in every situation.
-
-## Historical and current contributors
-
-Historical contributors may retain financial interests after their active involvement ends. An organisation should distinguish between:
-
-* A need to protect those interests.
-* A continuing entitlement to govern unrelated current activities.
-
-Current participation can justify ordinary governance eligibility. Historical claims may justify narrower protections. Linking the duration of governance rights automatically to the duration of every compensation claim is therefore one option, not a universal necessity.
-
-## Default participation
-
-For worker-governed organisations, a useful default is that eligible workers have a meaningful route to influence governance. This may involve:
-
-* Direct voting.
-* Elected representation.
-* Leadership selection.
-* Team autonomy.
-* Workplace consultation with defined obligations.
-* Access to proposals and complaints.
-
-For [full adoption](essential-requirements-and-optional-choices.md), show which decisions about their interests contributors can change, directly or through representatives. A suggestion box alone gives management discretion to ignore every proposal. Show who can replace the decision-makers and how new members qualify.
-
-## Justified restrictions
-
-Some organisations may restrict particular decisions to a subset of contributors. A music group, for example, may preserve artistic control among its performers while giving support workers meaningful rights over working conditions. Restrictions should be justified by the decision being made, rather than used as a general explanation for permanent dominance. Additional compensation may form part of an arrangement, but it is not automatically an adequate substitute for voice, legal protections or the ability to challenge unfair treatment. Restrictions should identify:
-
-* The decision involved.
-* The reason for limiting participation.
-* The alternative decision-maker.
-* The duration.
-* Available protections.
-* The review process.
-
-Relevant reasons may include specialist responsibility, a founding mandate, financial protection or a legally defined public purpose. A reason for controlling one decision should not automatically justify control over all others.
-
-## Capital-provider protections
-
-Investors may need protection against misuse of funds or changes that undermine an agreed financial claim. That protection can take several forms:
-
-* Information rights.
-* Restrictions on specified transactions.
-* Consent rights over new borrowing.
-* Representation.
-* Temporary voting rights.
-
-Protective rights do not necessarily require general operational control. Agree when each protection ends. A lender might have a say over borrowing against the security until the loan is settled. A permanent veto over future borrowing would survive the risk it was meant to cover.
-
-## Delegation and accountability
-
-Contributors may delegate authority to teams, elected representatives, executives, specialist committees or external advisers with a defined mandate. Delegation should identify the decisions covered, the duration, reporting obligations, limits and review or removal procedures. A person need not participate directly in every decision to possess meaningful governance rights.
-
-## Compensation does not replace every governance protection
-
-Additional compensation may be appropriate where a contributor agrees to a narrower governance role. However, it does not remove:
-
-* Legal protections.
-* Information needed to enforce rights.
-* Access to dispute resolution.
-* Protection against retaliation.
-* Other non-waivable entitlements.
-
-The organisation should not assume that a payment makes every exclusion reasonable.
-
-## Historical contributors
+## Voting rights and money can end at different times
 
 In the [studio](../introduction/a-simple-worked-example.md), Alice can challenge a charge that reduces her payment after leaving. Give her access to the calculation and independent review of transactions with Bob's other business. A veto on every new client would protect much more than the claim at stake. After her final award, retain the right to correct mistakes affecting amounts due.
 
-## External interests
+The same reasoning limits investors. They may need accounts, a say over new borrowing, a representative or temporary votes. Agree when each protection ends. A lender might have a say over borrowing against the security until the loan is settled. A permanent veto over future borrowing would survive the risk it was meant to cover.
 
-Governance arrangements must also respect consumers, recipients, communities and public obligations. People outside the organisation may also need a say or a remedy when its decisions affect them.
+## When is a restriction fair?
+
+Several reasons can justify giving some people more authority over a particular subject.
+
+* Specialist or professional responsibility.
+* A leadership mandate that others can end.
+* An outstanding financial commitment.
+* A public or charitable purpose.
+* Creative direction.
+* A short period for new members to learn the work.
+
+The authority should reach no further than its reason. A band can keep artistic decisions among its performers and still give its road crew a say over safety and hours. A family business can choose the next head from the family and still let staff challenge how they are paid.
+
+For each restriction, write down the right that is limited, the reason, who decides instead, how long it lasts and what the excluded person can do if the power is misused. "The founders prefer control" is a preference, and gives no reason that applies to the decision. Review it when circumstances change. A seasonal worker may become a permanent one, and a founding mandate may be complete.
+
+## Delegating is different from being excluded
+
+Most people do not want to vote on everything. They can hand decisions to a manager or committee they helped to choose and can replace. Someone who was never asked, and cannot end the arrangement, has delegated nothing. Set out what has been delegated, for how long and how it can be withdrawn.
+
+## Can people be paid to give up a vote?
+
+Sometimes. A person may prefer more money and fewer meetings. The agreement should be informed and leave legal protections, complaints and access to information intact.
+
+Ask who else loses influence. Suppose a manager needs six of ten workers to agree to a change of shift. If three sell their votes to the manager, the manager needs only three other supporters. Those who sell have also changed the terms for the seven who declined. A worker who wants fewer meetings can instead appoint a representative they can replace. Preserve [the affected group's consent](../choosing-an-organisational-design/worker-voice-without-shares.md) where the power exists to protect the group.
+
+## People outside the organisation
+
+Customers, neighbours and those who rely on a public service can be harmed by a decision that every member supports. Give them [a say or a remedy](../governance-and-accountability/decisions-affecting-communities-and-other-stakeholders.md) that members cannot vote away.

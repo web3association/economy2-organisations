@@ -1,123 +1,67 @@
 ---
-description: >-
-  Practical approaches to valuing labour, financial capital, physical assets and
-  intellectual assets.
+description: "No formula finds the true value of a contribution, but a fair method can be agreed and checked."
 ---
 
 # How much is each contribution worth?
 
-Contribution valuation helps an organisation decide how to recognise work and resources. This often does not mean discovering an exact, universally correct price for every contribution.
+Before asking what a contribution is worth, decide what the answer is for. Setting a wage, repaying a lender and dividing a bonus need different information. Often the best answer is a rough one that everybody accepts.
 
-## Understanding each phase of a contribution
+## Five meanings of value
 
-**1. Inviting contribution**
+* What it would cost to buy elsewhere.
+* What it cost to produce.
+* What the organisation would lose without it.
+* What benefit it created.
+* What the parties agreed to pay.
 
-* **Identifying:** Identify the contributions the organisation needs now and in the future. Review these regularly as priorities and circumstances change.
-* **Encouraging:** Clearly communicate the organisation's mission, priorities and rewards to attract the people and resources it needs.
-* **Accepting:** Decide how to select contributors and accept their contributions, using processes suited to the organisation's needs.
+These can differ widely. A cheap idea can save a business. An expensive project can produce nothing. State which meaning each decision uses.
 
-**2. Measuring contribution**
+## Money, equipment and ideas
 
-* **Recording:** Keep records of contributions to support verification, evaluation and future decision-making.
-* **Verifying:** Check that contributions are genuine and accurately recorded, especially when they influence rewards or decision-making rights.
-* **Evaluating:** Assess the quality, impact and value of contributions, using internal comparisons and relevant external examples.
+**Money** is easy to count and hard to price. A £100,000 investment is £100,000 on the day it arrives. The fair return depends on [when it is repaid, how likely a loss is](../implementation-and-organisational-lifecycle/financing-agreements-and-investor-protections.md) and what else the investor could have done.
 
-**3. Rewarding contribution**
+**Equipment** can be valued by its resale price, replacement cost or rent. First settle whether it has been given, sold or lent. A machine lent for a year should not be credited at its full price.
 
-* **Paying:** Fairly compensate contributors through appropriate arrangements, such as income, bonuses, dividends or investment returns.
-* **Reflecting:** Review past contributions to recognise their long-term impact and consider additional rewards where appropriate.
-* **Appreciating:** Recognise and celebrate contributions through regular updates, events or other approaches that suit the organisation and its contributors.
+**Ideas and designs** are hardest to value before anyone uses them. The cost of development shows effort and says little about what buyers will pay. A licence fee, a payment at each milestone or a share of receipts can postpone the question until there is evidence.
 
-## Different meanings of value
+## Work
 
-An organisation may be interested in several different quantities:
+Work can be judged at three points, and each suits a different payment.
 
-* The market price of an input.
-* The cost of producing it.
-* The cost of replacing it.
-* The benefit it creates.
-* The amount the organisation agreed to pay.
-* The financial exposure accepted by the contributor.
+1. **Before it is done.** Skills, responsibility, hours and the market rate support a wage or a fee. The worker knows what they will receive. Market rates also carry the marks of bargaining power, so treat them as evidence rather than a verdict.
+2. **When it is finished.** Was it done well and on time? Did the person help others or prevent a problem? Quantity alone is a poor guide. Bad work can be plentiful and prevented accidents are invisible.
+3. **Years later.** Some work turns out to matter far more than anyone expected. Later success also depends on people who maintained and improved it, so being first does not earn everything that follows.
 
-These quantities can differ substantially. A useful contribution may have been inexpensive to produce. An expensive project may generate little benefit. The organisation should state which meaning of value is being used for each decision.
+Do not pay for the same result three times. Suppose the team promised £500 on delivery, rising to £2,000 in total if three other teams adopt the improvement within a year. Record the first £500 against the agreed total. When the third team adopts it, another £1,500 falls due even if the worker has left. A separate £2,000 award for adoption would cost £500 more. Spell out which promise is being made before delivery.
 
-## Valuing financial capital
-
-The nominal amount of a financial investment is usually straightforward to record. A £100,000 investment provides £100,000 at the time of transfer. However, the appropriate financial return is not determined by that amount alone. It can depend on timing, repayment conditions, security, probability of loss, opportunity cost, alternative financing options and governance protections.
-
-The amount invested is known. Its eventual impact and the price of its risk are often not as easily understood.
-
-## Valuing physical assets
-
-Physical assets can be assessed using:
-
-* Purchase price.
-* Market value.
-* Replacement cost.
-* Rental value.
-* Expected useful life.
-* Condition.
-* Resale value.
-
-The agreement must distinguish transferring ownership from lending or leasing the asset. An organisation should not credit the full ownership value of a machine when it has only received temporary use, unless the valuation method explicitly justifies that treatment.
-
-## Valuing intellectual assets
-
-Intellectual property can be difficult to value before commercial use. Possible approaches include:
-
-* Comparable licences.
-* Development cost.
-* Expected economic benefits.
-* Negotiated royalties.
-* Milestone-based payments.
-
-Development cost is evidence of effort and resources used, but it is not necessarily a reliable measure of market value. Licensing also differs from transferring ownership.
-
-## Valuing labour
-
-Labour valuation may consider agreed working time, role requirements, market rates, responsibility, performance or long-term impact.
-
-The full effect of work may take time to become visible. Some effects may never be separately measurable. Market rates are useful reference points, but they also reflect bargaining power, scarcity and institutional conditions. They should not automatically be treated as a complete measure of contribution.
-
-## Joint production
-
-Organisational outcomes often arise from complementary work.
-
-A sales contract may depend on product quality, reputation, technical support and previous customer relationships. Crediting the entire value to the final salesperson would overlook those inputs.
+## What if nobody could have done it alone?
 
 Consider a designer and an installer. After covering other inputs, the designer could generate £2,000 alone and the installer £4,000 alone. Working together they generate £10,000.
 
 Remove the designer and the team loses £6,000. Remove the installer and it loses £8,000. Paying each the loss that would follow their departure promises £14,000 from a £10,000 project. The two claims overlap because each needs the other to produce the extra £4,000.
 
-One possible compromise gives each the value they could produce alone and splits the extra £4,000 equally. The designer receives £4,000 and the installer £6,000. It is also the average of what each adds when joining first and what each adds when joining second. If both could produce nothing alone, the same method would split everything equally, even if one worked ten times as long.
+One compromise gives each the value they could produce alone and splits the extra £4,000 equally. The designer receives £4,000 and the installer £6,000. It is also the average of what each adds when joining first and what each adds when joining second. Economists call this the Shapley value, after the mathematician Lloyd Shapley, and it extends to any number of people.
 
-This method becomes harder as the number of possible teams grows. Worse, the supposed alternatives may never have been tried. A weak bargaining position outside the team can reflect discrimination, lack of capital or caring duties. Decide whether those differences should carry over into pay before using outside earnings as a measure of value.
+It becomes impractical quickly. Ten people can form more than a thousand different teams, and most have never been tried. It also builds in what each person could earn elsewhere. A weak position outside the team can reflect discrimination, lack of capital or caring duties. If both people could produce nothing alone, the method splits everything equally, even if one worked ten times as long. Decide which of these differences should carry over into pay.
 
-## Selecting a practical method
+## Choose a method people will use
 
-Possible approaches include:
+Role bands, standard rates, peer review, a manager's assessment and team outcomes can all work, alone or together. Pick the simplest that people accept as fair, and match the effort to the stakes.
 
-* Agreed role bands.
-* Standardised hourly or daily rates.
-* Peer review.
-* Managerial assessment.
-* Team outcomes.
-* Milestone completion.
-* Retrospective impact review.
-* A combination of methods.
+Test it before relying on it. Ask a second reviewer to assess a sample without names. Compare the results, look for care and maintenance work that nobody recorded and count the hours spent. If more detail rarely changes an award, [simplify the record](../superintelligence-and-organisations/comparing-contributions.md). Where nobody can separate two people's work, a shared award is more honest than an exact figure.
 
-The method should be sufficiently reliable for its purpose and proportionate to the stakes.
+Let people see the evidence, correct mistakes and challenge a result before someone who does not gain from it.
 
-## Valuation is not an automatic debt
+## Should old contributions be looked at again?
 
-Recording a contribution value does not necessarily create an obligation to pay that amount. The organisation must separately define how valuation affects:
+Sometimes a contribution proves its worth long after payment. Decide in advance which can be reviewed, when and on what grounds, such as large projects with a long development time. Routine work needs no second look.
 
-* Current compensation.
-* Future compensation rights.
-* Governance influence through voting power.
-* Recognition.
-* Contractual entitlements.
+* If the original agreement covers later success, follow it.
+* If it does not, the organisation can make a new award with its own reasons and independent approval.
+* If the award was wrong because of an error or a hidden fact, correct it.
 
-Without that distinction, a valuation system can create misunderstandings and financially unrealistic expectations.
+Set a closing date. A payment decision that can be reopened for ever settles nothing, and people with old claims should not be the judges of their own importance. Routine extensions for earlier work would fail the [protection against circumvention](../temporary-financial-and-governance-rights/essential-requirements-and-optional-choices.md#five-essential-requirements). Thanks, credit and learning cost little and need no deadline.
 
-Have a second reviewer assess a sample without names and compare disputed results, missing care work and the cost of resolving differences. If more detail rarely changes an award, [simplify the record](../superintelligence-and-organisations/comparing-contributions.md).
+## A valuation is not a debt
+
+Writing down that someone's work was worth £5,000 does not mean they are owed £5,000. Say what the figure is used for, whether for pay, a share of surplus, votes or recognition. Without that, people will reasonably expect money the organisation never promised.

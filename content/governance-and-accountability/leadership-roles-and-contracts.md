@@ -1,104 +1,53 @@
 ---
-description: >-
-  How leadership contracts make a leader's authority explicit, time-limited and
-  accountable.
+description: "Give leaders enough authority to do the job, and let other people decide whether they keep it."
 ---
 
-# Leadership roles and contracts
+# Leadership, founders and succession
 
-A leader can coordinate complex work and make timely decisions. A leadership agreement gives the team a way to define the authority it delegates, set limits and hold the leader to account.
+Someone has to coordinate the work, sign contracts and act quickly when a customer cancels. A leadership agreement gives a person that authority for a purpose and a period, and names the people who can take it back.
 
-## Purpose of a leadership arrangement
+## What the agreement should settle
 
-The arrangement should explain why the role exists. Possible purposes include:
-
-* Coordinating several teams.
-* Executing an agreed strategy.
-* Managing specialised risks.
-* Making time-sensitive decisions.
-* Representing the organisation externally.
-* Leading a defined development phase.
-
-An organisation does not need to create leadership positions with broad authority merely because a person has historically been influential.
-
-## Role holder
-
-The document should identify the person or body appointed and the process used to select them. It should also state the qualifications or selection criteria relevant to the role. Legal appointment requirements may apply to directors and other formal officers.
-
-## Scope of authority
-
-The role should identify:
-
-* Decisions the leader may make independently.
-* Decisions requiring consultation.
-* Decisions requiring approval.
-* Decisions reserved to another body.
-* Financial limits.
-* Authority to delegate further.
+| Question | What to write down |
+| --- | --- |
+| Why does the role exist? | The plan, project or service the leader is responsible for |
+| Who chooses the leader? | The electors, how candidates are nominated and what they need to show |
+| What can they decide alone? | Subjects, spending limits and what they can pass to others |
+| What needs approval? | Borrowing, sales, changes to rights and anything that benefits the leader |
+| How long does it last? | The term, and the evidence considered at renewal |
+| How can it end early? | Misconduct, exceeding authority, continued failure or loss of confidence, with a fair hearing |
+| Who sees what? | Regular reports, declared conflicts and access to the accounts |
 
 Suppose a leader can approve £5,000 of equipment spending without a second signature. If that limit applies to each invoice, three linked orders of £4,000 can commit £12,000. Apply the limit to the whole purchase, including payments delegated to colleagues. Give a second person access to commitments already made and a way to stop the next order before it binds the organisation.
 
-## Duration
+Agree pay separately from authority. A manager's work is not automatically worth more than a surgeon's or an engineer's. Avoid judging a leader only on this year's profit, which can rise while skill, trust and equipment run down.
 
-A defined term creates a natural point for review. However, fixed terms do not prevent the same person from serving repeatedly if contributors continue to support them. Continuity can be beneficial. The important distinction is between renewable authority and an automatic permanent entitlement.
+If any large group can reopen every decision, nobody can lead. If no decision can be challenged, nobody is accountable. List the few decisions that others can overrule.
 
-A leadership term ending may also have employment consequences that require separate treatment under applicable law.
+## Leaders nobody appointed
 
-## Responsibilities and standards
+People often lead because they know the work or act first. That is useful until it becomes hidden control. When others start needing one person's approval, give the role a name, limits and a way to end it.
 
-The arrangement can specify:
+## How long should a founder lead?
 
-* Expected outcomes.
-* Reporting frequency.
-* Conduct requirements.
-* Conflict-of-interest obligations.
-* Confidentiality.
-* Safety and compliance responsibilities.
+A founder has usually found the idea, persuaded the first people and gone without pay. [Those contributions deserve a reward](../ownership-and-control/contributions-deserve-rewards-but-not-perpetual-rights.md). Whether they should still lead is a separate question.
 
-Performance should not be assessed solely through short-term financial results. A leader may improve immediate profit while weakening capability, trust or resilience.
+The case for a long first term is real. Without it, later arrivals could abandon the plan before it has been tested. A founder asks for five years to develop a new medical device. A short annual appointment may encourage the board to drop an expensive but promising project before useful results arrive. A five-year appointment with no means of intervention can protect a failing strategy.
 
-## Compensation
+Agree the budget, the evidence needed to continue at each stage and who assesses it. Protect the team from removal merely because a planned trial reports disappointing results. Give an independent body the power to suspend unsafe work immediately, and distinguish an honest technical failure from concealing one. Before renewal, compare the founder's ability to lead the next phase with a realistic successor's.
 
-Leadership compensation should be documented separately from authority. A person's position does not automatically establish that their contribution is more valuable than every other contribution. An organisation may reward exceptional non-managerial work more highly than a leadership role. Any incentive package should be examined for the behaviour it encourages.
+If the founder's original design still earns a royalty, settle it under the agreement whichever person is appointed. An orderly succession should be possible without renegotiating every financial claim.
 
-## Review and renewal
+## Protecting a purpose without protecting a person
 
-The review process should consider:
+Founders often fear that others will betray the mission. A clear purpose, a higher threshold for changing it, a lock on certain assets or an independent guardian can protect the mission directly. These last longer than any founder and do not give one person control over everything else.
 
-* Performance against the mandate.
-* Quality of decisions.
-* Contributor feedback.
-* Compliance.
-* Whether the role remains necessary.
-* Whether its scope should change.
+A band, a studio or an architectural practice may keep creative decisions with particular people. Keep that authority to creative matters. It does not extend to the wages of the staff.
 
-Renewal should be a real decision rather than an automatic formality.
+## Family businesses
 
-## Early removal
+A family may want to keep its knowledge, relationships and name in the business. It can choose a relative through a process that others can see and challenge. Separate what the family owns, what it is owed for past work and who is able to lead. A parent's contribution can justify a payment to the family. It gives no evidence about a child's judgement. Staff from outside the family still need fair pay and a route to complain.
 
-The organisation should define grounds and procedures for early removal. These may include:
+## Prepare for a sudden departure
 
-* Serious misconduct.
-* Material breach of authority.
-* Loss of confidence.
-* Persistent failure to perform.
-* Elimination of the role.
-
-Removal processes should respect applicable law and provide appropriate procedural fairness. The organisation may need temporary arrangements to preserve continuity while a dispute is resolved.
-
-## Overruling decisions
-
-A constitution may allow certain leadership decisions to be reviewed or vetoed. Such powers should be carefully scoped. If every routine decision can be immediately reopened by a large group, the role may become ineffective. If no decision can be challenged, accountability may be inadequate.
-
-## Transparency
-
-People should be able to understand the authority exercised over them. The organisation should disclose the role's scope and accountability arrangements to relevant contributors, while protecting personal information and legitimate confidential terms. Public disclosure of every contractual detail is not always necessary.
-
-## Emergent leadership
-
-Not every leadership role must be formally created in advance. People may naturally lead where they have relevant expertise or initiative. The important questions are whether:
-
-* Others can challenge the arrangement.
-* Responsibilities remain clear.
-* Informal influence becomes hidden, unaccountable control.
-* The organisation should formalise the role as it grows.
+Retirement can be planned. Illness, death and resignation cannot. Name an interim leader, the information they will need and the date by which a permanent choice must be made. Keep the previous leader's financial claims out of that choice.

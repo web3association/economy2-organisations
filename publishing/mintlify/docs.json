@@ -11,11 +11,5 @@
   "appearance": {
     "default": "dark"
   },
-  "navigation": {},
-  "redirects": [
-    {
-      "source": "/resources/connections-to-related-resources",
-      "destination": "/resources/connections-to-related-topics"
-    }
-  ]
+  "navigation": {}
 }

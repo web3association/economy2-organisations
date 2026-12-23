@@ -8,81 +8,50 @@ A firm is worth £1 million before a team starts developing a new product. Three
 
 First compare the offer with what investors could reasonably have expected without the new work. Some growth may reflect the earlier product, a fall in financing costs or a rise in the value of the site. Deducting three years of wages from the increase would also confuse two different measures. If past wages were paid from company cash, the assets left at the end already reflect that cost. A buyer will also estimate the future cost of keeping the team.
 
-The stronger question is what terms people could have agreed before they knew the result, with reliable information and realistic alternatives. Could they have traded a smaller guaranteed fee for a share of a success? Would someone unable to afford that trade still have a route to benefit? [What workers actually receive](../evidence-from-organisations/who-gains-from-sharing-profits.md) can differ sharply from the bonus announced.
+The stronger question is what terms people could have agreed before they knew the result, with reliable information and realistic alternatives. Could they have traded a smaller guaranteed fee for a share of a success? Would someone unable to afford that trade still have a route to benefit?
 
-## Historical claims can limit financial participation for recent contributors
+## The case for the owners
 
-An organisation's later success may depend heavily on people who were not involved when its shares were issued. These contributors may:
+Owners paid first and could have lost everything. The team was paid whether or not the product sold. If workers bear none of the loss, a share of the gain looks like a prize without a stake. Wages can also rise with success, and a skilled worker can ask for more or leave.
 
-* Develop new products.
-* Improve existing services.
-* Maintain essential infrastructure.
-* Build customer relationships.
-* Resolve major operational problems.
-* Create new sources of revenue.
+This is a good argument for rewarding risk. It leaves three questions open. How large should the reward be? How long should it last? And what about the person who joins later, takes a similar risk with their time and is offered only a wage?
 
-However, their contributions do not ordinarily create an automatic entitlement to a share of the organisation's future financial success. If substantial financial rights remain with historical shareholders, current contributors may receive their agreed wages while most residual financial benefits continue flowing to existing owners.
+## When bargaining power sets the reward
 
-Issuing new permanent shares can reduce old claims substantially. Suppose the team reserves 10% of the enlarged share capital each year for that year's work. After ten issues, the original shares represent 0.9 raised to the power of 10, about 35% of the total. If the company instead adds ten shares a year to the original 100, those first shares still represent 100 of 200, or 50%. Assume equal rights, no other issues and no shares changing hands.
+People get what they can negotiate. Someone with savings, rival offers or inside knowledge can hold out for a share. Someone who needs this month's rent cannot, even if the work is as valuable.
 
-Both rules open a route for newcomers. The first dilutes old claims faster, which an investor may price into the initial offer. Neither guarantees that the original holders lose influence. They can qualify again through new work or use dividends to buy other people's shares. Even a falling percentage can buy more assets if the business grows fast enough. Check the cash received, the percentage held and the votes someone controls separately.
+Suppose two workers can each exchange £2,000 of a cash award now for a one-in-four chance of £8,000 in two years. On average the two are worth the same before allowing for the delay. The worker who needs £2,000 for rent cannot safely choose the second. An identical offer can direct all the future gains to those able to wait. It also leaves the risk of receiving nothing with that group.
 
-Set the terms on which new work earns a reward in advance. Otherwise each newcomer has to persuade current owners to give up part of their share.
+Compare a common entitlement to £1,000 now and a one-in-four chance of £4,000 later. Everyone shares the upside and gets something immediately, but the first worker is still £1,000 short today. If cash now matters more, keep the full award available and seek risk finance elsewhere.
 
-## Historical contributions can become disproportionately rewarded
+## What a permanent claim does over time
 
-Early contributions can be exceptionally important. A founder may establish the organisation, an investor may provide essential financing, or a worker may develop a product before its value is apparent. Substantial and delayed rewards can therefore be justified.
+An organisation pays market wages, shares gains with all current staff and leaves an early backer 10% of every future distribution. The backer has already received the agreed principal. For the next ten years £100,000 a year is available before the split. The claim pays another £100,000 over those years.
 
-The problem is that perpetual shares do not themselves determine when sufficient recognition has occurred. A shareholder may continue receiving financial benefits decades after:
+That total alone cannot establish unfairness. Perhaps the backer financed ten failed attempts before the first success or still guarantees the lease. Compare the price of [funding those losses](../implementation-and-organisational-lifecycle/when-does-a-return-cap-prevent-investment.md#how-long-must-the-right-last) and of replacing the guarantee. If a claim with an end date would secure the same funding, prefer it for a new agreement. For an existing promise, negotiate a purchase or release.
 
-* Their original investment has generated a substantial return.
-* Their active involvement has ended.
-* The organisation has changed its principal activities.
-* Later contributors have created most of its current capabilities.
+The larger an early contribution's effect, the stronger the case for a large reward. A permanent claim asks for something else. It keeps collecting without any fresh reason, after the original product has been replaced and by people who never made the contribution. Someone who inherits £20,000 already owed receives what was earned. Someone who inherits 10% of all future profit receives part of the work of people not yet hired.
 
-Some contributions have unusually large and lasting effects. A large reward may still be justified decades later. The difficulty is that perpetual ownership requires no fresh justification for its size or duration. Decide how much the work or risk warrants and how far into the future the claim should reach.
+## Can new shares solve the problem?
 
-## Inheritance can transfer continuing financial benefits without a new contribution
+Issuing new permanent shares can shrink old claims. Suppose the team reserves 10% of the enlarged share capital each year for that year's work. After ten issues, the original shares represent 0.9 raised to the power of 10, about 35% of the total. If the company instead adds ten shares a year to the original 100, those first shares still represent 100 of 200, or 50%. Assume equal rights, no other issues and no shares changing hands.
 
-Shares can pass to someone who did not make the original contribution and who may have no involvement in the organisation. The recipient can then receive dividends or benefit from increases in share value without making a new contribution to the organisation.
+Both rules open a route for newcomers. The first dilutes old claims faster, which an investor may price into the initial offer. Neither guarantees that the original holders lose influence. They can use dividends to buy other people's shares, and a falling percentage can still buy more if the business grows fast enough. Check the cash received, the percentage held and the votes someone controls separately.
 
-There are legitimate reasons to protect inherited savings and outstanding financial claims. However, these are different from granting an indefinite share of value generated by future contributors. For example:
+## What happens to effort and ideas?
 
-* Inheriting a £20,000 payment already owed is a defined financial entitlement.
-* Inheriting a permanent right to a percentage of future profits is an open-ended entitlement.
+People work for purpose, pride and each other as well as money. Still, someone who expects others to collect the gains has less reason to offer an unprompted improvement. They may take the idea to a rival or start a competing firm, duplicating equipment and customers that already existed. Competition of that kind can be healthy. It is wasteful when the only thing missing was a fair share.
 
-In the second arrangement, successive heirs can benefit from the work of people who join generations later. That observation concerns who receives the gains. It does not by itself establish an additional operating cost or a loss of total economic value.
+Workers may also resist an innovation if it costs them hours or jobs while owners keep the saving. That is a rational response. Sharing the gain through pay, shorter hours, retraining or transition support changes what they stand to lose. [The French evidence on profit-sharing](../evidence-from-organisations/who-gains-from-sharing-profits.md) shows how far a legal right to a share can raise total pay, and who paid for it.
 
-## Comparable contributions can receive different financial treatment
+## Make the reward predictable
 
-Two people may provide similarly valuable contributions but receive very different rights. An early worker might receive shares, while a later worker receives only a salary. A founder may receive a large ownership allocation, while another person later makes a transformative contribution without receiving comparable participation.
+A generous owner can solve all of this for as long as they stay generous. A rule survives a change of manager. Agree the following before the work begins.
 
-Differences in risk, timing and responsibility can justify different rewards. Identify those differences and check whether a later contributor who takes the same risk can qualify on comparable terms.
+* Who qualifies, including people who join later.
+* How each allocation is worked out and how it relates to ordinary pay.
+* What happens when there is no surplus.
+* When the right ends, and what is still owed afterwards.
+* Who settles a dispute.
 
-## Weak financial participation can discourage additional contribution
-
-Workers may become less willing to provide exceptional effort when they believe that the financial gains will primarily benefit people who are no longer involved. Possible consequences include:
-
-* Reduced motivation.
-* Lower trust.
-* Difficulty retaining capable contributors.
-* Valuable ideas being developed outside the organisation.
-* Contributors leaving to establish competing organisations.
-
-These outcomes are not inevitable. People also work for purpose, professional satisfaction and relationships, and conventional companies can use bonuses or profit-sharing to improve alignment. Nevertheless, a persistent disconnect between contribution and participation in financial success can create avoidable conflict.
-
-Starting a competing organisation may then become a route to financial participation that was unavailable within the existing organisation, even where improving the existing organisation would have required fewer resources.
-
-## How new contributors can qualify
-
-Set consistent rules for recognising eligible contributions and define the limits of the financial rights each earns.
-
-Temporary compensation rights are one possible mechanism. They could allow a contributor to benefit from future distributable surplus for an agreed period without automatically creating a claim on every future generation of organisational activity.
-
-The objective is not to disregard historical contributions. It is to protect their agreed reward while ensuring that later contributors also have a meaningful route to financial participation. Expiry must not erase payments that have already become owed under the agreement.
-
-## What if every contributor is paid on time?
-
-Imagine an organisation pays market wages, shares gains with all current staff and leaves an early backer 10% of every future distribution. The backer has already received the agreed principal. For the next ten years £100,000 a year is available before the split. If the claim survives unchanged, it pays another £100,000 over those years. Prompt wages and a precise record of current work leave the transfer intact.
-
-That total alone cannot establish unfairness. Perhaps the backer financed ten failed attempts before the first success or still guarantees the lease. Compare the price of [funding those losses](../implementation-and-organisational-lifecycle/when-does-a-return-cap-prevent-investment.md#how-long-must-the-right-last) and of replacing the guarantee. If a bounded claim would secure the same funding, prefer it for a new agreement. For an existing promise negotiate any purchase or release. Paying back principal does not extinguish rights that the parties sold separately.
+Equal treatment does not mean equal payments. Risk, timing and responsibility can justify large differences. If the only difference is that one person already owns shares, ask what the other would have to do to qualify.

@@ -47,4 +47,4 @@ For the historical pool, suppose two people have outstanding **contingent target
 
 Check each person's shortfall individually. If one has received £2,000 above their target and another £2,000 below it, an organisation-wide total hides the second person's shortfall. Never divide by a zero shortfall. Move directly to the work-based split, or retain the money if nobody qualifies under the agreement.
 
-For most teams, begin with a simpler [deferred payment or shared reward](../valuing-and-rewarding-contributions/compensation-mechanisms.md). More elaborate weights need to change a real decision enough to justify the uncertainty they introduce.
+For most teams, begin with a simpler [deferred payment or shared reward](../temporary-financial-and-governance-rights/compensation-rights-and-temporary-surplus-sharing.md). More elaborate weights need to change a real decision enough to justify the uncertainty they introduce.

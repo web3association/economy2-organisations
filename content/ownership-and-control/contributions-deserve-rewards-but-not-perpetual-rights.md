@@ -4,123 +4,55 @@ description: "Founding, risk and continued investment can justify different rewa
 
 # When should a contribution stop earning rights?
 
-Conventional shares perform useful functions. They can attract capital, share uncertainty, reward early work and protect long-term commitments. Any alternative must address those functions.
+Any plan for sharing ownership has to answer two questions.
 
-Two questions matter for each contribution.
+1. **Which contributions create a right?**
+2. **When does each right end?**
 
-1. **What reward and protection does this contribution justify?**
-2. **How long should those rights last?**
+Answering one leaves the other open. Suppose a company issues shares that expire after ten years and gives them only to its founder and investors. The rights are temporary and the workers still have none. Now suppose it gives permanent shares to everyone. Access is wide, but people who join in 30 years will be working partly for the heirs of those who came first.
+
+The second question is harder, because the arguments for lasting rights are good ones. Take them in turn.
 
 ## "They accepted a serious risk of loss"
 
-Risk-taking can justify a larger potential reward. An investor may lose capital. A worker may lawfully accept deferred compensation that is never paid. A founder may commit substantial time and resources to an uncertain project. A model that fails to recognise those risks could discourage valuable activity.
+Risk can justify a large reward. Suppose an investor provides £100,000 with a 1% chance of success and nothing back on failure. One per cent of £10 million is £100,000, so a £10 million payment on success would let them break even on average, before allowing for time, costs or doubts about the odds. [Move the payment five years into the future](../implementation-and-organisational-lifecycle/when-does-a-return-cap-prevent-investment.md) and they need more.
 
-However, recognising risk does not automatically determine the appropriate duration of the resulting rights. The parties can consider:
-
-* The amount exposed to loss.
-* The likelihood of loss.
-* The time before payment.
-* Possible recovery on failure.
-* The range of successful outcomes.
-* The financial return needed to attract the contribution.
-
-These factors can support a substantial return without automatically establishing a permanent claim on every future outcome.
-
-**Financial contribution example**
-
-Suppose an investor provides £100,000 to a start-up on the following assumptions.
-
-* A 1% probability of a successful payout.
-* A 99% probability of losing the entire investment.
-* No recovery in the unsuccessful cases.
-
-One per cent of £10 million is £100,000. A £10 million payout on success would therefore let the investor break even on average before allowing for time, costs or uncertainty about the probabilities. [Move the payment five years into the future](../implementation-and-organisational-lifecycle/when-does-a-return-cap-prevent-investment.md) and the terms needed to attract the investor can change substantially.
-
-With perpetual shares, the investor may continue benefiting through dividends or share-price appreciation after receiving very substantial returns. There is no built-in point at which the financial right ends because an agreed level of reward has been reached.
-
-The risk gives a reason to offer a reward. The size of a suitable cap and the case for a permanent stake each need a separate argument.
+The same reasoning applies to a founder who works unpaid or a worker who lawfully defers part of their pay. It supports a reward of a certain size. It says nothing about a reward that keeps growing after that size has been reached.
 
 ## "They took the initiative"
 
-Initiative can create substantial value. Someone may identify an opportunity, solve a difficult problem, recruit a team or undertake work that others were unwilling to begin. Those contributions deserve recognition.
+Someone saw an opportunity, recruited a team and began. That deserves recognition whenever it happens. A person who saves the business in its twentieth year may show as much initiative as the one who started it. Coming first explains when the contribution was made. It does not explain why it should rank above every later one for ever.
 
-However, initiative is not exclusive to founders or early investors. Later contributors can also transform an organisation through exceptional judgement and effort. A contribution-based approach should therefore recognise initiative whenever it occurs. The relevant questions are:
+## "Without them, the organisation would not exist"
 
-* What did the person contribute?
-* What value or impact did it create?
-* What uncertainty did they accept?
-* What compensation is appropriate?
-
-The fact that initiative occurred early does not, by itself, justify giving it unlimited priority over equally valuable initiative occurring later.
-
-## "They started the organisation"
-
-Starting an organisation involves more than registering a legal entity. It can require:
-
-* Developing a workable idea.
-* Testing demand.
-* Building an initial product.
-* Bringing people together.
-* Securing resources.
-* Establishing systems.
-* Coordinating activity under uncertainty.
-
-These contributions are important. However, founding is still a set of contributions that can be identified, evaluated and rewarded. Founder status alone does not explain why someone should retain a permanent claim over work performed decades later, including work in activities that did not exist when the organisation began. A founder may receive substantial compensation, longer compensation rights or a defined leadership mandate without receiving unlimited authority by default.
-
-## "Without their contribution, the organisation would not exist"
-
-Some early contributions are necessary conditions for the organisation's existence. That can establish their importance. It does not necessarily establish an unlimited entitlement to every later outcome. Many subsequent contributions may also be necessary for continued success:
-
-* Replacing an obsolete product.
-* Preventing insolvency.
-* Maintaining critical infrastructure.
-* Rebuilding a damaged reputation.
-* Adapting to a new market.
-
-An organisation survives through a sequence of contributions. If the first indispensable contributor earns a permanent share on that ground alone, what should the second and third receive?
+This is often true, and it is true of several people. An organisation also survives because someone replaced a failing product, prevented an insolvency or repaired a damaged reputation. If the first indispensable contributor earns a permanent share on that ground alone, what should the second and third receive?
 
 ## "Their capital is still supporting the organisation"
 
-Capital can continue producing benefits after it is initially supplied. Equipment, facilities, intellectual property and working capital may remain important for many years. It would be inaccurate to assume that an investment stops contributing economically as soon as it is made. This can justify long-term financial arrangements. However, the organisation should distinguish:
+Buildings, designs and machines can stay useful for decades. An investment does not stop contributing on the day it is made, and a long claim may be fair. Separate the continued use of the asset from the maintenance, improvements and new business that others add. A lease or licence can pay for the first for as long as it lasts.
 
-* Continued use of an asset.
-* Compensation already received.
-* Maintenance and improvements by later contributors.
-* New resources generated by subsequent activity.
-* The scope of any original agreement.
+## "Permanent rights are needed to attract investors"
 
-Continuing benefit can justify continuing compensation under appropriate terms. It does not automatically establish that the original investor should govern unrelated future activities indefinitely.
+Sometimes they are. A permanent share has no repayment date, no upper limit and a familiar legal form. A temporary one has to offer enough to compete. [A 20-year claim](../implementation-and-organisational-lifecycle/when-does-a-return-cap-prevent-investment.md#what-does-an-end-date-on-the-whole-company-cost) gives up little of the value in a steady business and much more in a fast-growing one. Ask for offers on both terms.
 
-## "Permanent rights are necessary to attract investors"
+## "Stable control protects the original vision"
 
-Perpetual equity can make some uncertain investments easier to finance. Investors may value:
+A long project needs protection from people who want to abandon it halfway. A leadership mandate can provide that, with enough time, clear authority and removal only for serious failure. The founder can hold it without holding a permanent majority, and can win another if others still believe in the plan.
 
-* Uncapped upside.
-* Transferability.
-* No fixed repayment deadline.
-* Established legal protections.
+## "An owner invests for the long term"
 
-Ordinary loans can put repayment pressure on a project long before it earns revenue. Temporary arrangements may need to offer substantial contingent returns, transfer opportunities and credible protections. Whether they can attract sufficient capital is an empirical question.
-
-Compare the value of funding the venture today with the cost of giving up a share of future activities. Seek actual offers for both arrangements.
-
-## "Stable control is needed to protect the original vision"
-
-Continuity can be valuable, particularly during a long development process. However, financial ownership and leadership authority do not have to be the same instrument. A defined leadership mandate can provide:
-
-* Authority to execute an agreed plan.
-* A sufficiently long term.
-* Protection against arbitrary interference.
-* Clear limits.
-* Review and renewal.
-* Removal for serious misconduct or breach.
-
-This can preserve continuity without assuming that the founder must retain permanent control.
+Someone who can sell a share gains from benefits that arrive after they leave. A right that ends weakens that incentive. [Tie a separate claim to the investment](../temporary-financial-and-governance-rights/investing-beyond-your-own-rights.md) where the period of the ordinary right is too short.
 
 ## When a continuing right is the better bargain
 
 Suppose an investor can demand £500,000 in five years or accept a permanent minority stake. The debt might be cheaper if everything goes well. If sales develop slowly, a repayment deadline can force the team to sell its most promising product. The stake lets the team keep developing it while the investor bears the delay and the possibility of losing everything.
 
-Try a return linked to receipts with a ceiling and no fixed deadline. That limits the total the investor can collect. To [limit how long they participate](../temporary-financial-and-governance-rights/issuance-duration-expiry-and-transfer.md#payout-limited-rights), also agree what ends the claim if receipts never reach the ceiling. If a ceiling loses the investment, compare an uncapped claim on a particular venture with a continuing share of the business. A payment can be very large yet final. Where future costs, products and risks cannot be separated, the choice can still be continuing equity or abandoning the project. [Calculate how much a ceiling could cost](../implementation-and-organisational-lifecycle/when-does-a-return-cap-prevent-investment.md) before recommending it.
+Try a return linked to receipts with a ceiling and no fixed deadline. To [limit how long they participate](../temporary-financial-and-governance-rights/issuance-duration-expiry-and-transfer.md#payout-limited-rights), also agree what ends the claim if receipts never reach the ceiling. If a ceiling loses the investment, compare an uncapped claim on a particular venture with a continuing share of the business. A payment can be very large yet final. Where future costs, products and risks cannot be separated, the choice can still be continuing equity or abandoning the project.
 
-There are two mistakes to avoid. The importance of early work alone cannot settle the case for unlimited authority. Equally, the fact that the initial outlay was finite cannot tell us how large the successful return must be. Evaluate the continuing risk, the promised reward and the power to appoint leaders separately.
+There are two mistakes to avoid. The importance of early work alone cannot settle the case for unlimited authority. Equally, the fact that the initial outlay was finite cannot tell us how large the successful return must be.
+
+## Could an expiring right renew itself forever?
+
+Suppose a founder receives 100 units for one year, then sits on the only panel that can renew them. The founder wins 100 again every year on the strength of the original idea. An annual expiry has left the original payment intact and made it harder for other contributors to challenge. The same problem arises if the panel accepts only evidence held by the founder.
+
+Require new work, a fresh commitment of resources or a mandate that others can decline to renew. If an agreed period of benefit has yet to end, honour its remaining term. Ongoing exposure from owning the original shares alone cannot restart the clock. Let other contributors nominate candidates and give an independent reviewer access to the records. Preserve unpaid fees as claims so workers need no fresh award to recover them.

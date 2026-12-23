@@ -1,65 +1,42 @@
 ---
-description: >-
-  When consumers or donors should share in governance, who is eligible to vote
-  and how recipients and workers are protected.
+description: "Users need a say when they cannot go elsewhere, and donors need one that stops short of the people they help."
 ---
 
 # Consumer and donor governance
 
-Some organisations may appropriately give consumers or donors a substantial role in governance. These arrangements should be evaluated according to their purpose, participation structure and decision-making responsibilities. They should not be assumed to require every consumer or donor to vote on every operational matter.
+A village has one shop. When it raises prices, people without a car have to pay. If the residents own the shop together, they can choose the manager, set the opening hours and decide what to do with any surplus. The shop has not become a better business. The people who depend on it have gained a way to change it.
 
-## Consumer governance
+## When should users be in charge?
 
-Consumer governance gives users or purchasers influence over an organisation that provides goods or services to them. It may be suitable where consumers have a strong shared interest in:
+A dissatisfied customer in a town with five shops can walk next door. That threat does more than a vote at an annual meeting. User control earns its cost where three things are true.
 
-* Reliable access.
-* Fair prices.
-* Service quality.
-* Local availability.
-* Protection against exploitation.
-* Long-term continuity.
+* **Leaving is hard.** There is one supplier, or switching means losing data, neighbours or years of records.
+* **Users want roughly the same thing.** A water service is easier to govern together than a department store.
+* **Quality is hard to check.** Members of a mutual insurer or a housing cooperative have less reason to fear that the owner profits from what they cannot see.
 
-Examples can include consumer cooperatives, mutual services and community facilities. The relevant relationship may be membership rather than the value of each purchase.
+Where only the price is at issue, a [regulated price or a long contract](public-ownership-and-common-assets.md) may cost less than a new owner.
 
-## Consumer voting eligibility
+## What users can get wrong
 
-An organisation might establish eligibility through:
+**The surplus can cost someone else.** Suppose the shop has 400 members and makes £20,000. Members could take a £50 rebate each, cut prices or raise the wages of six staff. All three are fair uses. If the staff are paid less than elsewhere, the rebate is coming partly from them.
 
-* Active membership.
-* Recent use of a service.
-* A minimum purchasing threshold.
-* Residence within a service area.
-* Another relevant participation condition.
+**Early members can close the door.** After the loan is repaid, existing members may want to keep the benefit to themselves. Keep membership open to anyone who uses the service, at a price that a person on a low income can pay.
 
-A spending-based voting system gives greater influence to larger purchasers. That may align with some financial exposure, but it can also concentrate power among wealthier consumers.
+**Few people take part.** If 30 of 400 members attend, 16 can decide. Elect representatives, publish what they decide and let members call them back.
 
-One member, one vote provides a different balance. It recognises equal membership standing rather than proportional spending. The choice should follow the organisation's purpose.
+**Members can sell what others built.** British building societies belonged to their customers. [Most of the largest became companies](../evidence-from-organisations/when-ownership-changed-hands.md#members-who-sold-their-own-protection) when members were offered a windfall. Commit the assets to a purpose that no single generation can cash in.
 
-## Donor governance
+## One member, one vote or votes by spending?
 
-Donor governance gives people who provide donations influence over relevant organisational decisions. Possible responsibilities include:
+Votes by spending give the most say to those who buy most, usually the better off. Equal votes suit a service people need. Spending can still set the size of a rebate, because that returns money in proportion to what each person paid.
 
-* Selecting among eligible projects.
-* Advising on funding priorities.
-* Electing representatives.
-* Reviewing reports on how funds were used.
+Set out who qualifies and when it lapses. Someone who has moved away should not keep a vote for ever. Someone who is ill or cannot currently afford the service may still need one.
 
-Donor involvement can increase trust and engagement. However, donations do not automatically justify general ownership or control. Charitable and other restricted assets may be subject to legal duties that cannot be displaced by donor preferences.
+## Donors
 
-## Protecting recipients
+A donor gives money away and expects it to be used for the stated purpose. They can reasonably ask for accounts, choose among eligible projects or elect a trustee. Their gift does not buy authority over the people it helps, and legal duties attached to charitable funds come before a donor's wishes.
 
-A donor-governed organisation can become overly responsive to the preferences of those supplying funds rather than those needing assistance.
-
-For example, donors may favour projects that are highly visible, easy to explain or personally appealing. Recipients may need services that are less visible or more difficult to evaluate.
-
-A suitable arrangement may therefore include:
-
-* Recipient representation.
-* Independent expertise.
-* A protected organisational mission.
-* Restrictions on donor interference in individual cases.
-
-The ability to donate more does not automatically determine whose needs will be considered the most important.
+Left unchecked, donors tend to favour what is visible and appealing. The people a charity serves may need something duller. Give them seats, not just surveys, and keep donors out of individual cases.
 
 ## When funding and need point in different directions
 
@@ -69,34 +46,10 @@ Ask recipients which journeys would be lost and who would gain access. Seek a co
 
 Ticket holders could also vote to keep fares low by dropping the most expensive pickups. Reserve an accessible way for people currently unable to travel to challenge changes to coverage. Let an independent body review the effect against the service's purpose. This is a reason to make some protections independent of the number of rides bought.
 
-## Participation and scale
+## Staff in a user-owned organisation
 
-Consumers and donors may have limited time or interest in governance. This is a genuine design concern, but it does not make large-scale participation impossible.
+Users should choose the purpose, the level of service and the people in charge. Staff know how to do the work and have to live with the rota, so give them authority over methods and [a binding say over their conditions](worker-voice-without-shares.md). A user cooperative can be as hard an employer as any company.
 
-Representative elections, specialist committees, delegated authority and clear divisions of responsibility can reduce the burden.
+## Users and automation
 
-The important questions are:
-
-* Which decisions require broad participation?
-* Which can be delegated?
-* How are representatives held accountable?
-* How are inactive members prevented from being misrepresented?
-* How are organised minorities prevented from capturing low-participation processes?
-
-These questions also arise in worker and shareholder governance.
-
-## Relationship with workers
-
-Consumers and donors should not necessarily determine daily working methods. Workers often have greater operational knowledge and should have appropriate authority over their responsibilities and working conditions.
-
-A consumer-governed organisation can therefore delegate operations to workers while retaining member authority over service priorities and leadership selection.
-
-Similarly, donors might influence programme priorities without determining individual staff schedules.
-
-## Maintaining current eligibility
-
-Where governance is intended to reflect recent participation, the organisation should state how eligibility is renewed and when it ends.
-
-Any renewal process should be accessible and should not create unnecessary barriers for vulnerable users or small donors.
-
-The expiry of voting eligibility should also be distinguished from continuing rights under existing contracts or donation restrictions.
+Users remain when the last worker has gone. That makes them natural owners of [a service that runs with few or no staff](../superintelligence-and-organisations/when-a-company-needs-no-workers.md). They will still need someone able to understand the system, challenge its supplier and answer to people who are refused service.

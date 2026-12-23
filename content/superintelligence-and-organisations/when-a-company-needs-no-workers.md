@@ -74,4 +74,4 @@ That settles who can be sued and leaves two gaps. One director may be unable to 
 * **A company built largely on public research, data or support.** Take a public stake as part of the support, when the terms are still open.
 * **A company whose workers are about to be replaced.** Secure a stake and transition payments first.
 
-No single company can provide for people who have no connection with any company. That needs provision outside organisations, which Economy2's work on tax and intelligence takes up. A company can decide in advance that its gains will not all go to whoever happens to hold the shares on the day the last worker leaves.
+No single company can provide for people who have no connection with any company. That needs provision outside organisations, funded through [tax](https://tax.economy2.org) or public ownership. A company can still decide in advance that its gains will not all go to whoever happens to hold the shares on the day the last worker leaves.

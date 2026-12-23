@@ -30,7 +30,7 @@ Follow the agreement through a handover. Consider a trainer who leaves in June, 
 
 ## How this relates to Contributionism
 
-[Contributionism](https://docs.contributionism.io) is the framework this proposal grew from, and it publishes [six core commitments](https://docs.contributionism.io/the-contributionist-framework/core-commitments-and-optional-choices) for organisations that use its name. Economy2's work on organisations is wider. It compares every ownership model and treats temporary rights as one option among them. The five requirements let an organisation of any name show that its rights are temporary.
+[Contributionism](https://docs.contributionism.io) is the framework this proposal grew from, and it publishes [six core commitments](https://docs.contributionism.io/the-contributionist-framework/core-commitments-and-optional-choices) for organisations that use its name. The comparison here is wider. It covers every ownership model and treats temporary rights as one option among them. The five requirements let an organisation of any name show that its rights are temporary.
 
 | Contributionism's commitment | Covered by requirement | What the five requirements add |
 | --- | --- | --- |
@@ -62,3 +62,17 @@ Members can vote equally, elect representatives or give different groups authori
 A fee can settle a separate task in full. Regular workers can collectively choose secure pay, shared benefits or reinvestment when they have an effective say over the use of gains and can revisit that choice. A firm that reserves all the gains for insiders while excluding comparable workers fails the third requirement.
 
 Neither individual scoring nor a particular legal form is necessary. A cooperative with open admission, active membership, defined capital accounts and a protected common reserve can meet all five requirements. Whether it serves its members better than [other arrangements](../choosing-a-reform/which-rights-should-change-first.md) is a separate question.
+
+## Can people explain their own rights?
+
+Ask a prospective member, a departing worker and someone who was refused membership to answer these questions separately.
+
+1. Which contributions does the organisation accept?
+2. How does it reward them?
+3. Which decisions can contributors influence?
+4. What justifies any differences?
+5. When does each right end?
+6. Who protects existing commitments?
+7. How can someone challenge an unfair decision?
+
+If they reach different conclusions about the same case, settle the disagreement before promising anything new. [A trial calculation](../choosing-a-reform/testing-the-change.md) can expose it at little cost.
