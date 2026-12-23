@@ -13,18 +13,20 @@
 ## Ownership and control
 
 * [Organisational purpose and intended beneficiaries](content/ownership-and-control/organisational-purpose-and-intended-beneficiaries.md)
+* [Why do firms need an owner?](content/ownership-and-control/why-do-firms-need-an-owner.md)
 * [How conventional share ownership works](content/ownership-and-control/how-conventional-share-ownership-works.md)
 * [Who owns what remains?](content/ownership-and-control/who-owns-what-remains.md)
 * [What conventional ownership gets right](content/ownership-and-control/what-conventional-ownership-gets-right.md)
+* [How widely is ownership shared?](content/ownership-and-control/how-widely-is-ownership-shared.md)
 * [Who should gain from an increase in value?](content/ownership-and-control/compensation-historical-claims-and-current-contributions.md)
 * [When should control change hands?](content/ownership-and-control/governance-historical-control-and-current-participation.md)
 * [When should a contribution stop earning rights?](content/ownership-and-control/contributions-deserve-rewards-but-not-perpetual-rights.md)
-* [How to judge an organisational design](content/ownership-and-control/the-design-objectives-for-an-alternative.md)
 
 ## Choosing an organisational design
 
 * [How ownership models compare](content/choosing-an-organisational-design/comparison-with-existing-organisational-models.md)
 * [Can workers gain power without buying shares?](content/choosing-an-organisational-design/worker-voice-without-shares.md)
+* [Why are worker-owned firms rare?](content/choosing-an-organisational-design/why-are-worker-owned-firms-rare.md)
 * [Worker-governed organisations](content/choosing-an-organisational-design/worker-governed-organisations.md)
 * [Consumer and donor governance](content/choosing-an-organisational-design/consumer-and-donor-governed-organisations.md)
 * [Should suppliers own the business?](content/choosing-an-organisational-design/supplier-ownership.md)
@@ -48,6 +50,8 @@
 * [Compensation rights and temporary surplus-sharing](content/temporary-financial-and-governance-rights/compensation-rights-and-temporary-surplus-sharing.md)
 * [Governance rights and justified differences](content/temporary-financial-and-governance-rights/governance-rights-and-justified-differences.md)
 * [Issuance, duration, expiry and transfer](content/temporary-financial-and-governance-rights/issuance-duration-expiry-and-transfer.md)
+* [How long should rights last?](content/temporary-financial-and-governance-rights/how-long-should-rights-last.md)
+* [Will people invest in a future they won't share?](content/temporary-financial-and-governance-rights/investing-beyond-your-own-rights.md)
 * [Equal treatment, transparent priorities and accountable leadership](content/temporary-financial-and-governance-rights/equal-treatment-transparent-priorities-and-accountable-leadership.md)
 
 ## Valuing and rewarding contributions
@@ -89,6 +93,7 @@
 * [How much detail should members record?](content/superintelligence-and-organisations/comparing-contributions.md)
 * [Who contributed to an automated result?](content/superintelligence-and-organisations/claims-on-automated-production.md)
 * [If P = NP, who keeps the gains from automation?](content/superintelligence-and-organisations/if-p-equals-np-who-keeps-the-gains-from-automation.md)
+* [Who benefits when a company needs no workers?](content/superintelligence-and-organisations/when-a-company-needs-no-workers.md)
 * [Who owns the machines?](content/superintelligence-and-organisations/ai-automation-and-declining-demand-for-labour.md)
 * [Who governs after the last worker leaves?](content/superintelligence-and-organisations/governance-after-the-last-worker.md)
 
@@ -109,6 +114,7 @@
 * [Who gains from sharing profits?](content/evidence-from-organisations/who-gains-from-sharing-profits.md)
 * [What changes when workers join the board?](content/evidence-from-organisations/workers-on-the-board.md)
 * [Who holds power under different owners?](content/evidence-from-organisations/ownership-in-practice.md)
+* [What happened when ownership changed hands?](content/evidence-from-organisations/when-ownership-changed-hands.md)
 * [Evidence, assumptions and research priorities](content/evidence-from-organisations/evidence-assumptions-and-research-priorities.md)
 
 ## Choosing a reform

@@ -50,7 +50,7 @@ The order of events therefore matters. Before the first jobs go, agree three thi
 2. **Someone to enforce it.** Name trustees or a public body with the right to see the accounts and go to court after the last employee has left.
 3. **A share of each saving as it arrives.** Pay part of the first year's £3 million into retraining and income for the people who lose their jobs. A stake that takes ten years to build does nothing for next month's rent.
 
-A gradual transfer of shares can be reversed. Sweden's [wage-earner funds](../evidence-from-organisations/when-ownership-changed-hands.md#a-national-fund-that-was-dismantled) bought shares from 1984 and were dismantled after a change of government in 1991. Spreading the holding among beneficiaries who would notice its loss may protect it better than a fund most people never hear about.
+A gradual transfer of shares can be reversed. Sweden's [wage-earner funds](../evidence-from-organisations/when-ownership-changed-hands.md#a-national-fund-that-was-dismantled) held shares in listed companies from the mid-1980s and were dismantled after a change of government in 1991. Spreading the holding among beneficiaries who would notice its loss may protect it better than a fund most people never hear about.
 
 Existing shareholders can fairly object that they paid for a claim on future profit. New terms are easiest to justify when a company is founded, raises money, seeks a licence or receives public support. Compulsory transfer from existing holders raises questions of compensation that belong to [law](https://law.politics2.org) and tax.
 

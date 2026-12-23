@@ -26,9 +26,22 @@ An organisation has fully adopted temporary financial and governance rights only
 
 A discretionary bonus that managers can withdraw after the work is done gives workers no right to a share. A statement of support or a simulation using last year's figures establishes no adoption either. If only one project operates under these rules, limit the claim to that project and disclose any power the parent retains to change its terms or take its assets. If that power could defeat a requirement, the project cannot claim full adoption either.
 
-An organisation using the name [Contributionism](https://docs.contributionism.io/the-contributionist-framework/core-commitments-and-optional-choices) also needs to explain how it meets the commitments that name conveys. Consider a trainer who leaves in June, with a payment due in December and authority to appoint a supervisor only while running the course. Ending the appointment power in June respects the limit on control. Cancelling the December payment would break an earlier promise. Continuing to pay it while giving the founder a permanent right to select every supervisor would leave control untouched.
+Follow the agreement through a handover. Consider a trainer who leaves in June, with a payment due in December and authority to appoint a supervisor only while running the course. Ending the appointment power in June respects the limit on control. Cancelling the December payment would break an earlier promise. Continuing to pay it while giving the founder a permanent right to select every supervisor would leave control untouched.
 
-Follow the agreement through the handover. Who chooses the next supervisor, who can enforce the trainer's claim and can a newcomer qualify on comparable terms? The answers tell people more about adoption than the number of rules in the constitution.
+## How this relates to Contributionism
+
+[Contributionism](https://docs.contributionism.io) is the framework this proposal grew from, and it publishes [six core commitments](https://docs.contributionism.io/the-contributionist-framework/core-commitments-and-optional-choices) for organisations that use its name. Economy2's work on organisations is wider. It compares every ownership model and treats temporary rights as one option among them. The five requirements let an organisation of any name show that its rights are temporary.
+
+| Contributionism's commitment | Covered by requirement | What the five requirements add |
+| --- | --- | --- |
+| Contribution-linked compensation | 3 | Newcomers must qualify on the same terms |
+| Appropriate governance participation | 2 and 3 | Those choosing a leader must be able to replace them |
+| Limits on historical rights | 1 and 2 | Sale proceeds and votes held through shares are included |
+| Protection of issued rights | 1 and 4 | Deals with connected companies cannot divert what is owed |
+| Accountable differences | 3 and 5 | A challenge goes to someone independent and can change the result |
+| Transparent arrangements | 5 | People can check how the rules were applied |
+
+Contributionism's page lists renewal, the treatment of remaining assets and verification as open questions. Requirement 4 and the [adoption checks](../implementation-and-organisational-lifecycle/verifying-adoption.md) offer answers to them. An organisation that wants to describe itself as Contributionist should follow that framework's own commitments as well.
 
 ## What counts as temporary?
 
