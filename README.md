@@ -8,16 +8,28 @@ The [Overview](content/overview.md) explains the origins of the proposal. The [f
 
 Each page in [content](content/) has a single H1 title. Its entry in [navigation.md](navigation.md) uses that exact title. Link to neighbouring pages by relative Markdown path including the extension. Put illustrations in [assets/images](assets/images/) and include alternative text. Use blank lines between paragraphs. The exporter adds GitBook spacing and maps the Overview to the homepage.
 
-## Build
+## Checking both sites
 
-Use Python 3.11 and the revision of [docs-tooling](https://github.com/web3association/docs-tooling) pinned in [the workflow](.github/workflows/docs-check.yml). Choose a fresh output directory.
+The pull request workflow checks navigation, relative page links, images,
+GitBook spacing and Mintlify generation and style. Download the `published-sites`
+artifact to inspect both complete outputs, including GitBook's hidden files.
+
+To build locally, use Python 3.11 and a checkout of
+[docs-tooling](https://github.com/web3association/docs-tooling) at the
+revision pinned in [the workflow](.github/workflows/docs-check.yml).
+Choose an output directory that does not already exist.
 
 ```sh
-python3.11 scripts/build.py /path/to/docs-tooling build
+python3.11 /path/to/docs-tooling/build_sites.py build
 ```
-
-The wrapper registers Organisations in a temporary copy of the shared exporter. Both the exporter and the original checker use that registration. It leaves the tooling checkout intact.
 
 ## Publishing
 
-The workflow checks both outputs on pull requests. A successful main build can publish to the GitBook and Mintlify output branches. Use their roots as the hosted sources. Edit the Markdown sources on a topic branch and merge them into main after review. The publishing settings live under [publishing](publishing/).
+After a successful build on `main`, GitHub Actions pushes changed outputs
+together to `publish/gitbook` and `publish/mintlify`. Each generated commit
+records its source revision. The workflow can also be run manually on `main`.
+Use the root of each branch as the corresponding site's publishing directory.
+
+Keep both branches output-only. Disable edits from the hosted editors.
+A branch tip with an unexpected commit subject stops publication so that
+any external edits can be reviewed and reconciled with the Markdown source.
