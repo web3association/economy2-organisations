@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: web3association/docs-tooling
-          ref: 6f4c291f404f5fef33a7f030f113798c2bc2f5f5
+          ref: 3d92e94259465f6ab0712e9fb3b2aa76b5fd6610
           path: tools
           persist-credentials: false
       - uses: actions/setup-python@v5
@@ -48,7 +48,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: web3association/docs-tooling
-          ref: 6f4c291f404f5fef33a7f030f113798c2bc2f5f5
+          ref: 3d92e94259465f6ab0712e9fb3b2aa76b5fd6610
           path: tools
           persist-credentials: false
       - uses: actions/download-artifact@v4
