@@ -1,96 +1,43 @@
 ---
-description: >-
-  How an existing organisation can move to contribution-linked rights while
-  respecting the rights people already hold.
+description: "Moving to temporary rights means dealing fairly with the people who hold permanent ones."
 ---
 
 # Converting an existing organisation
 
-An existing organisation may wish to adopt contribution-linked rights, wider participation or limits on enduring ownership claims. Conversion is more difficult than starting with these arrangements because existing rights cannot simply be treated as though they never existed.
+The owner of a repair workshop wants to retire. Six people work there and would like to take over. Starting afresh would be simple. Here the owner holds valuable shares, the bank has a charge over the building and one worker was promised a stake years ago. A conversion has to begin with what people already hold.
 
-## Respect existing rights
+## Find out who holds what
 
-Shareholders, workers, lenders and other parties may hold enforceable rights. A voluntary conversion must identify those rights and establish how they will be treated. Identify whose agreement is needed before changing any shares or contractual entitlements.
+List every share, vote, loan, pension promise, restricted asset and side agreement, with the person whose consent is needed to change it. Look for informal promises too. The forgotten ones cause trouble later.
 
-The current value of an ownership interest may also differ substantially from the amount originally invested. A conversion proposal should not assume that reimbursing the original investment is equivalent to purchasing the existing interest.
+What someone paid for a share says little about what it is worth now. Offering to return an owner's original £20,000 when the business would sell for £300,000 asks them for a gift of £280,000. Some owners will give it. The proposal should call it what it is.
 
-## Audit the current structure
+## Four ways to change
 
-Before designing a transition, document:
+| Route | What happens | Main difficulty |
+| --- | --- | --- |
+| Agreement | Owners exchange permanent shares for a payment or a right that ends | Every affected owner has to agree a price |
+| Purchase | Workers, a trust or the company buys the shares | The debt can take the surplus for years |
+| Gradual change | Workers gain board seats, a profit share or a say in appointments | It can stop there, and is only partial adoption if it does |
+| New venture | New work starts in an organisation with the new rules | Moving clients or staff can strip value from people with existing claims |
 
-* Ownership interests and share classes.
-* Voting rights.
-* Existing financing.
-* Employment obligations.
-* Pension commitments.
-* Intellectual property.
-* Restricted assets.
-* Tax consequences.
-* Transfer restrictions.
-* Existing employee participation schemes.
+Replacing a permanent shareholder with a loan nobody can repay is no improvement. [Check the weakest year first](can-the-team-afford-the-business.md).
 
-This establishes which changes are possible and whose consent may be needed.
-
-## Possible transition routes
-
-Several routes may be considered, depending on the legal setting.
-
-**Voluntary restructuring**
-
-Existing owners agree to replace or modify their interests through an approved process. The replacement might involve a defined financial entitlement, revised governance rights or another arrangement.
-
-**Purchase of existing interests**
-
-Workers, a trust, the organisation or another permitted body may purchase ownership interests. The financing and valuation of the purchase are central questions. A buyout can create substantial debt. Replacing perpetual equity with an unaffordable repayment obligation would not necessarily improve the organisation.
-
-**Gradual participation**
-
-Workers can secure board representation, a contractual profit share or a right to review appointments while existing shareholders keep their permanent interests. Describe those changes as partial adoption. A transition requires evidence that both the financial and governance arrangements are changing wherever permanent private rights remain.
-
-**New activities under a different structure**
-
-A new subsidiary, project or organisation may adopt contribution-linked arrangements. Transfers of assets, opportunities or staff must respect the duties and rights associated with the existing organisation. A new entity cannot be used to strip value from people with existing claims.
-
-## Valuing the transition
-
-A conversion may require independent valuation. Relevant considerations include:
-
-* Current assets and liabilities.
-* Expected future performance.
-* Existing contractual protections.
-* Control rights.
-* Liquidity.
-* Transaction costs.
-* Financing capacity.
+## What will the seller want?
 
 Suppose another buyer offers the seller £300,000 now. A team offering £300,000 spread over years asks the seller to give up access to the cash and risk non-payment. A seller may value preserving jobs or the firm's name, but find out what price and protection they require. A guarantee that lets the seller remove any manager at will would take away a central reason for the purchase.
 
 Separate the price paid to the seller from the costs of valuation, arranging finance and running the new structure. The price transfers wealth between the parties. The work of arranging the transfer uses time and money that could have gone into the business. [Test a schedule that withstands a weak first year](can-the-team-afford-the-business.md#who-can-fill-that-gap) and obtain offers for the specific powers the workforce needs before deciding to buy.
 
-## Recognising historical contributions
+## How should earlier work count?
 
-Existing contribution records may be incomplete. The organisation may need a practical method for recognising prior work without attempting to reconstruct every action over several decades. Possible approaches include:
+Nobody can reconstruct 20 years of who did what. Choose something simple, such as a unit for each year of service up to a limit, and say that it is approximate. Another choice is to start counting on the day of the change and thank people for earlier work with a fixed payment. Avoid any method that only the longest-serving can check.
 
-* Agreed service periods.
-* Existing compensation records.
-* Documented founding contributions.
-* A negotiated transition allocation.
-* A defined starting date for new participation rules.
+## Who pays for the change?
 
-The chosen method should acknowledge its limitations.
+A purchase is usually repaid from future surplus, so people who join later help to pay for it. Suppose the workshop makes £60,000 a year and owes £45,000 of it to the seller for seven years. Someone who joins in year two shares in £15,000, and may leave before the debt is cleared.
 
-## Avoid disadvantaging later contributors
-
-A conversion can burden future contributors if its financing consumes most future surplus for many years. The organisation should model:
-
-* Debt servicing.
-* Compensation.
-* Reserves.
-* New compensation and governance rights.
-* Expected distributions.
-* Downside scenarios.
-
-Existing owners, current workers and future contributors have different interests. A sustainable transition needs to consider all three.
+Show newcomers this before they join. Limit how much of each year's surplus can go to repayment, keep some for reserves and test the plan against a bad year. The owner, the present team and the people who come next want different things, and only two of the three are at the table.
 
 ## When is an organisation in transition?
 

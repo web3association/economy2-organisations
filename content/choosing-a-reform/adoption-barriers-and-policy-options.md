@@ -1,59 +1,20 @@
 ---
-description: >-
-  The main barriers to adoption, a staged path for voluntary uptake and policy
-  options that could support it.
+description: "What stops organisations changing, how to start small and where public policy could help."
 ---
 
 # Adoption barriers and policy options
 
-A team may be able to agree a new payment rule this month. Changing who owns the business may take years. Start by identifying the rights that can change now, the agreements required for a wider change and who can enforce each promise.
+A team may be able to agree a new payment rule this month. Changing who owns the business may take years. Start with the rights that can change now, and find out who has to agree to the rest.
 
-An organisation does not need an economy-wide transformation before testing clearer contribution records or broader participation. Conversely, some proposed rights cannot be implemented reliably without suitable legal support.
+## What gets in the way?
 
-## Barrier: existing owners may not wish to convert
+**Owners have little reason to give up valuable shares.** They can expect to be paid, and [paying them is hard](../implementation-and-organisational-lifecycle/can-the-team-afford-the-business.md). New organisations, and owners who want to retire, are the most promising places to begin.
 
-Existing owners may reasonably expect compensation for giving up valuable interests. A conversion can therefore require negotiation, valuation, financing, tax planning, consent and a credible transition plan. The proposal should not assume that voluntary conversion will be attractive to every owner. New organisations may be a more practical starting point for testing the full arrangement.
+**Nobody is sure what the law will call it.** A right to share in surplus might be treated as pay, as a share or as an investment sold to the public. Each brings different taxes and duties. One clear ruling or a tested model agreement could help more than any software.
 
-## Barrier: legal uncertainty
+**Advisers have not seen it before.** An accountant who has to work out the rules from scratch will charge for the time. Shared agreements, a standard rights register and worked calculations would cut that cost for everyone. They still need checking against local law.
 
-Participants may be reluctant to adopt unfamiliar rights where their classification is unclear. Questions may concern:
-
-* Securities law.
-* Employment law.
-* Taxation.
-* Insolvency.
-* Fiduciary duties.
-* Transferability.
-* Trust or cooperative requirements.
-
-Legal clarity can be as important as software.
-
-## Barrier: unfamiliar administration
-
-Accountants, payroll providers, lawyers and governance advisers may lack established processes for the proposed instruments. Useful supporting work can include:
-
-* Model agreements.
-* Accounting guidance.
-* Rights-register standards.
-* Worked calculations.
-* Training.
-* Independent review services.
-
-Templates should be adapted to local law rather than presented as universally valid.
-
-## Barrier: contributor uncertainty
-
-Prospective contributors may find unfamiliar rights difficult to compare with ordinary wages, shares or bonuses. Clear statements should explain:
-
-* Guaranteed compensation.
-* Contingent compensation.
-* Expected duration.
-* Possible loss.
-* Transfer restrictions.
-* Governance obligations.
-* Departure outcomes.
-
-Complexity can reduce informed consent even where the underlying intention is fair.
+**It is harder to compare than a wage.** A job offer with units, end dates and limits can hide a poor deal. Show on one page what is guaranteed, what might be paid, when it ends and what happens on leaving. If people cannot [explain their own rights](../temporary-financial-and-governance-rights/essential-requirements-and-optional-choices.md#can-people-explain-their-own-rights), simplify them.
 
 ## A staged adoption path
 
@@ -69,25 +30,11 @@ Some cooperatives already admit new members on consistent terms, link votes to a
 
 ## Conventional businesses
 
-A conventional company may adopt selected mechanisms, including:
-
-* Contractual profit-sharing.
-* Worker representation.
-* Transparent compensation review.
-* Leadership mandates.
-* Limited-return financing.
-
-A company can adopt these arrangements while keeping permanent equity. State which rights have changed, who can use them and which rights the owners retain.
+A company can add a binding profit share, elected directors, a review of pay or fixed terms for its leaders and keep its permanent shares. Say which rights have changed, who can use them and what the owners still hold.
 
 ## Digital and Web3 organisations
 
-Digital organisations may find it easier to record some transactions and operate distributed governance. They may therefore provide useful experimental settings. However:
-
-* Token ownership does not automatically represent contribution.
-* Tradable tokens can concentrate control.
-* Pseudonymous participation can complicate accountability.
-* Smart contracts cannot resolve every off-chain dispute.
-* Securities and employment obligations may still apply.
+Digital networks can record payments and votes easily, which makes them useful places to experiment. The record can mislead. Holding a token shows that someone bought it, not that they contributed. Tokens that can be traded can gather in a few hands, and code cannot settle a dispute about what happened outside it. Employment and investment law may still apply.
 
 Check who can change the software, control access and appoint the people who approve transactions. A public record of votes may leave those powers invisible.
 
@@ -95,31 +42,15 @@ Suppose a network gives a supplier 40% of its annual budget for maintenance. A p
 
 Keep a token representing money separate from a record of work. A payment charge follows the money. A claim to compensation already earned survives departure and any expiry of eligibility for future surplus. Preserve a way to verify, correct and honour the claim if the network closes.
 
-## Possible legal reforms
+## Which laws would help?
 
-Depending on evidence and jurisdiction, reforms might support:
+Depending on the country, the useful changes could include a clear legal category for rights that end, protection against changing earned rights after the event, a simpler route for converting a company and settled treatment when a firm is sold or fails. Research on [why worker-owned firms are rare](../choosing-an-organisational-design/why-are-worker-owned-firms-rare.md) points to finance as the larger obstacle, so a public loan or guarantee fund may matter more than any of them.
 
-* Clear recognition of contribution-linked financial instruments.
-* Enforceable worker participation agreements.
-* Protection against retrospective dilution.
-* Accessible conversion processes.
-* Appropriate disclosure requirements.
-* Reliable treatment on insolvency and sale.
-* Protection of non-voting contributors.
-
-These are possible policy areas, not a complete legislative programme.
+Conversions that rely on a tax advantage are exposed to [a change of policy](../choosing-an-organisational-design/why-are-worker-owned-firms-rare.md). Compare the cost to the public with what workers gain.
 
 ## Mandatory issuance of rights
 
-A legal requirement that all qualifying labour or capital contributions receive additional financial participation would be a substantial policy change. It would require answers to questions such as:
-
-* Which organisations are covered?
-* What counts as a qualifying contribution?
-* How are contractors treated?
-* What happens in charities and public services?
-* Are agreed fixed payments sufficient?
-* How are small organisations affected?
-* How are rights valued and enforced?
+A law could require every organisation to give contributors a share of its surplus. It would have to say which organisations are covered, whether contractors count, what charities and public services should do and whether a good fixed wage is enough.
 
 A voluntary approach can miss precisely the workplaces where owners benefit most from excluding staff. An individual applicant may have little power to ask for better terms and an operator offering them may lose contracts to lower-cost competitors. A common minimum can remove that disadvantage. It can also push firms to outsource work, stay below a threshold or offer smaller wage increases.
 

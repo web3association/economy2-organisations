@@ -48,7 +48,7 @@ The order of events therefore matters. Before the first jobs go, agree three thi
 
 1. **A claim that outlasts the jobs.** Issue new shares to a trust for workers, users or residents while the workforce still has leverage. Issuing 2% of the enlarged share capital each year for ten years builds a stake of about 18%, because 0.98 multiplied by itself ten times is about 0.82. At 3% a year it reaches about 26%.
 2. **Someone to enforce it.** Name trustees or a public body with the right to see the accounts and go to court after the last employee has left.
-3. **A share of each saving as it arrives.** Pay part of the first year's £3 million into retraining and income for the people who lose their jobs. A stake that takes ten years to build does nothing for next month's rent.
+3. **A share of each saving as it arrives.** Pay part of the first year's £3 million into retraining and income for the people who lose their jobs. A stake that takes ten years to build does nothing for next month's rent, and [the timing of any income](cooperation-and-secure-income.md) decides who can afford to refuse a bad offer.
 
 A gradual transfer of shares can be reversed. Sweden's [wage-earner funds](../evidence-from-organisations/when-ownership-changed-hands.md#a-national-fund-that-was-dismantled) held shares in listed companies from the mid-1980s and were dismantled after a change of government in 1991. Spreading the holding among beneficiaries who would notice its loss may protect it better than a fund most people never hear about.
 

@@ -19,6 +19,7 @@ The people who run an organisation can decide how to share its income. Their agr
 
 ## Web3 Treasuries
 
+* [**Contributors**](https://docs.contributors.org) examines how open networks can choose people and pay them for a set term without funding one idea at a time. Payment there covers present work. Whether contributors should also share in later gains is [a separate question](../worked-examples-and-evaluation/does-the-studio-need-expiring-units.md).
 * [**Treasuries**](https://docs.web3treasuries.org) examines who controls shared funds and how to maintain them over time. Compare this with a decision to [retain or distribute surplus](../valuing-and-rewarding-contributions/allocating-surplus-and-funding-reinvestment.md).
 
 ## Each case stands on its own

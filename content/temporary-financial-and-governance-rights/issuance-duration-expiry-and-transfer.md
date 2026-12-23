@@ -14,7 +14,7 @@ Write down who receives it, for what, under which agreement and from what date. 
 
 A time limit is the simplest. Work done in year one might count in distributions up to year five. Everyone can see when it ends, and it costs almost nothing to run.
 
-It also creates a date worth manipulating. Managers might delay a payment until a leaver's right has expired, and people near the end may press for cash now. Fix the payment calendar, or [taper the right](how-long-should-rights-last.md#step-5-choose-a-sudden-end-or-a-taper) so that less is lost on any single day. The [method for choosing a period](how-long-should-rights-last.md) starts from how long the work goes on helping.
+It also creates a date worth manipulating. Managers might delay a payment until a leaver's right has expired, and people near the end may press for cash now. Fix the payment calendar, or [taper the right](how-long-should-rights-last.md#step-5-choose-a-sudden-end-or-a-taper) so that less is lost on any single day. The [method for choosing a period](how-long-should-rights-last.md) starts from how long the work goes on helping. A separate page shows [what happens to each right](../implementation-and-organisational-lifecycle/joining-leaving-retirement-and-inheritance.md) when someone joins, takes leave, leaves or dies.
 
 ## Payout-limited rights
 

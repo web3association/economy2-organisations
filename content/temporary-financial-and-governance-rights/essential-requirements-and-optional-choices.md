@@ -4,7 +4,7 @@ description: "How to tell which rights have changed and whether an organisation 
 
 # Essential requirements and optional choices
 
-A founder leaves. Who can claim a share of next year's surplus, appoint the next director or take the proceeds of a sale? Ask what the founder can still do, what a new member can do and who can enforce the answer if they disagree.
+A founder leaves. Who can claim a share of next year's surplus, appoint the next director or take the proceeds of a sale? Ask what the founder can still do, what a new member can do and who can enforce the answer if they disagree. The [glossary](../resources/glossary.md) defines the terms used here.
 
 ## Five essential requirements
 

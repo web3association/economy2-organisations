@@ -45,7 +45,7 @@ Conversion has grown much faster than starting from scratch. UK employee-owned b
 
 Support has a price. The UK relief was [halved for sales from 26 November 2025](https://www.gov.uk/government/publications/capital-gains-tax-employee-ownership-trusts/capital-gains-tax-employee-ownership-trusts-relief-reduction), and growth that depends on relief may slow with it.
 
-Mondragon took another route. Its cooperatives built their own bank, insurance and training, and [each cooperative pays part of its surplus into shared funds](https://editorial.iteso.mx/index.php/PI/catalog/download/18/22/708?inline=1). A federation can spread risk that no single firm can bear.
+Mondragon took another route. Its cooperatives built their own bank, insurance and training, and [each cooperative has paid a percentage of its results into a common pool](https://e-archivo.uc3m.es/bitstream/10016/7596/2/mondragon_MR_2006_ps.pdf). A federation can spread risk that no single firm can bear.
 
 ## What this means for a new design
 

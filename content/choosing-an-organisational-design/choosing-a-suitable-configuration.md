@@ -1,112 +1,22 @@
 ---
-description: >-
-  A step-by-step way to choose an organisation's ownership, governance,
-  compensation and rights lifecycle from its actual needs.
+description: "Work from what an organisation has to do towards who should own it, in seven questions."
 ---
 
 # Choosing a suitable configuration
 
-An organisation should select its configuration by working through its actual needs rather than beginning with a preferred label. The following process provides a practical starting point.
+Start with the job to be done and leave the label until last. Answer these questions in order, because each narrows the next. The [comparison of models](comparison-with-existing-organisational-models.md) explains the options they lead to.
 
-## Step 1: Define the purpose
+## Seven questions
 
-State:
+1. **What is it for, and who must benefit?** Write down what it will refuse to do as well. [Purpose](../ownership-and-control/organisational-purpose-and-intended-beneficiaries.md) decides what counts as success in every later answer.
+2. **Who could be exploited if nobody protected them?** Look for people who cannot easily leave, such as workers with specialised skills, farmers with one buyer or passengers with one bus.
+3. **Would a contract protect them?** If the same clause would settle every dispute, write the clause. If each change of circumstances opens a new way to take advantage, [control matters](../ownership-and-control/why-do-firms-need-an-owner.md).
+4. **Can that group govern together?** People with similar interests who stay for years can. If they are scattered or divided, use elected delegates, a trustee or shared control.
+5. **Who will supply the money and bear a loss?** Find out [what each source asks for in return](../implementation-and-organisational-lifecycle/financing-agreements-and-investor-protections.md). This rules out more designs than any other question.
+6. **Does work keep paying after people leave?** If so, consider [rights that last for a time](../temporary-financial-and-governance-rights/how-long-should-rights-last.md). If not, pay people now and keep the rules simple.
+7. **Who receives what is left at a sale or closure?** Decide while nobody knows who will gain.
 
-* Why the organisation exists.
-* Its intended beneficiaries.
-* Its main priorities.
-* Any legal or public obligations.
-* The activities it will and will not undertake.
-
-A clear purpose makes later trade-offs easier to evaluate.
-
-## Step 2: Identify contribution relationships
-
-List the contributions the organisation expects to rely on. For each relationship, ask:
-
-* Is compensation expected?
-* Is the contribution ongoing or occasional?
-* What risks are being accepted?
-* How easily can the contribution be evaluated?
-* Does the contributor need governance participation, financial protection or both?
-
-Do not assume that the same person has only one relationship with the organisation.
-
-## Step 3: Separate asset ownership from governance
-
-Determine:
-
-* Who legally holds assets.
-* Whether assets are restricted.
-* Who can authorise a sale.
-* Who receives proceeds on dissolution.
-* Which decisions can be delegated.
-
-This is particularly important for public, charitable and common assets.
-
-## Step 4: Select a primary governance arrangement
-
-Possible arrangements include:
-
-* Investor ownership with enforceable obligations to workers and users.
-* Worker membership.
-* Consumer membership.
-* Public oversight with delegated operations.
-* Donor participation within a protected mission.
-* Multi-stakeholder representation.
-
-Identify any groups requiring additional protection even if they do not form the primary governing body.
-
-## Step 5: Choose compensation mechanisms
-
-Specify how the organisation will handle:
-
-* Current pay.
-* Deferred obligations.
-* Capital returns.
-* Shared benefits.
-* Contingent surplus distribution.
-* Historical contributions.
-
-Avoid creating multiple overlapping mechanisms without explaining how they interact.
-
-## Step 6: Define the lifecycle of rights
-
-For each right, document:
-
-* Issuance.
-* Eligibility.
-* Duration.
-* Transfer.
-* Expiry.
-* Renewal.
-* Treatment on departure or death.
-* Protection against amendment.
-
-## Step 7: Select a proportionate evaluation process
-
-Choose a method that the organisation can realistically maintain. A simple and consistently applied method may be preferable to a complex system that generates unreliable precision.
-
-## Step 8: Test difficult scenarios
-
-Before adoption, consider the response if any of the following happens:
-
-* Revenue falls sharply.
-* A founder leaves.
-* An investor is not repaid.
-* Members disagree about a valuation.
-* A majority wants to change historical rights.
-* A contributor takes extended leave.
-* The organisation receives an acquisition offer.
-* A distribution would leave insufficient operating reserves.
-
-If the proposed rules do not produce understandable answers, more design work is needed.
-
-## Step 9: Document and review
-
-The organisation should produce a concise configuration statement covering its principal choices.
-
-Review dates should be specified, but reviews should not imply that existing rights can be rewritten without protection.
+Then try the answers on bad news. Suppose income halves, the founder leaves, a buyer calls and a majority wants to change an old promise. If the rules give no clear answer, [return to them](../worked-examples-and-evaluation/failure-delayed-returns-and-other-stress-tests.md) before anyone signs. Record the choices in [a founding agreement](../implementation-and-organisational-lifecycle/starting-an-organisation-with-temporary-rights.md) with a date to review them.
 
 ## Return to the last bus
 
