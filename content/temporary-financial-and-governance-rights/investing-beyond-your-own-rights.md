@@ -19,12 +19,17 @@ Under the three-year rule, Alice's last units count in year four. Bob's year-thr
 
 ## The rule can mislead people in both directions
 
-The table shows each person's gain or loss in year-three money after giving up £4,000. When Bob leaves, any gain goes to whoever is working in year six.
+The tables show each person's gain or loss in year-three money after giving up £4,000. When Bob leaves, any gain goes to whoever is working in year six.
 
-| Rule | Good: Alice | Good: Bob stays | Good: Bob leaves | Poor: Alice | Poor: Bob stays | Poor: Bob leaves |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Units that expire | −£4,000 | +£5,016 | −£4,000 | −£4,000 | +£508 | −£4,000 |
-| Permanent equal shares | +£508 | +£508 | +£508 | −£1,746 | −£1,746 | −£1,746 |
+| Good investment | Alice | Bob, if he stays | Bob, if he leaves |
+| --- | ---: | ---: | ---: |
+| Units that expire | −£4,000 | +£5,016 | −£4,000 |
+| Permanent equal shares | +£508 | +£508 | +£508 |
+
+| Poor investment | Alice | Bob, if he stays | Bob, if he leaves |
+| --- | ---: | ---: | ---: |
+| Units that expire | −£4,000 | +£508 | −£4,000 |
+| Permanent equal shares | −£1,746 | −£1,746 | −£1,746 |
 
 If Bob plans to leave, he turns down the good investment. If he plans to stay, he gains even from the poor one, because Alice pays for half of it and he collects everything it earns. The first mistake is well known. The second matters as much. A leader who keeps cash back from leavers can call it investment and still destroy value.
 

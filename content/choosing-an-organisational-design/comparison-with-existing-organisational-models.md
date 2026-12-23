@@ -26,20 +26,20 @@ First rule out any option that cannot meet its legal obligations or would expose
 
 ## How each model scores
 
-The ratings describe a well-run example of each model with its usual features. They are judgements from the reasoning on this page and the linked ones. No study scores all of these models together.
+The ratings describe a well-run example of each model with its usual features. They are judgements from the reasoning on this page and the linked ones. No study scores all of these models together. Each model partly meets any test missing from its row.
 
-| Model | Gains | Finance | Voice | Newcomers | Continuity | Automation | Running cost |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| [Shareholder company](../ownership-and-control/what-conventional-ownership-gets-right.md) | Weak | Strong | Weak | Weak | Partly | Weak | Low |
-| The same company with [bargaining and a binding profit share](worker-voice-without-shares.md) | Partly | Strong | Partly | Strong | Partly | Weak | Medium |
-| [Worker cooperative](worker-governed-organisations.md) | Strong | Weak | Strong | Partly | Partly | Weak | Medium |
-| Employee ownership trust | Partly | Partly | Partly | Strong | Strong | Partly | Low |
-| [User cooperative](consumer-and-donor-governed-organisations.md) | Partly | Partly | Strong | Strong | Partly | Strong | Medium |
-| [Supplier cooperative](supplier-ownership.md) | Strong | Partly | Strong | Partly | Partly | Partly | Medium |
-| [Public ownership](public-ownership-and-common-assets.md) | Partly | Strong | Partly | Strong | Partly | Strong | Medium |
-| Purpose trust or steward ownership | Partly | Partly | Weak | Partly | Strong | Partly | Low |
-| [Several groups sharing control](mixed-ownership-and-shared-governance.md) | Partly | Partly | Strong | Partly | Partly | Partly | High |
-| [Temporary financial and governance rights](../temporary-financial-and-governance-rights/essential-requirements-and-optional-choices.md) | Strong | Weak | Strong | Strong | Partly | Partly | Medium to high |
+| Model | Strong on | Weak on | Running cost |
+| --- | --- | --- | --- |
+| [Shareholder company](../ownership-and-control/what-conventional-ownership-gets-right.md) | Finance | Gains, voice, newcomers, automation | Low |
+| The same company with [bargaining and a binding profit share](worker-voice-without-shares.md) | Finance, newcomers | Automation | Medium |
+| [Worker cooperative](worker-governed-organisations.md) | Gains, voice | Finance, automation | Medium |
+| Employee ownership trust | Newcomers, continuity | None | Low |
+| [User cooperative](consumer-and-donor-governed-organisations.md) | Voice, newcomers, automation | None | Medium |
+| [Supplier cooperative](supplier-ownership.md) | Gains, voice | None | Medium |
+| [Public ownership](public-ownership-and-common-assets.md) | Finance, newcomers, automation | None | Medium |
+| Purpose trust or steward ownership | Continuity | Voice | Low |
+| [Several groups sharing control](mixed-ownership-and-shared-governance.md) | Voice | None | High |
+| [Temporary financial and governance rights](../temporary-financial-and-governance-rights/essential-requirements-and-optional-choices.md) | Gains, voice, newcomers | Finance | Medium to high |
 
 No model does well on every test. Decide which failure would do the most harm in your case and start with the models that avoid it.
 
