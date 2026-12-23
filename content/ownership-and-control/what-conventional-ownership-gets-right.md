@@ -44,6 +44,14 @@ A contribution-based organisation needs credible protection against the same pro
 
 The expiry of a right should follow the agreed arrangement instead of being a convenient decision by whichever group currently holds a majority.
 
+## Giving today's owners a reason to invest for tomorrow
+
+A shareholder who sells next year still gains from an investment that pays off in ten, provided the buyer can see it coming and pays more for the share. The price carries a distant benefit back to the person who has to approve the cost.
+
+A right that ends has no such price once its last date is close. [The studio example](../temporary-financial-and-governance-rights/investing-beyond-your-own-rights.md) shows a departing member rejecting a worthwhile investment and a remaining member approving a poor one. Any alternative has to supply the missing signal.
+
+The signal depends on buyers. It is weaker for a private company whose shares rarely change hands, and it can mislead when the market misjudges the future.
+
 ## Transferability and liquidity
 
 Transferable shares allow investors to leave without necessarily withdrawing capital from the company.

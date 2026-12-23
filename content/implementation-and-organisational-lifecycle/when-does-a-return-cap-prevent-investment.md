@@ -34,11 +34,38 @@ Now suppose only £12 million can be distributed in year five and another £30 m
 
 An agreement that pays on discovery can be defeated by moving the work to a subsidiary, delaying a licence or bundling it with another product. Include successor products, related-party sales and a method of resolving disputed allocations. Compare the cost and errors of enforcing that boundary with the cost to future teams of sharing all their unrelated gains. Continuing equity can win where the work cannot be separated and new losses remain possible.
 
+## What does an end date on the whole company cost?
+
+Some risks cannot be tied to one project. An investor may be backing everything a team will ever do. Suppose they ask for half of the company's distributable income. How much of that claim's value would they lose if it ended?
+
+Assume income is paid once a year, starts a year from now and grows steadily. Keep the 10% target. If income is level, £1 a year for ever is worth £1 ÷ 0.10 = £10 today. Twenty payments are worth £10 × (1 − 1 ÷ 1.10²⁰), about £8.51. The shorter claim keeps 85% of the value.
+
+| Claim ends after | Level income | Growing 3% a year | Growing 5% a year |
+| --- | ---: | ---: | ---: |
+| 10 years | 61% | 48% | 37% |
+| 20 years | 85% | 73% | 61% |
+| 30 years | 94% | 86% | 75% |
+| 50 years | 99% | 96% | 90% |
+
+The investor can ask for a larger share to make up the difference. For 20 years on level income, 50% ÷ 0.851 is about 59%. At 5% growth it is about 83%. For ten years at 5% growth it would be 134%, so no share of the income would be enough.
+
+An end date is therefore cheap for a steady business over a few decades and expensive for a fast-growing one over a few years. The target matters too. An investor who requires 20% a year cares less about distant income. At 5% growth, a 20-year claim keeps 93% of its value for them. The investors who demand the most for risk lose the least from a distant end.
+
+Two problems remain. A company that reinvests everything for 20 years would leave the holder with nothing to collect, and a buyer in year seven would pay only for the 13 years left. Both can be dealt with in the terms.
+
+* **Set a longer term or a larger share.** This is the simplest route where income is steady and is paid out.
+* **Let the company buy the claim at an independently assessed price.** Suppose half the income is worth £50,000 a year and the claim is valued at £500,000. If the company can borrow that sum over 15 years at 6%, it pays about £51,481 a year. For roughly the payment it was already making, the claim disappears after year 15. At 10% interest the payment would be £65,737, and a bad year would now put the lender's repayment at risk.
+* **End votes before income.** An investor's need to be paid can outlast any reason to choose the managers.
+
+Ask for offers on each of these before agreeing a permanent claim.
+
 ## When uncapped equity can win
 
-With a known upper bound, setting a cap above it changes nothing. In practice nobody may know how large a success could be. A low cap takes away the exceptional outcomes while leaving nearly all the losses. The [Angel Resource Institute's study of participating investors](https://angelresourceinstitute.org/reports/angel-returns-full-version-2016.pdf) found that a tenth of the exits in its sample accounted for 85% of the cash returned. Reported exits are a selected sample. They illustrate why the upper end matters, without supplying the probability for this venture.
+With a known upper bound, setting a cap above it changes nothing. In practice nobody may know how large a success could be. A low cap takes away the exceptional outcomes while leaving nearly all the losses. In [a study of US venture capital from 1985 to 2009](https://dash.harvard.edu/bitstream/handle/1/27336545/kerr,nanda,rhodes-kropf_entrepreneurship-as-experimentation.pdf), about 55% of funded start-ups ended at a loss. The 6% that returned more than five times the investment produced about half of all the money returned. The figures illustrate why the upper end matters, without supplying the probability for this venture.
 
-A share of the upside can remove the need to predict how long discovery will take. First compare an uncapped right to the project's actual proceeds, a right ending after a period long enough for likely delays, an agreed buyout and ordinary equity. Prefer a defined end where it raises the funds and can be enforced. Continuing equity can be worth its cost when investors must bear inseparable risks through successive ventures and narrower terms lose worthwhile funding. Compare dilution and control at the next financing too. Suppose a new backer needs a quarter of the enlarged equity to finish the project and all existing stakes shrink proportionately. The first investor's half becomes three eighths. On the same £40 million success that yields £15 million, or £150,000 in expectation at 1%, below the original target. Protecting the first claim in full shifts more of the cost to the founders or the new backer. Check that both would still participate and whether the extra money changes the chance of success. A firm that keeps a permanent private equity claim for this reason can describe the temporary rights it has introduced elsewhere. That choice rules out [full adoption](../temporary-financial-and-governance-rights/essential-requirements-and-optional-choices.md#what-can-the-organisation-claim) even if the investor has no votes.
+A share of the upside can remove the need to predict how long discovery will take. First compare an uncapped right to the project's actual proceeds, a right ending after a period long enough for likely delays, an agreed buyout and ordinary equity. Prefer a defined end where it raises the funds and can be enforced. Continuing equity can be worth its cost when investors must bear inseparable risks through successive ventures and narrower terms lose worthwhile funding. Compare dilution and control at the next financing too. Suppose a new backer needs a quarter of the enlarged equity to finish the project and all existing stakes shrink proportionately. The first investor's half becomes three eighths. On the same £40 million success that yields £15 million, or £150,000 in expectation at 1%, below the original target. Protecting the first claim in full shifts more of the cost to the founders or the new backer. Check that both would still participate and whether the extra money changes the chance of success.
+
+If the offers show that only a permanent private claim will fund worthwhile work, the firm can accept one and say plainly what it gives up. Later workers will share their gains with the investor's successors for as long as the firm lasts. That falls short of the aim that no past contribution should earn a perpetual claim on the value others create. It also rules out [full adoption](../temporary-financial-and-governance-rights/essential-requirements-and-optional-choices.md#what-can-the-organisation-claim), even if the investor has no votes. The firm can still describe the temporary rights it has introduced elsewhere.
 
 The case for an open-ended financial return does little to decide who should appoint managers indefinitely. [Venture contracts studied by Kaplan and Strömberg](https://www.nber.org/papers/w7660) allocate cash, votes, board seats and rights on liquidation separately. A board seat might depend on how much is still at risk, with separate consent required to issue claims that rank ahead. The parties need to specify who certifies those conditions and when the arrangement ends.
 

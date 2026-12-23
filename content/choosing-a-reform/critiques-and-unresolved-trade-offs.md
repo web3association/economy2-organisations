@@ -37,27 +37,17 @@ An upper limit on what an investor can lose cannot tell us how much they should 
 
 ## Can temporary rights discourage long-term investment?
 
-A contributor whose rights expire soon may prefer immediate distributions over investments that benefit future participants. This can reproduce short-termism in a different form. Possible protections include:
+Yes, and the damage runs in both directions. Someone about to leave can reject an investment worth making, because they pay for it and never collect. Someone staying can approve a poor one, because leavers bear part of the cost. [The studio's figures](../temporary-financial-and-governance-rights/investing-beyond-your-own-rights.md) show both mistakes, and show that permanent shares avoid them.
 
-* Reserve policies.
-* Long-term mandates.
-* Decision-specific governance.
-* Overlapping participation periods.
-* Limits on opportunistic distributions.
+Matching each cost with a claim on the same investment can restore the incentive without a permanent right. Agree a retention rule for routine spending. Use a project share or a capital account when an investment cuts payments people already expect. Longer rights help too, at the price of [a larger share for people who have left](../temporary-financial-and-governance-rights/how-long-should-rights-last.md).
 
-However, longer durations can preserve historical influence for longer. There is no universal duration that eliminates both risks.
+The objection keeps its force where gains are large, distant and impossible to trace. A permanent, saleable share can reward that kind of judgement. The design has no full equivalent.
 
 ## Can organisations obtain enough finance?
 
-Investors may be unwilling to provide capital if:
+Some will not. An investor can refuse because the return is capped too low, the claim is hard to sell, the protections are weak or no court has tested the terms. Replacing equity with debt adds repayment pressure in the worst years.
 
-* Returns are capped too tightly.
-* Claims are difficult to transfer.
-* Governance protections are weak.
-* Valuations are uncertain.
-* Legal enforcement is unfamiliar.
-
-Replacing equity with debt can also increase repayment pressure. Contingent instruments may address some of these concerns, but their availability and price need to be tested. The model should not assume that sufficient capital will appear simply because an arrangement is intended to be fair.
+The cost of an end date depends on growth. At a 10% target, [a 20-year claim on the whole company](../implementation-and-organisational-lifecycle/when-does-a-return-cap-prevent-investment.md#what-does-an-end-date-on-the-whole-company-cost) keeps about 85% of a permanent claim's value on level income and about 61% on income growing 5% a year. Steady businesses can offer a larger share or a longer term. Fast-growing ones may need a right to buy the claim back, or may find that only permanent equity will do. The availability and price of these terms need testing with real offers.
 
 ## Will contributors accept the administrative burden?
 
