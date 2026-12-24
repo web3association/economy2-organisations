@@ -30,9 +30,9 @@ Work can be judged at three points, and each suits [a different form of payment]
 
 1. **Before it is done.** Skills, responsibility, hours and the market rate support a wage or a fee. The worker knows what they will receive. Market rates also carry the marks of bargaining power, so treat them as evidence rather than a verdict.
 2. **When it is finished.** Was it done well and on time? Did the person help others or prevent a problem? Quantity alone is a poor guide. Bad work can be plentiful and prevented accidents are invisible.
-3. **Years later.** Some work turns out to matter far more than anyone expected. Later success also depends on people who maintained and improved it, so being first does not earn everything that follows.
+3. **Years later.** Some work turns out to matter far more than anyone expected. Later success also depends on people who maintained and improved it.
 
-Do not pay for the same result three times. Suppose the team promised £500 on delivery, rising to £2,000 in total if three other teams adopt the improvement within a year. Record the first £500 against the agreed total. When the third team adopts it, another £1,500 falls due even if the worker has left. A separate £2,000 award for adoption would cost £500 more. Spell out which promise is being made before delivery.
+These are three views of the same work, so do not add them up and [pay for one result several times](estimated-value-performance-and-long-term-impact.md#do-not-pay-for-the-same-result-twice). [Estimated value, performance and long-term impact](estimated-value-performance-and-long-term-impact.md) follows one person's work through all three, with the questions to ask and the evidence to use.
 
 ## What if nobody could have done it alone?
 

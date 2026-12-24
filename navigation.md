@@ -50,6 +50,7 @@
 ## Valuing and rewarding contributions
 
 * [How much is each contribution worth?](content/valuing-and-rewarding-contributions/approaches-to-value-each-contribution.md)
+* [Estimated value, performance and long-term impact](content/valuing-and-rewarding-contributions/estimated-value-performance-and-long-term-impact.md)
 * [Compensation mechanisms](content/valuing-and-rewarding-contributions/compensation-mechanisms.md)
 * [Risk and deferred pay](content/valuing-and-rewarding-contributions/risk-deferred-payment-and-return-expectations.md)
 * [Reviewing past contributions](content/valuing-and-rewarding-contributions/reviewing-historical-contributions.md)

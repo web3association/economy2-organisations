@@ -34,7 +34,7 @@ A manager's work is not automatically worth more than a surgeon's or an engineer
 
 A term creates a natural moment to look again. It does not stop a good leader from serving for many years. What matters is that each renewal is a real choice, made by people who could say no.
 
-Judge the leader against the purpose of the role.
+Judge the leader against the purpose of the role, using [evidence from more than one side](../valuing-and-rewarding-contributions/estimated-value-performance-and-long-term-impact.md#evidence-from-more-than-one-side).
 
 * Did they deliver what the mandate asked for, allowing for events nobody controlled?
 * Were important decisions well made, including the ones that turned out badly?

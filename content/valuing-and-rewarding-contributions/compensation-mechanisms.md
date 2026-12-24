@@ -114,7 +114,7 @@ Begin with the work and add as little as possible. Every extra form needs rules,
 | Work that may pay off years later | A wage and [a share of what that work earns](reviewing-historical-contributions.md) |
 | Little or nothing left after costs | The best wage and hours the business can afford, with no promise of more |
 
-Check that no result is paid for twice. A sales bonus, a team bonus and a share of surplus could all reward the same new customer. Then ask one person to explain their own pay to another. If they cannot, there are too many parts.
+Check that [no result is paid for twice](estimated-value-performance-and-long-term-impact.md#do-not-pay-for-the-same-result-twice). A sales bonus, a team bonus and a share of surplus could all reward the same new customer. Then ask one person to explain their own pay to another. If they cannot, there are too many parts.
 
 ## Is it doing what you wanted?
 

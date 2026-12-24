@@ -37,7 +37,7 @@ Choose the moment as well. A review can follow the first sale, a set number of y
 
 ## Separate the start from what followed
 
-An early idea can be essential and still be a small part of the result. Before deciding Dana's share, list what came after.
+An early idea can be essential and still be a small part of the result. Before deciding Dana's share, list what came after. [Comparing teams that did and did not use an improvement](estimated-value-performance-and-long-term-impact.md#years-later-what-difference-it-made) can show how much of a later gain belongs to it.
 
 * Who fixed, extended and maintained the tool?
 * Who found the customer and agreed the price?
