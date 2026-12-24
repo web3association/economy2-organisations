@@ -6,28 +6,9 @@ description: "Combine secure pay with a share of the gains, and write down who c
 
 Pay people for their work first. Then decide whether they should also share in what the organisation gains. A temporary share of surplus is a right to part of future distributions for an agreed period. It can pay nothing in a bad year. The organisation still has to apply the agreed rules.
 
-## Choose from a few forms of pay
+## When does a share of surplus fit?
 
-| Form | Useful for | Watch for |
-| --- | --- | --- |
-| Wage or fee | Secure income for agreed work | It can stay the same however much the organisation gains |
-| Individual bonus | Results one person clearly controls | Favouritism, chasing the measure and neglecting colleagues |
-| Team bonus | Joint work that cannot be separated | Disputes over who counts as the team |
-| Payment for staying | Keeping skills during a critical period | Earned pay being disguised as a reward for staying |
-| Share of surplus | Joint gains that arrive later | Managers deciding whether there is a surplus |
-| Shared benefits | Time off, flexible hours, training, healthcare, a pension or an emergency fund | Benefits only some people can use |
-
-Use as few as possible. Each addition needs rules, records and explanations, and two schemes can pay for the same result. Bonuses should not replace a decent basic wage. Purpose, craft and good colleagues matter as well, and are never a reason to pay less than was agreed.
-
-## Is it earned, or a reward for staying?
-
-A nurse is told she has a £3,000 bonus, payable next December. She leaves in October and receives nothing. Whether that is fair depends on what she was told the money was for.
-
-* **Earned pay that arrives later** belongs to her when she leaves.
-* **A reward for staying** depends on being there in December, and should say so when it is offered.
-* **A payment that depends on a result**, such as a new ward opening on time, turns on the result. Say whether someone who leaves first still qualifies.
-
-Write the type beside the amount. Nobody should discover after leaving that money they thought was earned had been a reason to stay.
+A share of surplus is one of several ways to pay people, alongside wages, bonuses, payments for staying and shared benefits. [Compensation mechanisms](../valuing-and-rewarding-contributions/compensation-mechanisms.md) compares them and shows how to combine them. Choose a share when gains come from joint work and arrive later, and only on top of a wage people can live on. The rest of this page covers what makes the share a right.
 
 ## Who qualifies?
 

@@ -17,7 +17,7 @@ This page is for any organisation with rules on pay, surplus and votes, whether 
 | Accept | Who can agree the terms, and what counts as agreed | [Eligibility](../temporary-financial-and-governance-rights/contribution-types-and-eligibility-for-rights.md) |
 | Record and verify | What was done, and who confirmed it | [Records](contribution-records-and-verification.md) |
 | Evaluate | Whether it met the terms, and what it was worth | [Valuing work](../valuing-and-rewarding-contributions/approaches-to-value-each-contribution.md) |
-| Pay | What is due now and what may come later | [Compensation rights](../temporary-financial-and-governance-rights/compensation-rights-and-temporary-surplus-sharing.md) |
+| Pay | What is due now and what may come later | [Forms of pay](../valuing-and-rewarding-contributions/compensation-mechanisms.md) |
 | Look back | Whether slow or large work deserves a review | [Past contributions](../valuing-and-rewarding-contributions/reviewing-historical-contributions.md) |
 | Thank | Credit, celebration and a record the person can keep | [Proof to take away](contribution-records-and-verification.md#give-people-proof-they-can-take-away) |
 

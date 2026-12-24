@@ -6,7 +6,7 @@
 * **Ownership and control:** why firms need an owner, what conventional shares do well, how widely ownership is shared, why short-term choices happen, when a past contribution should stop earning rights and nine tests for any design.
 * **Choosing an organisational design:** the same tests for investor, worker, user, supplier, public, trust and mixed ownership, for agreements that change decisions without a new owner and for equal or contribution-based rewards.
 * **Temporary financial and governance rights:** the five requirements for full adoption, how long rights should last and how to protect investment that outlasts them.
-* **Valuing and rewarding contributions:** how to judge work, money, equipment and ideas, price a risk, look again at past work and divide or keep what is left.
+* **Valuing and rewarding contributions:** how to judge work, money, equipment and ideas, combine wages, bonuses and benefits, price a risk, look again at past work and divide or keep what is left.
 * **Governance and accountability:** voting, delegation, leadership, founders, appeals and people affected outside the organisation.
 * **Implementation and organisational lifecycle:** a completed founding agreement, a yearly operating routine, conversion, finance, records, departure, sale, closure and checks on a claim of adoption.
 * **Superintelligence:** who gains when machines do the work, who answers for a company with no staff and how to hand over control.

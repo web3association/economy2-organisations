@@ -53,7 +53,7 @@ Sharing inside says nothing about comfort outside. A cooperative can compete har
 
 ## Combining them
 
-A common basic share, pay bands by role and a small team bonus can sit together. Equal votes can sit beside unequal pay, since earning more says nothing about whose judgement should count for more on safety.
+A common basic share, pay bands by role and a small team bonus [can sit together](../valuing-and-rewarding-contributions/compensation-mechanisms.md#putting-a-package-together). Equal votes can sit beside unequal pay, since earning more says nothing about whose judgement should count for more on safety.
 
 A reasonable order is to begin with equal or narrow differences where work is joint. Widen them when a result is clearly one person's, when an unpopular job goes unfilled or when people leave for better pay and say so. Test [four ways to divide the same reward](../superintelligence-and-organisations/comparing-contributions.md) before adding detail.
 

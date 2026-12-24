@@ -26,7 +26,7 @@ These can differ widely. A cheap idea can save a business. An expensive project 
 
 ## Work
 
-Work can be judged at three points, and each suits a different payment.
+Work can be judged at three points, and each suits [a different form of payment](compensation-mechanisms.md).
 
 1. **Before it is done.** Skills, responsibility, hours and the market rate support a wage or a fee. The worker knows what they will receive. Market rates also carry the marks of bargaining power, so treat them as evidence rather than a verdict.
 2. **When it is finished.** Was it done well and on time? Did the person help others or prevent a problem? Quantity alone is a poor guide. Bad work can be plentiful and prevented accidents are invisible.
