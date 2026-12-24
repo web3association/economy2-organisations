@@ -12,9 +12,9 @@ Six people run a bakery. In an ordinary year it can afford £180,000 for their p
 | A wage of £27,500 and an equal share of what is left | £27,500 | £30,000 | £32,500 |
 | A wage of £27,000, £500 paid into a shared fund and an equal share of what is left | £27,000 | £29,500 | £32,000 |
 
-If the three kinds of year are equally likely, each package costs the same on average. They differ in who carries the bad year. With a wage alone, the bakery keeps an extra £15,000 in a good year and is £15,000 short in a poor one, which it must find from savings, borrowing or somebody's job. With the second package, each person receives £2,500 less in the poor year and £2,500 more in the good one. The third gives up £500 a year each to build a £3,000 fund that could support whoever falls ill.
+If the three kinds of year are equally likely, each package costs the same on average. They differ in who carries the bad year. With a wage alone, the bakery keeps an extra £15,000 in a good year and is £15,000 short in a poor one, which it must find from savings, borrowing or somebody's job. With the second package, each person receives £2,500 less in the poor year and £2,500 more in the good one. The third shares the risk in the same way and sets aside £500 each for a £3,000 fund that could support whoever falls ill.
 
-None of these is right for everyone. A baker who needs £29,000 to cover rent, bills and tax cannot accept the second, however fair the average looks. **Settle what people need to count on before discussing how to share a gain.**
+None of these is right for everyone. A baker who needs £29,000 to cover rent, bills and tax cannot accept the second or third, however fair the average looks. **Settle what people need to count on before discussing how to share a gain.**
 
 ## What each form of pay is for
 
