@@ -1,0 +1,59 @@
+name: Docs sync and style check
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: web3association/docs-tooling
+          ref: 3d92e94259465f6ab0712e9fb3b2aa76b5fd6610
+          path: tools
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Generate and check both sites
+        run: python tools/build_sites.py build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: published-sites
+          path: build/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    needs: verify
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency: topic-publishing
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: web3association/docs-tooling
+          ref: 3d92e94259465f6ab0712e9fb3b2aa76b5fd6610
+          path: tools
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: published-sites
+          path: build
+      - name: Update both publishing branches together
+        run: bash tools/publish.sh build

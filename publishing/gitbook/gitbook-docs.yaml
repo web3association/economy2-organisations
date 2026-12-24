@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Organisations
+  structure:
+    - type: space
+      key: space-1
+      title: Organisations
+      path: organisations
+      default: true
+      content:
+        directory: ./gitbook
